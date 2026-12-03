@@ -50,36 +50,22 @@
 
 ## 디지털·AI
 
-### [‘교복 AI 비서’로 학교 행정업무 부담 줄인다](https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&token=59c0bda871bb4867a79e51d731d55f9f&dataSid=1220627)
+### [‘교복 AI 비서’로 학교 행정업무 부담 줄인다](https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1220627)
 
 - 기관: 전북특별자치도교육청
 - 중요도: ★★★☆☆ (3점)
 - 선정 이유: 교육청 차원에서 교복 구매 행정 업무의 표준화 및 자동화를 위해 개발한 AI 시스템 도입으로 정책적 변화에 해당함.
 - 분류 요약: 전북특별자치도교육청은 교복 학교주관구매 업무의 전 과정을 지원하는 '교복 AI 비서' 플랫폼을 개발하여 운영한다.
 
-### [‘교복 AI 비서’로 학교 행정업무 부담 줄인다](https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&token=ca393d2ae5274c8989e11c3ddec4be89&dataSid=1220627)
-
-- 기관: 전북특별자치도교육청
-- 중요도: ★★★☆☆ (3점)
-- 선정 이유: 교육청 차원에서 교복 구매 행정 업무의 표준화 및 자동화를 위한 시스템을 개발하여 도내 모든 학교에 적용하는 정책적 변화입니다.
-- 분류 요약: 전북특별자치도교육청이 교복 학교주관구매 업무 전 과정을 지원하는 '교복 AI 비서' 프로그램을 개발하여 각급 학교에 도입한다.
-
 
 ## 교원·인사
 
-### [촉탁직 노동자 근로 상한 연령 70세로 설정](https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&token=400fe22ada3f4eac93b49e9f13cce141&dataSid=1220629)
+### [촉탁직 노동자 근로 상한 연령 70세로 설정](https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1220629)
 
 - 기관: 전북특별자치도교육청
 - 중요도: ★★★★☆ (4점)
 - 선정 이유: 촉탁직 노동자의 근로 상한 연령 설정이라는 인사 제도 및 근로 조건의 명확한 변경 사항을 포함하고 있습니다.
 - 분류 요약: 전북특별자치도교육청은 2027년부터 도내 모든 기관과 학교의 촉탁직 노동자 근로 상한 연령을 70세로 설정한다.
-
-### [촉탁직 노동자 근로 상한 연령 70세로 설정](https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&token=1dd26ec08ee24fc0b7a251e01a7013fb&dataSid=1220629)
-
-- 기관: 전북특별자치도교육청
-- 중요도: ★★★★☆ (4점)
-- 선정 이유: 촉탁직 노동자의 근로 상한 연령 설정이라는 인사 정책 및 제도적 기준의 변경을 명시하고 있습니다.
-- 분류 요약: 전북특별자치도교육청이 촉탁직 노동자의 근로 상한 연령을 70세로 설정하고 2027년부터 도내 모든 기관과 학교에 적용한다.
 
 
 ## 진로·직업교육
