@@ -474,13 +474,42 @@ def fetch_bytes(url: str, source: dict[str, Any] | None = None) -> bytes:
                 f"첨부 중계 실패({type(exc).__name__}) — 직접 요청으로 대체: {url[:80]}",
                 file=sys.stderr,
             )
-    res = SESSION.get(url, timeout=TIMEOUT_SECONDS)
+    res = SESSION.get(url, timeout=TIMEOUT_SECONDS, verify=tls_verify(source))
     res.raise_for_status()
     return res.content
 
 
+# 중간 인증서를 빼고 보내는 사이트(강원)용. 기본 인증서 묶음에 보충 인증서를 더한다.
+EXTRA_CA_PATH = Path(__file__).resolve().parent / "certs" / "extra-ca.pem"
+_CA_BUNDLE: str | None = None
+
+
+def ca_bundle() -> str:
+    global _CA_BUNDLE
+    if _CA_BUNDLE is None:
+        import certifi
+        import tempfile
+
+        bundle = Path(tempfile.gettempdir()) / "edu-news-ca-bundle.pem"
+        bundle.write_text(
+            Path(certifi.where()).read_text(encoding="utf-8")
+            + "\n"
+            + EXTRA_CA_PATH.read_text(encoding="utf-8"),
+            encoding="utf-8",
+        )
+        _CA_BUNDLE = str(bundle)
+    return _CA_BUNDLE
+
+
+def tls_verify(source: dict[str, Any] | None) -> bool | str:
+    verify: bool | str = not (source or {}).get("verifySsl") is False
+    if verify and (source or {}).get("extraCa") and EXTRA_CA_PATH.exists():
+        verify = ca_bundle()
+    return verify
+
+
 def _get_text(url: str, source: dict[str, Any] | None) -> str:
-    verify = not (source or {}).get("verifySsl") is False
+    verify = tls_verify(source)
     res = SESSION.get(url, timeout=TIMEOUT_SECONDS, verify=verify)
     res.raise_for_status()
     if not res.encoding or res.encoding.lower() == "iso-8859-1":
