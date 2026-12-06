@@ -1,0 +1,943 @@
+{
+  "metadata": {
+    "reportId": "20261206T220242Z-f50a5eb4",
+    "title": "오늘의 교육동향",
+    "status": "completed_with_omissions",
+    "generatedAt": "2026-12-06T22:02:42+00:00",
+    "windowStart": "2026-12-04T06:00:00+09:00",
+    "windowEnd": "2026-12-07T06:00:00+09:00",
+    "windowHours": 72,
+    "selectionRunId": "20261206T211321Z-c17c4616",
+    "sourceCount": 25,
+    "eligibleCount": 17,
+    "publishedCount": 17,
+    "omittedCount": 4,
+    "ownOfficeEligibleCount": 4,
+    "ownOfficePublishedCount": 4,
+    "qualityExcludedCount": 0,
+    "factModel": "google/gemini-3.1-flash-lite",
+    "analysisModel": "google/gemini-3.5-flash",
+    "verifierModel": "google/gemini-3.1-flash-lite",
+    "summaryOnlyCount": 0,
+    "ownOfficeReviewCount": 0,
+    "usage": {
+      "stages": {
+        "facts": {
+          "model": "google/gemini-3.1-flash-lite",
+          "requests": 6,
+          "promptTokenCount": 24439,
+          "candidatesTokenCount": 5420,
+          "thoughtsTokenCount": 0,
+          "totalTokenCount": 29859
+        },
+        "analysis": {
+          "model": "google/gemini-3.5-flash",
+          "requests": 5,
+          "promptTokenCount": 8212,
+          "candidatesTokenCount": 3369,
+          "thoughtsTokenCount": 18835,
+          "totalTokenCount": 30416
+        },
+        "verification": {
+          "model": "google/gemini-3.1-flash-lite",
+          "requests": 6,
+          "promptTokenCount": 30635,
+          "candidatesTokenCount": 1208,
+          "thoughtsTokenCount": 0,
+          "totalTokenCount": 31843
+        }
+      },
+      "total": {
+        "requests": 17,
+        "promptTokenCount": 63286,
+        "candidatesTokenCount": 9997,
+        "thoughtsTokenCount": 18835,
+        "totalTokenCount": 92118
+      }
+    },
+    "estimatedCostUsd": 0.235865
+  },
+  "items": [
+    {
+      "newsId": "gyeongnam-5a51960b3a24482d",
+      "sourceId": "gyeongnam",
+      "source": "경상남도교육청",
+      "title": "경남교육청, 학생 정신건강 거점센터 ‘이음’ 개소",
+      "date": "2026-12-04",
+      "url": "https://www.gne.go.kr/pr/user/bbs/BD_selectBbs.do?q_bbsSn=1350&q_bbsDocNo=20261204163800490",
+      "category": "학생지원·복지",
+      "importance": 3,
+      "selectionReason": "학생 정신건강 지원을 위한 권역별 거점센터 구축은 교육청 차원의 체계적인 학생 지원 정책에 해당합니다.",
+      "summaryPoints": [
+        "경남교육청이 학생 정신건강 거점센터 ‘이음’을 개소함",
+        "동부(창원경상국립대병원)와 서부(경상국립대병원) 권역으로 나누어 운영함",
+        "위기 학생 조기 발견, 전문의 사례 평가, 의학적 자문 및 치료 연계를 지원함",
+        "도내 18개 시군을 권역별로 배정하여 지역 간 지원 격차를 최소화할 예정임"
+      ],
+      "analysisPoints": [
+        "대학병원과의 연계를 통해 학생 정신건강 위기 상황에 대한 전문적인 의학적 자문 및 치료 지원 체계를 구축함",
+        "도내 지역을 권역별로 배정하여 지리적 여건에 따른 의료 지원 격차를 완화하고자 함"
+      ],
+      "applicationReviewPoints": [
+        "지역 내 대학병원 및 전문 의료기관과의 연계를 통한 권역별 학생 정신건강 지원 체계 구축 방안을 비교해 볼 수 있음",
+        "지역 간 의료 인프라 편차를 고려한 위기 학생 조기 발견 및 치료 연계 시스템의 효율성을 검토할 수 있음"
+      ],
+      "sourceFacts": [
+        "2026년 12월 4일 경상국립대학교병원 암센터에서 개소식 개최",
+        "동부 거점센터는 창원, 밀양, 김해, 양산, 함안, 창녕 6개 시군 담당",
+        "서부 거점센터는 진주, 통영, 사천, 거제, 의령, 고성, 남해, 하동, 산청, 함양, 거창, 합천 12개 시군 담당",
+        "정신건강 위기 학생의 조기 발견 및 전문 의료기관 연계가 목적임"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.9
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1
+      }
+    },
+    {
+      "newsId": "daegu-c86d45d63a1157ba",
+      "sourceId": "daegu",
+      "source": "대구광역시교육청",
+      "title": "대구광역시교육청, ‘공약이행주민평가단’ 출범",
+      "date": "2026-12-04",
+      "url": "https://www.dge.go.kr/pr/na/ntt/selectNttInfo.do?nttSn=2226439&bbsId=2680&mi=9870",
+      "category": "정책·행정",
+      "importance": 3,
+      "selectionReason": "교육감 공약 이행을 위한 주민평가단 구성 및 운영은 교육청의 정책 관리 체계와 관련된 제도적 변화입니다.",
+      "summaryPoints": [
+        "대구광역시교육청이 제12대 교육감 공약이행주민평가단을 출범함",
+        "주민평가단은 공약 이행 정도를 평가하고 교육정책을 제안하는 역할을 수행함",
+        "평가단은 총 32명의 위원으로 구성되며 임기는 2030년 6월 말까지임"
+      ],
+      "analysisPoints": [
+        "교육감 공약 이행 과정에 학부모, 시민, 교직원 등 다양한 교육 주체의 참여를 보장하여 정책의 투명성을 높이고자 함",
+        "임기제 주민평가단 및 분과별 운영을 통해 공약 이행에 대한 지속적인 모니터링과 정책 제안 환류 체계를 마련함"
+      ],
+      "applicationReviewPoints": [
+        "주민 참여형 공약 평가단의 구성 비율 및 분과별 운영 방식을 참고하여 주민 참여 활성화 방안을 비교해 볼 수 있음",
+        "공약 이행 평가 결과의 공개 및 정책 제안 반영 프로세스를 확인할 필요가 있음"
+      ],
+      "sourceFacts": [
+        "2026년 12월 4일 출범식 개최",
+        "평가위원은 학부모 9명, 시민 21명, 교직원 2명으로 구성됨",
+        "평가단은 5개 분과로 나뉘어 운영됨",
+        "공약이행계획은 대구광역시교육청 누리집 매니페스토 자료실에서 열람 가능함"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.9
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1
+      }
+    },
+    {
+      "newsId": "moe-e47022c91721d3e8",
+      "sourceId": "moe",
+      "source": "교육부",
+      "title": "대학생, 내년부터 구독료 부담 없이 인공지능(AI) 활용한다",
+      "date": "2026-12-06",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108000&lev=0&m=020402&s=moe",
+      "category": "디지털·AI",
+      "importance": 3,
+      "selectionReason": "교육부 차원의 신규 예산 편성 및 대학생 대상 AI 공동구독 지원사업이라는 새로운 정책 도입을 다루고 있습니다.",
+      "summaryPoints": [
+        "교육부가 대학생 인공지능(AI) 공동구독 지원사업을 2027년 3월부터 추진함",
+        "대학 협의체를 구성하여 생성형 AI 유료 서비스를 공동 구독함",
+        "정부 예산 200억 원을 투입하여 학생의 비용 부담을 완화하고 교육 격차를 해소함",
+        "참여 희망 대학은 12월 중 사업 공고에 따라 신청해야 함"
+      ],
+      "analysisPoints": [
+        "정부 예산 지원과 대학 협의체 구성을 통한 공동 구독 방식으로 대학생의 생성형 AI 활용 비용 부담을 완화하고 교육 격차를 해소하고자 함",
+        "고등교육 단계에서의 인공지능 활용 역량 강화를 위한 국가 차원의 인프라 지원 모델을 제시함"
+      ],
+      "applicationReviewPoints": [
+        "초·중·고등학교 또는 교원 대상의 생성형 AI 및 디지털 서비스 공동 구독 체계 구축 가능성을 간접적으로 비교해 볼 수 있음"
+      ],
+      "sourceFacts": [
+        "2027년 예산 200억 원 규모 편성",
+        "지원 대상은 고등교육법 제2조에 따른 대학, 교육대학, 전문대학, 산업대학임",
+        "2026년 11월 수요조사 결과 167개 대학이 참여를 희망함",
+        "2027년 1~2월 협상 및 계약을 거쳐 3월 신학기부터 서비스 제공 예정"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.85
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1
+      }
+    },
+    {
+      "newsId": "incheon-808059bdca3bdcf4",
+      "sourceId": "incheon",
+      "source": "인천광역시교육청",
+      "title": "인천광역시교육청, 난독증·경계선지능 학생 지원 위해 전문기관 31곳과 업무협약 체결",
+      "date": "2026-12-04",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?nttSn=3390681&bbsId=1519&mi=11620",
+      "category": "학생지원·복지",
+      "importance": 3,
+      "selectionReason": "난독증 및 경계선지능 학생 지원을 위한 전문기관 협약 체결은 교육청 차원의 학생 지원 정책 및 제도 운영의 일환임.",
+      "summaryPoints": [
+        "인천광역시교육청이 난독증 및 경계선지능 학생 지원을 위해 전문기관 31곳과 업무협약을 체결함",
+        "협약 기간은 2027년 1월부터 2028년 12월까지 2년간임",
+        "전문기관은 학생에게 심층 진단과 30회의 맞춤형 학습 지원을 제공함",
+        "보호자는 학습종합클리닉센터 누리집을 통해 연중 신청 가능함"
+      ],
+      "analysisPoints": [
+        "인근 타 시도의 전문기관까지 협약 대상을 확대하여 지리적 접근성을 높이고 학생 맞춤형 지원 인프라를 넓힘",
+        "난독증 및 경계선지능 학생을 위한 심층 진단과 다회기 맞춤형 학습 지원을 체계화하여 기초학력 보장 체계를 강화함"
+      ],
+      "applicationReviewPoints": [
+        "인접 시군 또는 인근 타 시도 전문기관과의 협약을 통한 난독증 및 경계선지능 학생 지원 인프라 광역화 방안을 검토할 수 있음",
+        "학습종합클리닉센터를 통한 온라인 신청 편의성 및 다회기 맞춤형 지원 프로그램의 운영 방식을 비교해 볼 수 있음"
+      ],
+      "sourceFacts": [
+        "선정된 31개 기관 중 인천 소재 23곳, 경기 김포·부천 소재 8곳임",
+        "2027년부터 난독증 지원 기관 23곳, 경계선지능 지원 기관 28곳 운영",
+        "지난 2년간 총 4,184명의 학생이 맞춤형 지원을 받음",
+        "2026년 12월 17일 전문협약기관 치료사 대상 연수 운영 예정"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.9
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1
+      }
+    },
+    {
+      "newsId": "jngj_s1n1-34a1ea9fe98e3835",
+      "sourceId": "jngj_s1n1",
+      "source": "전남광주통합특별시교육청",
+      "title": "전남광주교육청, ‘학교 지원 중심’ 교육행정체계 전환",
+      "date": "2026-12-04",
+      "url": "https://www.jngjedu.kr/news/articleView.html?idxno=300862",
+      "category": "정책·행정",
+      "importance": 3,
+      "selectionReason": "교육행정체계의 구조적 전환과 학교 지원 방식의 근본적인 개선을 추진하는 정책적 변화를 담고 있어 교육행정 담당자가 확인할 가치가 있음.",
+      "summaryPoints": [
+        "학교 현장 중심의 선제적 교육행정체계로 전환함",
+        "신규 업무 처리 기준 및 절차를 명확화하고 사전 소통을 강화함",
+        "본청은 정책 기획 중심으로 기능을 슬림화하고 교육지원청과 직속기관은 현장 지원 중심으로 재구조화함"
+      ],
+      "analysisPoints": [
+        "본청의 정책 기획 기능 집중과 하부 기관의 현장 지원 중심 재구조화를 통한 행정 효율성 제고 도모임.",
+        "신규 업무 발생 시 사전 부담 파악 및 매뉴얼 마련을 통해 학교 현장의 혼란을 최소화하려는 시도임.",
+        "노동조합과의 사전 협의를 통해 업무 처리 체계의 합리성과 수용성을 높이고자 함."
+      ],
+      "applicationReviewPoints": [
+        "신규 업무 도입 시 사전 업무 부담을 파악하고 매뉴얼을 마련하는 절차의 도입을 검토할 수 있음.",
+        "본청과 교육지원청, 직속기관 간의 기능 재구조화 및 학교 현장 지원 강화 방안을 비교해 볼 수 있음.",
+        "업무 처리 체계 개선을 위한 노동조합과의 사전 협의 프로세스를 참고할 필요가 있음."
+      ],
+      "sourceFacts": [
+        "전남광주통합특별시교육청은 학교 지원 중심의 교육행정체계 구축을 추진함",
+        "김대중 교육감은 2026년 12월 2일 주요업무계획 설명회에서 현장 중심 행정 전환을 주문함",
+        "교육청은 신규 업무 발생 시 사전 업무 부담 파악 및 매뉴얼 마련을 계획함",
+        "관련 노동조합 등과 사전 협의를 통해 합리적인 업무처리 체계를 마련할 예정임",
+        "본청은 정책 기획 조정 중심으로 기능을 슬림화함",
+        "교육지원청과 직속기관은 학교 현장 지원 중심으로 기능을 재구조화함"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.95
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1.0
+      }
+    },
+    {
+      "newsId": "jngj_s1n1-6a10565a8dc7de71",
+      "sourceId": "jngj_s1n1",
+      "source": "전남광주통합특별시교육청",
+      "title": "전남광주특별시교육청, 학교 분산에너지 시설 구축 확대한다",
+      "date": "2026-12-04",
+      "url": "https://www.jngjedu.kr/news/articleView.html?idxno=300879",
+      "category": "안전·시설",
+      "importance": 3,
+      "selectionReason": "교육청 차원에서 관내 학교 및 직속기관 전체를 대상으로 하는 분산에너지 시설 구축 및 탄소중립 정책 추진 내용이 포함되어 있습니다.",
+      "summaryPoints": [
+        "한국에너지공과대학교 및 기업재생에너지재단과 분산에너지 확대 업무협약 체결함",
+        "학교 내 태양광 등 분산에너지 시설 구축 및 운영에 협력함",
+        "학교를 친환경 에너지 생산 및 활용 체험 교육 공간으로 활용할 예정임"
+      ],
+      "analysisPoints": [
+        "전문 교육기관 및 민간 재단과의 협력을 통해 학교 내 친환경 에너지 인프라를 구축하려는 흐름임.",
+        "학교를 친환경 에너지 생산 및 체험 교육 공간으로 전환하는 계기가 됨.",
+        "통합발전소 관리시스템 구축 등 고도화된 에너지 관리 기술의 교육 현장 적용을 시도함."
+      ],
+      "applicationReviewPoints": [
+        "대학 및 유관 재단과의 협력을 통한 학교 내 분산에너지 시설 구축 및 운영 방안을 검토할 수 있음.",
+        "친환경 에너지 생산 시설을 활용한 체험 교육 프로그램 연계 방안을 비교해 볼 수 있음."
+      ],
+      "sourceFacts": [
+        "전남광주통합특별시교육청은 2026년 12월 4일 한국에너지공과대학교, 기업재생에너지재단과 업무협약을 체결함",
+        "협약 분야는 분산에너지 시설 구축 운영, 통합발전소 관리시스템 구축, 관련 기술개발 및 교육임",
+        "교육청 소속 직속기관과 초·중·고등학교에 분산에너지 시설을 확대할 예정임"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.95
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1.0
+      }
+    },
+    {
+      "newsId": "gangwon-f1773db45316a85d",
+      "sourceId": "gangwon",
+      "source": "강원특별자치도교육청",
+      "title": "제1기 강원인재성장협의체 출범… 강원 학생 성장에 힘 모은다",
+      "date": "2026-12-04",
+      "url": "https://gwe.go.kr/promotion/bbs/view.do?bbsSn=58450&key=bTI2MTEwMjkzMzg2NjA%3D",
+      "category": "지역협력·행사",
+      "importance": 3,
+      "selectionReason": "교육청 주도로 지자체·대학·기업 등과 협력하는 지역 인재 육성 거버넌스 구축 및 정책 협의체 출범 소식임.",
+      "summaryPoints": [
+        "강원 학생 성장을 위한 제1기 강원인재성장협의체 발족함",
+        "교육청, 지자체, 대학, 기업, 지역사회가 참여하는 협력체계 구축함",
+        "직업교육, 취업·진학, 지역 협력 3개 분과로 구성되어 지역 교육 현안을 발굴함"
+      ],
+      "analysisPoints": [
+        "교육청, 지자체, 대학, 기업 등 지역사회 전반이 참여하는 다자간 협력 거버넌스 구축 사례임.",
+        "직업교육, 취업·진학, 지역 협력 등 구체적인 분과 운영을 통해 실질적인 지역 교육 현안 해결을 도모함.",
+        "협의체 제안을 실제 정책과 사업에 반영하는 환류 체계를 마련하여 실효성을 확보하고자 함."
+      ],
+      "applicationReviewPoints": [
+        "지역사회 유관기관이 참여하는 인재 성장 협력체 구축 및 분과별 운영 방안을 비교해 볼 수 있음.",
+        "협의체 제안 의견을 정책 및 사업에 반영하는 검토 프로세스 도입을 검토할 수 있음."
+      ],
+      "sourceFacts": [
+        "강원특별자치도교육청은 2026년 12월 4일 제1기 강원인재성장협의체 발족식과 포럼을 개최함",
+        "협의체는 총 45명의 위원으로 구성되었으며 위촉 기간은 2028년 12월 31일까지임",
+        "협의체는 직업교육, 취업·진학, 지역 협력 등 3개 분과로 운영됨",
+        "2027년 3월부터 정기회의 및 분과별 협의를 시작할 예정임",
+        "협의체에서 도출된 제안은 관련 부서 검토를 거쳐 정책과 사업에 반영될 예정임"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.95
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1.0
+      }
+    },
+    {
+      "newsId": "daejeon-60296bc068c19ab2",
+      "sourceId": "daejeon",
+      "source": "대전광역시교육청",
+      "title": "2026년 교육정책자문위원회 개최, 교육활동보호 및 2027 주요업무계획 자문(기획예산과)",
+      "date": "2026-12-04",
+      "url": "https://www.dje.go.kr/boardCnts/view.do?boardSeq=3368848&boardID=8&m=040201&s=dje&lev=0&searchType=null&statusYN=W&page=1&opType=N&prntBoardID=0&prntBoardSeq=0&prntLev=0",
+      "category": "정책·행정",
+      "importance": 2,
+      "selectionReason": "교육청의 주요 업무계획 수립 및 교육활동보호 시스템 정착 등 교육 정책 방향을 다루는 자문위원회 개최 소식임.",
+      "summaryPoints": [
+        "2026년 교육정책자문위원회를 개최하여 주요 교육정책을 논의함",
+        "교육활동보호 원스톱 동행 시스템 정착 방안을 자문함",
+        "2027년 주요업무계획의 효율적 운영 및 현장 체감도 제고 방안을 검토함"
+      ],
+      "analysisPoints": [
+        "교육정책자문위원회를 통해 주요 교육 현안 및 차년도 업무계획의 현장 체감도를 높이려는 노력임.",
+        "사안 접수부터 종결까지 지원하는 원스톱 동행 시스템을 통해 실질적인 교육활동 보호 체계를 구축하고자 함."
+      ],
+      "applicationReviewPoints": [
+        "사안 접수부터 종결까지 일괄 지원하는 교육활동보호 원스톱 동행 시스템의 세부 구성을 비교해 볼 수 있음.",
+        "주요 정책 수립 및 자문을 위한 위원회 운영 활성화 방안을 확인할 필요가 있음."
+      ],
+      "sourceFacts": [
+        "대전광역시교육청은 2026년 12월 4일 교육정책자문위원회를 개최함",
+        "오석진 교육감 취임 후 첫 번째 개최되는 교육정책자문위원회임",
+        "주요 안건은 교육활동보호 원스톱 동행 시스템 정착과 2027년 주요업무계획 운영임",
+        "교육활동보호 원스톱 동행 시스템에는 동행단 구성, 사안 접수부터 종결까지의 지원, 민원 대응체계가 포함됨",
+        "2027년 주요업무계획은 5대 핵심정책과 신규 확대사업을 중심으로 구성됨"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.95
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1.0
+      }
+    },
+    {
+      "newsId": "gyeongbuk-cff8bc976c2c0e26",
+      "sourceId": "gyeongbuk",
+      "source": "경상북도교육청",
+      "title": "[체육건강과]경북교육청, 난치병 학생 의료비 지원으로 희망을 잇다",
+      "date": "2026-12-04",
+      "url": "https://www.gbe.kr/news/na/ntt/selectNttInfo.do?nttSn=1670272&bbsId=4744&mi=17643&searchCate=761",
+      "category": "학생지원·복지",
+      "importance": 2,
+      "selectionReason": "난치병 학생 의료비 지원은 교육청 차원의 지속적인 학생 복지 및 지원 정책으로 파급력이 큽니다.",
+      "summaryPoints": [
+        "경북교육청이 제47차 난치병 학생 지원 위원회를 개최하여 의료비 지원 대상과 범위를 결정함",
+        "신규 지원 대상 학생 31명과 재활 치료비, 희귀 고가 약품, 의료 보조기기 구입비 지원을 확정함",
+        "2001년부터 현재까지 총 1,486명에게 120억 9,790만 원의 의료비를 지원해 옴"
+      ],
+      "analysisPoints": [
+        "난치병 학생에 대한 지속적이고 체계적인 의료비 지원을 통해 교육 복지의 사각지대를 해소하고 학생의 학습권을 보장하려는 정책적 노력이 지속되고 있음",
+        "단순 치료비 지원을 넘어 희귀 고가 약품, 의료 보조기기, 연속혈당측정기 등 실질적이고 다양한 항목으로 지원 범위를 확대하는 추세임",
+        "장기적인 사업 운영을 통해 누적된 데이터와 관리 체계를 바탕으로 난치병 학생에 대한 지속적인 모니터링과 관리가 이루어지고 있음"
+      ],
+      "applicationReviewPoints": [
+        "전북교육청의 난치병 학생 지원 사업 범위와 비교하여 희귀 고가 약품이나 의료 보조기기 등 세부 지원 항목의 다양화 방안을 검토해 볼 수 있음",
+        "장기적이고 체계적인 난치병 학생 관리를 위한 위원회 구성 및 운영 방식을 비교 분석해 볼 필요가 있음"
+      ],
+      "sourceFacts": [
+        "제47차 난치병 학생 지원 위원회 개최",
+        "신규 지원 대상 31명 및 재활 치료비 1건 추인",
+        "희귀 고가 약품 3건 및 의료 보조기기 1건 지원 결정",
+        "위원회는 부교육감을 위원장으로 총 13명으로 구성됨",
+        "2001년 사업 시작 이후 누적 지원 인원 1,486명",
+        "누적 지원 금액 120억 9,790만 원",
+        "현재 176명의 학생을 지속 관리 중",
+        "지원 항목은 입원비, 재활 치료비, 인슐린 약제비, 연속혈당측정기 등 본인부담금임"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.9
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1.0
+      }
+    },
+    {
+      "newsId": "gyeongbuk-fef7021f849e5064",
+      "sourceId": "gyeongbuk",
+      "source": "경상북도교육청",
+      "title": "[학교지원과]경북교육청, 겨울철 학교시설 공사 품질 확보와 안전관리 강화",
+      "date": "2026-12-04",
+      "url": "https://www.gbe.kr/news/na/ntt/selectNttInfo.do?nttSn=1670273&bbsId=4744&mi=17643&searchCate=761",
+      "category": "안전·시설",
+      "importance": 2,
+      "selectionReason": "학교 시설 공사의 품질 확보와 안전관리는 교육청 차원의 공통 안전 대책 및 시설 관리 정책에 해당합니다.",
+      "summaryPoints": [
+        "경북교육청이 겨울철 학교시설 공사 현장의 품질 확보와 안전사고 예방을 위한 현장 컨설팅을 실시함",
+        "콘크리트 타설이 진행 중인 사립학교 4교를 대상으로 품질관리 및 안전관리 실태를 점검함",
+        "한파 대비 작업자 안전관리와 화재 예방 조치 등을 집중 지도함"
+      ],
+      "analysisPoints": [
+        "겨울철 한파 및 화재 위험에 노출되기 쉬운 학교 공사 현장의 안전사고 예방과 시설물 품질 확보를 위한 선제적 현장 컨설팅의 중요성이 강조됨",
+        "사립학교를 포함한 취약 현장을 대상으로 콘크리트 양생 상태 및 작업자 안전관리 실태를 직접 점검하여 공사 품질 저하를 방지하고자 함",
+        "단순 지적에 그치지 않고 현장 즉시 조치와 맞춤형 기술 지도를 병행하여 실효성을 높이고 있음"
+      ],
+      "applicationReviewPoints": [
+        "겨울철 학교 시설 공사 현장의 안전 및 품질 관리를 위해 동절기 콘크리트 타설 등 취약 공정을 대상으로 한 현장 컨설팅 운영 방안을 검토해 볼 수 있음",
+        "사립학교를 포함한 관내 학교 공사 현장의 한랭질환 예방 및 화재 예방 조치 점검 체계를 보완하는 데 참고할 수 있음"
+      ],
+      "sourceFacts": [
+        "11월 30일부터 12월 2일까지 현장 컨설팅 실시",
+        "의성고등학교 등 사립학교 4교 대상",
+        "콘크리트 품질관리 및 보온·양생 상태 점검",
+        "작업자 한랭질환 예방 및 방한용품 착용 여부 확인",
+        "전열기구 사용에 따른 화재 예방 조치 점검",
+        "지적 사항은 현장 즉시 조치 및 맞춤형 기술 지도 병행"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.9
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1.0
+      }
+    },
+    {
+      "newsId": "gyeonggi-a6af1300592d8ddf",
+      "sourceId": "gyeonggi",
+      "source": "경기도교육청",
+      "title": "경기도교육청, ‘2027 경기교사연구년’ 337명 최종 선발",
+      "date": "2026-12-04",
+      "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?nttSn=2384159&bbsId=1922&mi=10102",
+      "category": "교원·인사",
+      "importance": 2,
+      "selectionReason": "교사연구년 선발 인원의 뚜렷한 확대(300명에서 337명으로 증원)가 명시되어 있어 교원 정책의 변화로 판단됩니다.",
+      "summaryPoints": [
+        "경기도교육청이 2027년 경기교사연구년 대상자 337명을 최종 선발함",
+        "정책연구, 교육연구, 교육회복연구 3개 영역으로 나누어 선발함",
+        "선발된 교사는 2027년 3월부터 1년간 연구 과제를 수행함"
+      ],
+      "analysisPoints": [
+        "교사의 전문성 신장과 교육력 제고를 위해 장기적인 연구 기회를 제공하는 교사연구년 제도가 체계적으로 운영되고 있음",
+        "정책연구, 교육연구, 교육회복연구 등 연구 영역을 세분화하여 교육 현장의 실질적인 요구와 정책적 필요를 연계하고자 함",
+        "선발 단계부터 사전 계획을 수립하고 중간보고회 및 학술대회 개최를 통해 연구 성과의 현장 확산과 공유 체계를 마련함"
+      ],
+      "applicationReviewPoints": [
+        "교사연구년 제도의 연구 영역 세분화 방식(정책, 교육, 교육회복 등)을 전북의 교원 연수 및 연구 지원 제도와 비교해 볼 수 있음",
+        "연구 성과의 현장 환류를 위한 중간보고회 및 학술대회 운영 모델의 도입 가능성을 검토해 볼 수 있음"
+      ],
+      "sourceFacts": [
+        "2027년 경기교사연구년 선발 인원 337명",
+        "영역별 인원: 정책연구 69명, 교육연구 154명, 교육회복연구 114명",
+        "지원 경쟁률 4.8대 1 기록",
+        "연구 기간은 2027년 3월 1일부터 2028년 2월 29일까지임",
+        "연구 성과 확산을 위해 중간보고회 및 최종 학술대회 개최 예정"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.9
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1.0
+      }
+    },
+    {
+      "newsId": "gyeonggi-15caccd183a19da3",
+      "sourceId": "gyeonggi",
+      "source": "경기도교육청",
+      "title": "교권보호에 앞장서는 경기교육, 타 시도교육청 벤치마킹",
+      "date": "2026-12-04",
+      "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?nttSn=2384164&bbsId=1922&mi=10102",
+      "category": "교원·인사",
+      "importance": 2,
+      "selectionReason": "교권보호전담관 운영체계 및 아동학대 피신고 교원 지원 등 교육청 차원의 교원 보호 정책 및 실무 사례를 공유하는 내용임.",
+      "summaryPoints": [
+        "경기도교육청이 전북특별자치도교육청 법률지원단을 대상으로 교권보호 정책 연수를 실시함",
+        "전국 최초로 운영 중인 교권보호전담관 체계와 현장 지원 사례를 공유함",
+        "아동학대 피신고 교원을 위한 교육감 의견서 작성 실무 등을 안내함"
+      ],
+      "analysisPoints": [
+        "교권 침해 사안 발생 시 초기 단계부터 법률, 행정, 심리 지원을 원스톱으로 연계하는 전담 지원 체계의 필요성이 증대됨",
+        "아동학대 피신고 교원을 보호하기 위한 교육감 의견서 작성 실무 등 구체적이고 실무적인 현장 지원 방안이 공유되고 있음",
+        "시도교육청 간의 정책 교류와 벤치마킹을 통해 교권 보호 정책의 상호 발전과 상향 평준화를 도모함"
+      ],
+      "applicationReviewPoints": [
+        "이미 경기도교육청의 연수에 참여한 전북특별자치도교육청 법률지원단의 경험을 바탕으로 교육감 직속 교권보호 전담 체계 및 1대 1 전담 지원 프로세스의 적용 가능성을 검토해 볼 수 있음",
+        "아동학대 피신고 교원 지원을 위한 교육감 의견서 작성 실무 가이드라인을 정교화하는 데 참고할 수 있음"
+      ],
+      "sourceFacts": [
+        "12월 4일 조원청사에서 연수 진행",
+        "전북특별자치도교육청 법률지원단 및 담당자 30여 명 참석",
+        "교육감 직속 교권보호단 운영체계 소개",
+        "사안 발생 초기부터 1대 1 전담 지원 체계 운영",
+        "신고 접수부터 사후 회복까지 법률·행정·심리 지원 연계"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.95
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1.0
+      }
+    },
+    {
+      "newsId": "daegu-6a71eac9d8724aac",
+      "sourceId": "daegu",
+      "source": "대구광역시교육청",
+      "title": "대구시교육청, ‘2026 다문화교육 성과 나눔 워크숍’ 개최",
+      "date": "2026-12-04",
+      "url": "https://www.dge.go.kr/pr/na/ntt/selectNttInfo.do?nttSn=2226435&bbsId=2680&mi=9870",
+      "category": "교육과정·수업",
+      "importance": 2,
+      "selectionReason": "다문화교육 성과를 공유하고 2027년 교육 정책 방향을 모색하는 교육청 차원의 정책적 워크숍입니다.",
+      "summaryPoints": [
+        "대구시교육청이 2026 다문화교육 성과 나눔 워크숍을 개최함",
+        "이주배경학생 증가에 따른 다문화 감수성 교육 방향을 모색함",
+        "현장 실천 사례 공유 및 분임 토의를 진행함",
+        "워크숍 논의 결과를 2027년 다문화교육 계획 수립에 반영할 예정임"
+      ],
+      "analysisPoints": [
+        "이주배경학생 증가에 대응하여 다문화 감수성 교육의 방향성을 모색하고 현장 실천 사례를 공유함.",
+        "유·초 연계 다문화교육 및 한국어 진단 체계 등 다각적인 영역에서의 맞춤형 교육 체계 구축이 강조됨.",
+        "워크숍을 통한 현장 의견 수렴 결과를 차년도 교육 계획 수립에 직접 반영하는 환류 체계를 보여줌."
+      ],
+      "applicationReviewPoints": [
+        "이주배경유아 교육자료 및 유·초 이음 다문화교육 사례를 참고하여 전북 지역 내 다문화 연계 교육 방안을 검토할 수 있음.",
+        "한국어 진단 체계 및 학교 유형별 맞춤형 지원 방안의 전북 교육 현장 적용 가능성을 비교해 볼 수 있음."
+      ],
+      "sourceFacts": [
+        "2026년 12월 4일 대구세계시민교육센터에서 워크숍 개최",
+        "참석자는 선도 연구학교 및 한국어학급 담당 교원, 다문화교육 지원단 등 150여 명임",
+        "공유된 실천 사례는 이주배경유아 교육자료, 유·초 이음 다문화교육, 한국어 진단 체계 등 4개 영역임",
+        "2027년 다문화교육 계획에 학교 유형별 맞춤 지원 및 교육 체계 구축 반영 예정"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.95
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1
+      }
+    },
+    {
+      "newsId": "jeju-070d2adde94c1eef",
+      "sourceId": "jeju",
+      "source": "제주특별자치도교육청",
+      "title": "세출 조정으로 재정 효율 높이고 현장 지원 더하다",
+      "date": "2026-12-04",
+      "url": "https://www.jje.go.kr/pro/board/view.jje?boardId=BBS_0000215&menuCd=DOM_000000203000000000&paging=ok&startPage=1&dataSid=1488297",
+      "category": "정책·행정",
+      "importance": 2,
+      "selectionReason": "교육청의 추가경정예산안 편성 및 재정 운용 방향은 교육행정의 핵심적인 정책 및 예산 변화에 해당합니다.",
+      "summaryPoints": [
+        "제주특별자치도교육청이 2026년 제3회 추가경정예산안을 편성함",
+        "지방세 재추계 및 목적재원 변동사항을 반영하여 재정을 조정함",
+        "학생용 스마트기기 보급 및 학교 CCTV 설치 등 신규 재정수요를 반영함",
+        "시설사업비 집행 잔액 감액 및 세출예산을 정비함"
+      ],
+      "analysisPoints": [
+        "세입 변동과 집행 잔액 감액을 통해 재정 운영의 효율성을 극대화하고 현장 필수 수요에 재원을 재배분함.",
+        "스마트기기 보급, 학교 안전, 체육활동 여건 개선 등 학생 중심의 교육환경 개선에 우선순위를 둠."
+      ],
+      "applicationReviewPoints": [
+        "연말 추가경정예산 편성 시 시설사업비 집행 잔액을 감액 조정하여 현장 밀착형 교육사업에 재투자하는 방안을 비교해 볼 수 있음.",
+        "학교 CCTV 설치 및 체육활동 여건 개선 등 안전·체육 분야의 재원 배분 우선순위를 검토할 필요가 있음."
+      ],
+      "sourceFacts": [
+        "2026년 제3회 추가경정예산 총규모는 1조 6,857억 원임",
+        "지방교육세 51억 원 감액 및 도세전입금 12억 원 증액 반영",
+        "학생용 스마트기기 보급에 7억 원, 학교 CCTV 설치 지원에 9억 원 편성",
+        "교육시설환경개선기금 전입금 96억 원 감액",
+        "제주과학탐구체험관 환경개선 14억 원, 초등학교 체육활동 여건 개선 6억 원 등 교육사업비 증액"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.95
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1
+      }
+    },
+    {
+      "newsId": "chungbuk-5f16d9b353b65d00",
+      "sourceId": "chungbuk",
+      "source": "충청북도교육청",
+      "title": "윤건영 교육감, 공정한 평가문화 조성과 교육과정의 근본적 변화 강조",
+      "date": "2026-12-04",
+      "url": "https://www.cbe.go.kr/news/na/ntt/selectNttInfo.do?nttSn=1583798&bbsId=1158&mi=10301",
+      "category": "교육과정·수업",
+      "importance": 2,
+      "selectionReason": "평가 공정성 확보를 위한 제도 개선 및 AI 시대 교육과정 변화라는 정책적 방향성을 제시함.",
+      "summaryPoints": [
+        "충북교육감이 평가 공정성 확보와 교육과정의 근본적 변화를 강조함",
+        "평가 부정행위 방지를 위해 제도 개선, 기술 보완, 가치의식 전환을 제시함",
+        "AI 시대에 맞춰 교육목표와 지도방법을 포함한 교육과정 개편을 당부함",
+        "학생 자정 노력과 학교 문화 정착을 위한 지원을 강조함"
+      ],
+      "analysisPoints": [
+        "AI 시대에 부합하는 사고력 및 문제해결력 중심의 수업과 평가 체제 전환의 필요성을 제시함.",
+        "평가 공정성 확보를 위해 제도적 개선, 기술적 보완과 더불어 학생의 자정 노력 등 가치 중심의 접근을 강조함.",
+        "평가전문교사제 도입 및 서·논술형 평가 확대를 위한 대외 협력 등 구체적인 실행 방안을 모색함."
+      ],
+      "applicationReviewPoints": [
+        "평가전문교사제 도입 및 서·논술형 평가로의 전환을 위한 지원 체계를 전북 교육 여건에 맞춰 검토해 볼 수 있음.",
+        "AI 시대에 대응한 사고력 중심의 수업 및 평가 방법 개선 방안을 비교 분석할 필요가 있음."
+      ],
+      "sourceFacts": [
+        "평가 공정성 확보를 위해 국가 차원의 명확한 기준과 기술 지원 필요성 언급",
+        "학생 스스로 공정의 가치를 실천하는 자정 노력 강조",
+        "평가전문교사제 도입 제안 및 서·논술형 평가 전환 업무협약 추진 중",
+        "AI 시대에 대비한 사고력과 문제해결력 중심의 수업 및 평가 변화 필요"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.95
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1
+      }
+    },
+    {
+      "newsId": "incheon-cda9e97989e43c6b",
+      "sourceId": "incheon",
+      "source": "인천광역시교육청",
+      "title": "인천광역시교육청, 2027년 인천교육 정책설명회 개최 … 읽걷쓰 AI 로 여는 미래교육 방향 제시",
+      "date": "2026-12-04",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?nttSn=3390681&bbsId=1519&mi=11620",
+      "category": "정책·행정",
+      "importance": 2,
+      "selectionReason": "교육청의 차기 연도 주요 교육 정책 방향과 비전을 제시하는 정책 설명회로 교육행정 전반에 영향을 미침.",
+      "summaryPoints": [
+        "인천광역시교육청이 2027년 인천교육 정책설명회를 개최함",
+        "읽걷쓰 AI를 활용한 미래교육 방향과 5대 교육 비전을 제시함",
+        "학교 현장 지원 강화 및 교육활동 보호 체계를 구축함",
+        "2027년 3월부터 학교폭력 갈등조정 모델을 중학교까지 확대 운영함"
+      ],
+      "analysisPoints": [
+        "독서·인문학적 소양과 디지털 기술을 결합한 독창적인 미래교육 방향성을 제시함.",
+        "교육활동 보호를 위한 통합관리시스템 구축 및 학교폭력 갈등조정 모델 확대를 통해 안전한 교육환경 조성을 도모함.",
+        "온라인 채용시스템 및 IoT 기반 설비 관리 등 기술을 활용한 학교 업무 경감 방안을 추진함."
+      ],
+      "applicationReviewPoints": [
+        "교육활동 보호를 위한 통합관리시스템 구축 사례를 분석하여 전북형 교육활동 보호 지원 체계에 적용할 수 있는지 검토할 수 있음.",
+        "학교 업무 경감을 위한 온라인 채용시스템 및 IoT 기반 시설 관리 시범사업의 도입 타당성을 비교해 볼 수 있음.",
+        "학교폭력 갈등조정 모델의 확대 운영 사례를 참고하여 전북 내 갈등조정 지원 방안을 검토할 필요가 있음."
+      ],
+      "sourceFacts": [
+        "정책설명회는 12월 3일, 4일, 9일 3회에 걸쳐 교원 및 행정실장 1,500여 명 대상 개최",
+        "인천교육 5대 방향은 올바로, 결대로, 세계로, 평화로, 미래로임",
+        "교육활동 보호를 위해 통합관리시스템 이어봄 구축",
+        "학교 업무 경감을 위해 온라인 채용시스템 개통 및 IoT 기반 냉난방기 유지관리 시범사업 추진"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.95
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1
+      }
+    },
+    {
+      "newsId": "moe-6fd140d7d53b3988",
+      "sourceId": "moe",
+      "source": "교육부",
+      "title": "학교에서 대학까지, 교육부·과기정통부가 인공지능 인재양성을 뒷받침합니다",
+      "date": "2026-12-04",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107991&lev=0&m=020402&s=moe",
+      "category": "디지털·AI",
+      "importance": 2,
+      "selectionReason": "교육부와 과기정통부가 협력하여 국가 차원의 인공지능 인재양성 전략과 학교 현장 활용 가이드를 마련하는 정책적 변화를 담고 있습니다.",
+      "summaryPoints": [
+        "교육부와 과학기술정보통신부가 인공지능 인재양성 협력 전담팀 제2차 회의를 개최함",
+        "학교 현장의 생성형 AI 활용을 지원하기 위한 학생·교사용 안내서를 연내 배포할 예정임",
+        "AI 거점대학, 중심대학, 과학기술원 간 교육과정 공유 및 공동연구 등 협력 방안을 논의함",
+        "국가 인공지능 인재양성 전략의 주요 방향을 공유하고 향후 세부 추진방안을 보완할 계획임"
+      ],
+      "analysisPoints": [
+        "교육부와 과학기술정보통신부의 협업을 통해 초·중등부터 대학까지 연계되는 국가 차원의 인공지능 인재양성 체계가 강화되는 추세임",
+        "학교 현장의 안전한 생성형 AI 활용을 지원하기 위해 학생용과 교사용으로 구분된 맞춤형 가이드라인이 개발 및 배포될 예정임",
+        "AI 거점대학, 중심대학, 과학기술원 간의 교육과정 공유 및 공동연구 등 고등교육 단계에서의 AI 협력 모델이 구체화되고 있음"
+      ],
+      "applicationReviewPoints": [
+        "교육부에서 배포할 예정인 초·중등 생성형 AI 활용 가이드를 분석하여 관내 학교 현장의 AI 활용 기준에 반영하는 방안을 검토할 수 있음",
+        "정부의 AI 거점·중심대학 육성 정책과 연계하여 지역 대학과의 협력을 통한 초·중등 AI 교육 지원 방안을 비교해 볼 수 있음"
+      ],
+      "sourceFacts": [
+        "2026년 12월 4일 서울스퀘어에서 교육부와 과기정통부 차관 공동 주재로 전담팀 회의 개최",
+        "초·중등 생성형 AI 활용 가이드는 학생용과 교사용으로 구분하여 개발 중임",
+        "AI 거점대학은 부산대, 전남대, 충남대 3개교가 지정되어 있음",
+        "AI 중심대학은 총 18개교가 참여하며 2026년 기준 255억 원 규모로 지원함",
+        "AI 단과대학은 4대 과학기술원을 대상으로 하며 2026년 KAIST를 시작으로 확대 예정임",
+        "12월 중 인공지능 거점대학 간담회를 통해 대학 간 협력 확대 방안을 논의할 예정임"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.95
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1
+      }
+    }
+  ],
+  "ownOfficeItems": [
+    {
+      "newsId": "jeonbuk-1593789616953096",
+      "sourceId": "jeonbuk",
+      "source": "전북특별자치도교육청",
+      "title": "내년 초등 교육과정 지역화·다양화·특성화에 중점",
+      "date": "2026-12-04",
+      "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1221059",
+      "summaryPoints": [
+        "2027학년도 초등 교육과정 설명회를 개최하여 지역화·특성화·다양화 중심의 교육과정 운영 방향을 안내함.",
+        "학교 자율시간 활성화 및 지역 연계 교육과정 설계를 통해 학생 맞춤형 교육 지원을 강화할 예정임."
+      ],
+      "confidence": {
+        "summary": 1
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1
+      }
+    },
+    {
+      "newsId": "jeonbuk-df0259ba11cfb193",
+      "sourceId": "jeonbuk",
+      "source": "전북특별자치도교육청",
+      "title": "“학교 관리자와 함께 건강한 교육급식 문화 조성”",
+      "date": "2026-12-04",
+      "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1221058",
+      "summaryPoints": [
+        "도내 학교 관리자를 대상으로 학교급식 공감 소통의 장을 열어 교육급식 정책 방향과 우수사례를 공유함.",
+        "학생 중심의 안전하고 건강한 급식 환경 조성을 위해 학교 관리자의 리더십과 교육공동체 협력을 강조함."
+      ],
+      "confidence": {
+        "summary": 1
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1
+      }
+    },
+    {
+      "newsId": "jeonbuk-b1d2dcab24e2dd71",
+      "sourceId": "jeonbuk",
+      "source": "전북특별자치도교육청",
+      "title": "전북교육청, 결핵 퇴치 위한 따뜻한 나눔 동참",
+      "date": "2026-12-04",
+      "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1221063",
+      "summaryPoints": [
+        "대한결핵협회 전북특별자치도지부에 결핵 퇴치 성금을 전달하고 크리스마스 씰 모금 운동에 동참함.",
+        "학생 건강 증진과 감염병 예방을 위한 보건교육 및 안전한 학교 환경 조성을 지속할 예정임."
+      ],
+      "confidence": {
+        "summary": 1
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1
+      }
+    },
+    {
+      "newsId": "jeonbuk-ed70146d1283686b",
+      "sourceId": "jeonbuk",
+      "source": "전북특별자치도교육청",
+      "title": "“나에게 맞는 공부 방법 찾고 배움 이어가는 힘 키워요”",
+      "date": "2026-12-04",
+      "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1221060",
+      "summaryPoints": [
+        "중등교원 대상 학습코칭 성장 실천 나눔회를 개최하여 자기주도적 학습습관 형성 우수사례를 공유함.",
+        "학습코칭 전문인력 양성 및 사례집 보급을 통해 학생의 학습 역량 강화를 지속적으로 지원할 계획임."
+      ],
+      "confidence": {
+        "summary": 1
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1
+      }
+    }
+  ],
+  "omittedItems": [
+    {
+      "newsId": "ulsan-c5bc2283cdf99c43",
+      "sourceId": "ulsan",
+      "source": "울산광역시교육청",
+      "title": "[울산교육청] 조용식 울산교육감, “교육 현장 의견 반영 안 된 교부금법 개편에 깊은 유감”",
+      "url": "https://use.go.kr/news/user/bbs/BD_selectBbs.do?q_bbsSn=1005&q_bbsDocNo=20261206153807488",
+      "code": "ROUTINE_CLUSTER",
+      "reason": "여러 기관이 같은 날 발표한 같은 종류의 중요도 낮은 정기 안내로 제외합니다."
+    },
+    {
+      "newsId": "gyeongnam-3f67f5e6b1a058fd",
+      "sourceId": "gyeongnam",
+      "source": "경상남도교육청",
+      "title": "경남교육청, 교부금법 개정에 깊은 유감…“학생의 학력·인성·안전은 지키겠다”",
+      "url": "https://www.gne.go.kr/pr/user/bbs/BD_selectBbs.do?q_bbsSn=1350&q_bbsDocNo=20261204085401241",
+      "code": "ROUTINE_CLUSTER",
+      "reason": "여러 기관이 같은 날 발표한 같은 종류의 중요도 낮은 정기 안내로 제외합니다."
+    },
+    {
+      "newsId": "daejeon-008478cb1ddfd617",
+      "sourceId": "daejeon",
+      "source": "대전광역시교육청",
+      "title": "오석진 대전교육감, 지방교육재정교부금 개편 바로 알리기 나서(기획예산과)",
+      "url": "https://www.dje.go.kr/boardCnts/view.do?boardSeq=3368901&boardID=8&m=040201&s=dje&lev=0&searchType=null&statusYN=W&page=1&opType=N&prntBoardID=0&prntBoardSeq=0&prntLev=0",
+      "code": "ROUTINE_CLUSTER",
+      "reason": "여러 기관이 같은 날 발표한 같은 종류의 중요도 낮은 정기 안내로 제외합니다."
+    },
+    {
+      "newsId": "jeju-c8709769e5ed1b78",
+      "sourceId": "jeju",
+      "source": "제주특별자치도교육청",
+      "title": "제주교육청, 지방교육재정교부금 개편 법안 통과에 깊은 유감",
+      "url": "https://www.jje.go.kr/pro/board/view.jje?boardId=BBS_0000215&menuCd=DOM_000000203000000000&paging=ok&startPage=1&dataSid=1488816",
+      "code": "ROUTINE_CLUSTER",
+      "reason": "여러 기관이 같은 날 발표한 같은 종류의 중요도 낮은 정기 안내로 제외합니다."
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "issues": [],
+    "checks": {
+      "ownOfficeExcludedFromTrendAnalysis": true,
+      "ownOfficeAllIncluded": true,
+      "ownOfficeSummariesVerified": true,
+      "publishedItemsVerified": true,
+      "sourceWindowMatches": true
+    }
+  },
+  "providerErrors": {
+    "facts": [],
+    "ownOfficeSummaries": [],
+    "analysis": [],
+    "verification": [],
+    "repairs": [],
+    "repairVerifications": []
+  },
+  "trace": [
+    {
+      "step": "extract_facts",
+      "status": "success",
+      "startedAt": "2026-12-06T22:00:59+00:00",
+      "durationMs": 19280
+    },
+    {
+      "step": "summarize_own_office",
+      "status": "success",
+      "startedAt": "2026-12-06T22:01:18+00:00",
+      "durationMs": 1984
+    },
+    {
+      "step": "analyze_trends",
+      "status": "success",
+      "startedAt": "2026-12-06T22:01:20+00:00",
+      "durationMs": 73425
+    },
+    {
+      "step": "verify_report",
+      "status": "success",
+      "startedAt": "2026-12-06T22:02:34+00:00",
+      "durationMs": 8101
+    }
+  ],
+  "rendering": {
+    "canonical": "json",
+    "html": "오늘의 교육동향 (20261207).html",
+    "hwpx": "오늘의 교육동향 (20261207).hwpx",
+    "hwpxValidation": {
+      "hardGates": {
+        "package_validation": "pass",
+        "document_errors": "pass",
+        "schema_lint": "pass",
+        "reopen": "pass",
+        "editor_open_safety": "pass",
+        "id_integrity": "pass"
+      },
+      "packageOk": true,
+      "documentOk": true,
+      "reopenedOk": true,
+      "visualReviewRequired": true
+    }
+  }
+}
