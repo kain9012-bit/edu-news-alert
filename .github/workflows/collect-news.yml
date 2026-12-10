@@ -23,7 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deploy_retry.outputs.page_url || steps.deploy_first.outputs.page_url }}
 
     steps:
       - name: Check out repository
@@ -186,6 +186,18 @@ jobs:
           path: public
 
       - name: Deploy Pages
+        id: deploy_first
         if: steps.bizday.outputs.run == 'true'
-        id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      # 깃허브가 방금 올린 묶음을 바로 못 찾는 일시 오류("No artifacts named github-pages")가
+      # 가끔 난다(11/24~12/4 사이 6번). 실패하면 잠시 쉬었다 같은 묶음으로 한 번 더 반영한다.
+      - name: Wait before retrying Pages deploy
+        if: steps.bizday.outputs.run == 'true' && steps.deploy_first.outcome == 'failure'
+        run: sleep 30
+
+      - name: Deploy Pages (retry)
+        id: deploy_retry
+        if: steps.bizday.outputs.run == 'true' && steps.deploy_first.outcome == 'failure'
         uses: actions/deploy-pages@v4
