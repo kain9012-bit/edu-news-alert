@@ -14,6 +14,8 @@ GeminiClient와 같은 모양(provider, ensure_model, generate_json, usage)을 �
 from __future__ import annotations
 
 import json
+import sys
+import time
 from typing import Any
 
 import requests
@@ -68,8 +70,34 @@ class OpenRouterClient:
             "X-Title": self.title,
         }
 
+    # 일시적인 네트워크 오류·과부하에 다시 시도하는 간격(초). 마지막 시도 뒤에는 쉬지 않는다.
+    # 2026-12-09 06시대에 모델 목록 조회가 20초 동안 응답이 없어 선별 전체가 멈췄다.
+    RETRY_DELAYS = (5, 20)
+    RETRY_STATUS = {408, 429, 500, 502, 503, 504}
+
     def ensure_model(self) -> None:
-        response = requests.get(f"{API_BASE}/models", headers=self._headers(), timeout=20)
+        """모델 이름이 맞는지 미리 확인한다.
+
+        사전 점검일 뿐이므로, 연결이 끝내 안 되면 경고만 남기고 넘어간다.
+        진짜로 막힌 것이면 뒤이은 실제 호출에서 드러난다.
+        키 오류(401 등)나 모델 이름 오류는 지금처럼 바로 멈춘다.
+        """
+        response = None
+        for attempt, delay in enumerate((*self.RETRY_DELAYS, None), start=1):
+            try:
+                response = requests.get(f"{API_BASE}/models", headers=self._headers(), timeout=30)
+            except requests.RequestException as exc:
+                response = None
+                print(f"OpenRouter 모델 목록 조회 {attempt}회 실패: {type(exc).__name__}", file=sys.stderr)
+            else:
+                if response.status_code not in self.RETRY_STATUS:
+                    break
+                print(f"OpenRouter 모델 목록 조회 {attempt}회 실패: {response.status_code}", file=sys.stderr)
+            if delay is not None:
+                time.sleep(delay)
+        if response is None or response.status_code in self.RETRY_STATUS:
+            print("OpenRouter 모델 확인을 건너뜁니다(연결 불안정). 본 호출에서 다시 시도합니다.", file=sys.stderr)
+            return
         if not response.ok:
             raise OpenRouterError(
                 f"OpenRouter 모델 목록 조회 실패 ({response.status_code}): {response.text[:300]}"
@@ -87,12 +115,25 @@ class OpenRouterClient:
     )
 
     def _post(self, body: dict[str, Any]) -> requests.Response:
-        return requests.post(
-            f"{API_BASE}/chat/completions",
-            headers=self._headers(),
-            json=body,
-            timeout=self.timeout_seconds,
-        )
+        """연결 끊김·시간 초과·과부하(429·5xx)는 잠시 쉬었다 다시 보낸다."""
+        for attempt, delay in enumerate((*self.RETRY_DELAYS, None), start=1):
+            try:
+                response = requests.post(
+                    f"{API_BASE}/chat/completions",
+                    headers=self._headers(),
+                    json=body,
+                    timeout=self.timeout_seconds,
+                )
+            except requests.RequestException as exc:
+                if delay is None:
+                    raise
+                print(f"OpenRouter 요청 {attempt}회 실패: {type(exc).__name__} — 다시 시도", file=sys.stderr)
+            else:
+                if response.status_code not in self.RETRY_STATUS or delay is None:
+                    return response
+                print(f"OpenRouter 요청 {attempt}회 실패: {response.status_code} — 다시 시도", file=sys.stderr)
+            time.sleep(delay)
+        raise AssertionError("unreachable")
 
     def _read(self, response: requests.Response) -> str:
         if not response.ok:
