@@ -1,0 +1,775 @@
+{
+  "metadata": {
+    "reportId": "20261213T220206Z-3001b05e",
+    "title": "오늘의 교육동향",
+    "status": "completed",
+    "generatedAt": "2026-12-13T22:02:06+00:00",
+    "windowStart": "2026-12-11T06:00:00+09:00",
+    "windowEnd": "2026-12-14T06:00:00+09:00",
+    "windowHours": 72,
+    "selectionRunId": "20261213T211335Z-8ae74e77",
+    "sourceCount": 18,
+    "eligibleCount": 13,
+    "publishedCount": 13,
+    "omittedCount": 0,
+    "ownOfficeEligibleCount": 5,
+    "ownOfficePublishedCount": 5,
+    "qualityExcludedCount": 0,
+    "factModel": "google/gemini-3.1-flash-lite",
+    "analysisModel": "google/gemini-3.5-flash",
+    "verifierModel": "google/gemini-3.1-flash-lite",
+    "summaryOnlyCount": 0,
+    "ownOfficeReviewCount": 0,
+    "usage": {
+      "stages": {
+        "facts": {
+          "model": "google/gemini-3.1-flash-lite",
+          "requests": 6,
+          "promptTokenCount": 16850,
+          "candidatesTokenCount": 4478,
+          "thoughtsTokenCount": 0,
+          "totalTokenCount": 21328
+        },
+        "analysis": {
+          "model": "google/gemini-3.5-flash",
+          "requests": 4,
+          "promptTokenCount": 6476,
+          "candidatesTokenCount": 2775,
+          "thoughtsTokenCount": 8797,
+          "totalTokenCount": 18048
+        },
+        "verification": {
+          "model": "google/gemini-3.1-flash-lite",
+          "requests": 5,
+          "promptTokenCount": 21536,
+          "candidatesTokenCount": 1042,
+          "thoughtsTokenCount": 0,
+          "totalTokenCount": 22578
+        }
+      },
+      "total": {
+        "requests": 15,
+        "promptTokenCount": 44862,
+        "candidatesTokenCount": 8295,
+        "thoughtsTokenCount": 8797,
+        "totalTokenCount": 61954
+      }
+    },
+    "estimatedCostUsd": 0.131739
+  },
+  "items": [
+    {
+      "newsId": "chungnam-f0a52370e4e9ba6f",
+      "sourceId": "chungnam",
+      "source": "충청남도교육청",
+      "title": "충남교육청, 학교 안전관리 강화 대책 업무협의회 추진",
+      "date": "2026-12-11",
+      "url": "https://news.cne.go.kr/news/view.do?bbs_id=S2N1&bbs_seq=830803",
+      "category": "안전·시설",
+      "importance": 4,
+      "selectionReason": "학교 안전관리 강화 대책으로 비상벨 설치, CCTV 확충, 교직원 보호 체계 마련 등 도내 모든 학교에 적용되는 구체적인 안전 정책을 포함하고 있습니다.",
+      "summaryPoints": [
+        "학교 안전관리 강화 대책 업무협의회 개최",
+        "2027년 2월까지 도내 모든 학교 관리실에 비상벨 설치 완료 예정",
+        "주요 출입구 지능형 CCTV 확충 및 방문자 출입 관리 절차 강화",
+        "2027년 상반기 외부인 침입 대비 모의 훈련 실시 예정",
+        "위협 노출 교직원 보호를 위한 교육청 직접 대응 체계 마련"
+      ],
+      "analysisPoints": [
+        "학교 안전 강화를 위해 비상벨 설치, 지능형 CCTV 확충, 사전 예약제 등 다각적인 물리적·제도적 보안 대책을 통합적으로 추진함",
+        "외부인 침입 대비 모의 훈련 및 교육청 직접 대응 체계 마련을 통해 교직원 보호와 위기 대응의 실효성을 높이고자 함",
+        "안전관리 체계의 지속 가능성을 확보하기 위해 조직 개편 검토 등 행정적 기반 마련을 병행함"
+      ],
+      "applicationReviewPoints": [
+        "도내 학교의 관리실 비상벨 설치 현황 및 지능형 CCTV 확충 필요성을 검토해 볼 수 있음",
+        "학교 방문자 사전 예약제 및 방문증 발급 제도의 도입 효과와 현장 적용 가능성을 분석해 볼 수 있음",
+        "외부인 침입 대비 모의 훈련 및 위협 노출 교직원 보호를 위한 교육청 차원의 대응 체계 구축 방안을 검토할 필요가 있음"
+      ],
+      "sourceFacts": [
+        "충남교육청 학교 안전관리 강화 대책 업무협의회 개최",
+        "2027년 2월까지 도내 모든 학교 관리실 비상벨 설치",
+        "주요 출입구 지능형 CCTV 확충",
+        "학교 방문자 사전 예약 및 방문증 발급 제도 도입",
+        "2027년 상반기 외부인 침입 대비 모의 훈련 실시",
+        "학교 안전관리 체계 구축을 위한 조직 개편 검토",
+        "위협 노출 교직원 대상 교육청 직접 대응 체계 마련"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 1.0
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1
+      }
+    },
+    {
+      "newsId": "gyeongbuk-660d7c00405b44ca",
+      "sourceId": "gyeongbuk",
+      "source": "경상북도교육청",
+      "title": "[유초등교육과]경북교육청, 2028학년도 '건강한 생활' 교과 도입 대비 놀이‧신체활동 중심 교육에 앞장선다",
+      "date": "2026-12-11",
+      "url": "https://www.gbe.kr/news/na/ntt/selectNttInfo.do?nttSn=1671842&bbsId=4744&mi=17643&searchCate=761",
+      "category": "교육과정·수업",
+      "importance": 3,
+      "selectionReason": "교육청 차원에서 어린이 놀 권리 보장 정책 수립을 위해 설문조사 결과를 발표하고 향후 정책 방향을 모색하는 자료입니다.",
+      "summaryPoints": [
+        "2027년 어린이 놀 권리 보장 지원을 위한 교육공동체 설문조사 결과 발표",
+        "2028학년도 초등학교 1~2학년 건강한 생활 교과 도입 대비",
+        "놀이 및 신체활동 중심 교육과정 강화 계획",
+        "2027년 어린이 놀 권리 보장 지원 계획 수립 및 현장 지원 확대"
+      ],
+      "analysisPoints": [
+        "2028학년도 초등 1~2학년 건강한 생활 교과 도입에 대비하여 놀이 및 신체활동 중심의 교육과정 선제적 강화가 요구됨",
+        "교육공동체 설문조사를 바탕으로 수요를 파악하고 놀이 환경 조성 및 교수 학습자료 개발 등 체계적인 지원 계획을 수립함"
+      ],
+      "applicationReviewPoints": [
+        "2028학년도 신설 교과 도입에 대비한 놀이 및 신체활동 중심 교육과정 운영 현황을 점검해 볼 수 있음",
+        "어린이 놀 권리 보장 및 놀이 환경 조성을 위한 교육공동체 의견 수렴 방안을 검토할 필요가 있음"
+      ],
+      "sourceFacts": [
+        "2027년 어린이 놀 권리 보장 지원을 위한 교육공동체 설문조사 실시",
+        "설문조사 기간 2026년 11월 16일부터 12월 4일까지",
+        "설문조사 참여 인원 총 6,595명",
+        "2028학년도 초등학교 1~2학년 건강한 생활 교과 도입 예정",
+        "놀이 및 신체활동 중심 교육과정 강화 계획",
+        "2027년 어린이 놀 권리 보장 지원 계획에 놀이 환경 조성 및 교수 학습자료 개발 포함"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 1.0
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1
+      }
+    },
+    {
+      "newsId": "jngj_s1n1-56c6ccbe14a42c3e",
+      "sourceId": "jngj_s1n1",
+      "source": "전남광주통합특별시교육청",
+      "title": "목포고‧목포여고 이전 부지, 시민과 함께 미래 그린다",
+      "date": "2026-12-11",
+      "url": "https://www.jngjedu.kr/news/articleView.html?idxno=301304",
+      "category": "정책·행정",
+      "importance": 3,
+      "selectionReason": "학교 통합 및 이전 부지 활용이라는 교육청 차원의 대규모 시설 정책 및 지역사회 연계 사업으로 행정적 중요도가 높음.",
+      "summaryPoints": [
+        "목포고·목포여고 이전 부지 활용방안 타당성 조사 및 기본계획 수립 용역 착수",
+        "2028년 3월 통합·이설에 대비한 부지 활용 방안 모색",
+        "목포고 및 옛 청호중 부지는 복합컨벤션시설 활용 검토",
+        "목포여고 부지는 교육 중심 복합커뮤니티시설 및 교육지원청 이전 검토"
+      ],
+      "analysisPoints": [
+        "학교 통합 및 이설로 발생하는 유휴 부지를 지역사회와 연계한 복합시설로 재창출하여 공간 활용도를 극대화함",
+        "타당성 조사 용역과 사업추진협의체 운영을 통해 지역주민 및 교육공동체의 의견을 체계적으로 수렴하고 반영함"
+      ],
+      "applicationReviewPoints": [
+        "도내 학교 이전 및 통합에 따른 유휴 부지 활용 시 복합커뮤니티시설이나 교육지원청 이전 등 다각적 활용 방안을 비교해 볼 수 있음",
+        "유휴 부지 개발 과정에서 지역주민과 교육공동체의 의견을 수렴하기 위한 협의체 운영 모델을 검토할 필요가 있음"
+      ],
+      "sourceFacts": [
+        "목포고·목포여고 이전 부지 활용방안 타당성 조사 및 기본계획 수립 용역 착수",
+        "2028년 3월 목포고와 목포여고 통합·이설 예정",
+        "목포고 및 옛 청호중 부지 복합컨벤션시설 활용 구상",
+        "목포여고 부지 교육 중심 복합커뮤니티시설 활용 및 교육지원청 이전 검토",
+        "지역주민 및 교육공동체 의견 수렴을 위한 사업추진협의체 운영"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 1.0
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1
+      }
+    },
+    {
+      "newsId": "incheon-2dcf549eb7f8289b",
+      "sourceId": "incheon",
+      "source": "인천광역시교육청",
+      "title": "인천광역시교육청, 한경국립대학교와 장애인 교원 양성·배치 활성화 협력",
+      "date": "2026-12-11",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?nttSn=3392096&bbsId=1519&mi=11620",
+      "category": "교원·인사",
+      "importance": 3,
+      "selectionReason": "장애인 교원 양성 및 배치 활성화를 위한 업무협약으로, 교원 정책 및 고용 지원 체계 구축이라는 제도적 변화를 포함함.",
+      "summaryPoints": [
+        "인천광역시교육청-한경국립대학교 장애인 교원 양성 및 배치 활성화 업무협약 체결",
+        "장애인 교원 편의 지원 강화 및 양성체계 구축",
+        "장애인 교원 대상 연수 운영 및 학술토론회 개최",
+        "장애인 교원의 안정적인 교육활동을 위한 지속적 지원체계 마련"
+      ],
+      "analysisPoints": [
+        "대학과의 협력을 통해 장애인 교원의 양성부터 배치, 연수 및 편의 지원까지 아우르는 종합적인 지원 체계를 구축함",
+        "장애학생 대상 교원 양성 과정 연계 및 학술 연구를 병행하여 장애인 교원 정책의 지속 가능성과 전문성을 확보함"
+      ],
+      "applicationReviewPoints": [
+        "장애인 교원의 편의 지원 및 전문성 향상을 위한 대학 연계 협력 체제 구축 방안을 검토해 볼 수 있음",
+        "장애학생 대상 교원 양성 과정 안내 및 연계 프로그램의 도입 가능성을 확인할 필요가 있음"
+      ],
+      "sourceFacts": [
+        "인천광역시교육청과 한경국립대학교 업무협약 체결",
+        "장애인 교원 편의 지원 강화",
+        "장애인 교원 양성체계 구축 및 양성 배출",
+        "장애학생 대상 교원 양성 과정 안내 및 연계",
+        "장애인 교원 대상 연수 운영",
+        "장애인 교원 양성 배치 활성화를 위한 연구 및 학술토론회 개최"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 1.0
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1
+      }
+    },
+    {
+      "newsId": "chungnam-4ad4d3a1a4f489ae",
+      "sourceId": "chungnam",
+      "source": "충청남도교육청",
+      "title": "충남교육청, 한서대·건양대와 고교-대학 학점 인정 업무 협약식 개최",
+      "date": "2026-12-11",
+      "url": "https://news.cne.go.kr/news/view.do?bbs_id=S2N1&bbs_seq=830801",
+      "category": "진로·직업교육",
+      "importance": 3,
+      "selectionReason": "고교-대학 연계 학점 인정 체제의 지역적 확대 및 운영 방식의 구체적 변화를 담고 있어 교육과정 운영 정책에 해당함.",
+      "summaryPoints": [
+        "충남교육청이 한서대·건양대와 고교-대학 연계 학점 인정 업무협약을 체결함",
+        "대학이 심화 과목을 개설하고 고등학생이 주말에 대면 수업을 수강하는 방식임",
+        "이수 시 고교 학점과 대학 학점을 동시에 인정받을 수 있음",
+        "참여 대학이 기존 5개에서 7개로 확대되며 서부·남부권까지 운영 지역이 넓어짐",
+        "2027학년도부터 한서대는 항공, 건양대는 보건 의료 분야 과목을 운영할 예정임"
+      ],
+      "analysisPoints": [
+        "고교학점제 전면 도입에 대응하여 대학의 전문 인프라를 활용한 학교 밖 교육과정 운영 모델을 제시함",
+        "지리적 여건에 따른 교육 격차 해소를 위해 대학 연계 학점 인정 체제를 소외 지역으로 확대한 점이 돋보임",
+        "대학에 학교 밖 교육 기관 지위를 부여하여 고교 학점과 대학 학점을 동시에 인정받을 수 있는 제도적 기반을 마련함"
+      ],
+      "applicationReviewPoints": [
+        "전북 지역 대학과의 연계를 통한 고교-대학 학점 인정 체제 구축 및 운영 현황을 점검해 볼 수 있음",
+        "항공, 보건 의료 등 지역 대학의 특성화 분야와 연계한 고교 학점제 과목 개설 및 학교 밖 교육 기관 지정 방안을 검토할 수 있음",
+        "도내 교육 소외 지역 학생들의 과목 선택권 확대를 위해 대학 연계 대면 수업의 지역적 확대 가능성을 확인해 볼 필요가 있음"
+      ],
+      "sourceFacts": [
+        "충남교육청, 한서대, 건양대 업무협약 체결",
+        "고교-대학 연계 학점 인정 체제 도내 서부·남부권 확대",
+        "현재 5개 대학 12개 과목, 47개교 학생 155명 수강 중",
+        "협약으로 참여 대학 총 7개로 증가",
+        "한서대 항공 분야, 건양대 보건 의료 분야 과목 개발",
+        "협약 대학은 학교 밖 교육 기관 지위 부여"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.95
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1.0
+      }
+    },
+    {
+      "newsId": "chungbuk-2d390dff789077fc",
+      "sourceId": "chungbuk",
+      "source": "충청북도교육청",
+      "title": "윤건영 교육감, 위기학생 조기 발견과 촘촘한 학생 보호 안전망 구축 주문",
+      "date": "2026-12-11",
+      "url": "https://www.cbe.go.kr/news/na/ntt/selectNttInfo.do?nttSn=1584156&bbsId=1158&mi=10301",
+      "category": "학생지원·복지",
+      "importance": 2,
+      "selectionReason": "교육감이 위기학생 조기 발견 및 보호 안전망 구축을 공식적으로 주문한 것은 교육청 차원의 학생 지원 정책 방향을 제시하는 내용입니다.",
+      "summaryPoints": [
+        "윤건영 충북교육감이 위기학생 조기 발견과 맞춤형 지원 강화를 주문함",
+        "겨울방학 중 학생 보호 사각지대가 발생하지 않도록 안전망 구축을 당부함",
+        "학생의 작은 변화에도 관심을 기울여 위기 신호를 조기에 포착할 것을 강조함",
+        "기존 지원 정책 점검 및 관계기관 간 협력을 통한 실효성 제고를 지시함"
+      ],
+      "analysisPoints": [
+        "겨울방학 등 학기 중 대비 돌봄 및 상담 공백이 발생하기 쉬운 시기에 위기학생 보호망을 선제적으로 강화하려는 시도임",
+        "학교, 교육지원청, 지자체, 전문기관 간의 유기적 협력을 통해 위기학생 지원의 실효성을 높이고자 함",
+        "학생의 미세한 변화를 조기에 포착하기 위한 맞춤형 마음건강 정책의 점검 및 보완 필요성을 강조함"
+      ],
+      "applicationReviewPoints": [
+        "방학 기간 중 도내 위기학생 대상 돌봄, 복지, 상담, 치료 지원의 단절 방지 대책을 점검해 볼 수 있음",
+        "지자체 및 전문기관과의 협력을 통한 위기학생 조기 발견 및 통합 지원 체계의 실효성을 확인할 필요가 있음"
+      ],
+      "sourceFacts": [
+        "윤건영 충북교육감 기획회의에서 위기학생 보호 강조",
+        "겨울방학 중 돌봄·복지·상담·치료 지원 단절 방지",
+        "학생마음건강 119, 관심 × 표현 365 정책 점검",
+        "학교·교육지원청·지자체·전문기관 협력 강화"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.9
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1.0
+      }
+    },
+    {
+      "newsId": "jngj_s1n1-cd49a037077a40db",
+      "sourceId": "jngj_s1n1",
+      "source": "전남광주통합특별시교육청",
+      "title": "전남광주교육청, 지자체와 ‘지역교육 혁신’ 힘 모은다",
+      "date": "2026-12-11",
+      "url": "https://www.jngjedu.kr/news/articleView.html?idxno=301316",
+      "category": "지역협력·행사",
+      "importance": 2,
+      "selectionReason": "교육부의 교육혁신선도지역 정책에 따른 지자체 협력 및 예산 확보 등 교육청 차원의 주요 정책 추진 내용을 담고 있습니다.",
+      "summaryPoints": [
+        "전남광주통합특별시교육청이 교육혁신선도지역 운영 및 추가 공모를 위해 지자체와 협력을 강화함",
+        "교육혁신선도지역은 기존 교육발전특구 시범사업이 전환된 형태임",
+        "전국 최다인 8개 지역이 선정되어 향후 5년간 총 900억 원의 사업비를 확보함",
+        "지역별 사업 추진 전략 공유 및 인구감소 시대 지역교육 발전 방안을 논의함"
+      ],
+      "analysisPoints": [
+        "교육발전특구 시범사업을 교육혁신선도지역으로 전환하여 지자체와의 상생 협력을 체계화함",
+        "다년도 대규모 예산 확보를 통해 인구감소 시대에 대응하는 지역 맞춤형 교육 발전 모델의 지속 가능성을 확보함",
+        "교육지원청과 지자체 간의 연찬회 및 컨설팅을 통해 사업 추진 전략을 공유하고 협력 기반을 공고히 함"
+      ],
+      "applicationReviewPoints": [
+        "전북 내 교육발전특구 등 지자체 연계 교육 혁신 사업의 추진 현황 및 예산 확보 방안을 비교해 볼 수 있음",
+        "교육지원청과 지자체 간의 상생 협력을 위한 정례적 소통 채널 및 컨설팅 지원 체계 구축 여부를 확인할 필요가 있음"
+      ],
+      "sourceFacts": [
+        "전남광주통합특별시교육청 교육혁신선도지역 8개 지역 선정",
+        "연간 약 180억 원, 5년간 총 900억 원 사업비 확보",
+        "영암에서 교육지원청-지자체 상생 연찬회 개최",
+        "2027년 추가 공모 대비 컨설팅 및 예산 지원 추진"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.9
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1.0
+      }
+    },
+    {
+      "newsId": "jngj_s1n1-43d72c43cb9296ad",
+      "sourceId": "jngj_s1n1",
+      "source": "전남광주통합특별시교육청",
+      "title": "전남광주특별시교육청·광주경찰청, 학교 안전 합동 점검",
+      "date": "2026-12-11",
+      "url": "https://www.jngjedu.kr/news/articleView.html?idxno=301252",
+      "category": "안전·시설",
+      "importance": 2,
+      "selectionReason": "교육청과 경찰청이 협력하여 학교 안전 및 외부인 출입 관리 체계를 점검하고 개선 방안을 논의하는 정책적 활동으로 판단됨.",
+      "summaryPoints": [
+        "전남광주통합특별시교육청과 광주경찰청이 학교 안전 합동 점검을 실시함",
+        "외부인 출입 관리, 통학로 안전 실태, 방범 시설 등을 점검함",
+        "점검 결과를 바탕으로 학교 주변 순찰 강화 및 안전시설 개선을 추진할 계획임"
+      ],
+      "analysisPoints": [
+        "교육청과 경찰청의 유기적 협업을 통해 학교 안팎의 안전 사각지대를 해소하려는 실무적 접근임",
+        "외부인 출입 통제뿐만 아니라 통학로 안전, 방범 시설 등 종합적인 안전 인프라를 점검함",
+        "현장 점검 결과를 바탕으로 실질적인 순찰 강화 및 시설 개선으로 연계하는 실행력을 보여줌"
+      ],
+      "applicationReviewPoints": [
+        "도내 경찰청 등 유관기관과의 합동 학교 안전 점검 및 순찰 노선 연계 운영 현황을 점검해 볼 수 있음",
+        "학교 주변 통학로 안전 및 방범 시설 개선을 위한 유관기관 협의체 활성화 방안을 검토할 수 있음"
+      ],
+      "sourceFacts": [
+        "하남중학교에서 학생 안전 간담회 및 현장 점검 실시",
+        "외부인 출입 관리 및 통학로 주변 안전 실태 점검",
+        "경찰 순찰 동선 및 방범용 CCTV 등 안전시설 확인",
+        "향후 학교 안팎 안전관리 강화 협력 예정"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.95
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1.0
+      }
+    },
+    {
+      "newsId": "chungnam-e18e02f96463fc8f",
+      "sourceId": "chungnam",
+      "source": "충청남도교육청",
+      "title": "충남교육청, 감사원 자체감사활동 심사평가 전국 시도교육청 1위",
+      "date": "2026-12-11",
+      "url": "https://news.cne.go.kr/news/view.do?bbs_id=S2N1&bbs_seq=830771",
+      "category": "정책·행정",
+      "importance": 2,
+      "selectionReason": "감사원 평가 결과와 함께 업무 지침 개정 및 공동 사전 답사 제도 도입 등 실질적인 교육행정 제도 개선 사례를 포함함.",
+      "summaryPoints": [
+        "감사원 주관 2026년 자체감사활동 심사에서 전국 시도교육청 1위 달성",
+        "2022년부터 5년 연속 최고 등급 유지",
+        "부패방지경영시스템 인증 및 현장체험학습 사전 답사 제도 도입 등에서 높은 평가를 받음"
+      ],
+      "analysisPoints": [
+        "자체감사기구의 독립성과 전문성 강화를 통해 감사 신뢰도를 높이고 장기적인 우수 등급을 유지하는 성과를 거둠",
+        "부패방지경영시스템 인증 도입과 현장체험학습 사전 답사 제도 개선 등 실질적인 부패 예방 및 업무 효율화 조치를 병행함",
+        "대상 기관별 사전 검토 절차와 공동 사전 답사 제도를 통해 감사 수감 기관의 부담을 완화하고 감사의 실효성을 확보함"
+      ],
+      "applicationReviewPoints": [
+        "타 시도의 부패방지경영시스템 인증 획득 사례와 효과성을 분석하여 도입 타당성을 검토해 볼 수 있음",
+        "현장체험학습 및 수학여행 사전 답사 사안 감사 방식과 공동 사전 답사 제도 운영 현황을 비교해 볼 수 있음",
+        "감사 대상 기관별 감사 계획 사전 검토 절차의 도입 가능성을 확인할 필요가 있음"
+      ],
+      "sourceFacts": [
+        "충남교육청이 2026년 자체감사활동 심사에서 최우수기관으로 선정됨",
+        "자체감사활동 심사는 감사 기구의 독립성, 전문성, 실효성, 성과 관리 체계를 평가함",
+        "충남교육청은 5년 연속 최고 등급을 기록함",
+        "전국 시도교육청 최초로 부패방지경영시스템 인증을 획득함",
+        "현장체험학습 수학여행 사전 답사 사안 감사를 통해 업무 지침을 개정함",
+        "공동 사전 답사 제도 및 대상 기관별 감사 계획 사전 검토 절차를 운영함"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.95
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1.0
+      }
+    },
+    {
+      "newsId": "chungbuk-415e03b2d9d9be66",
+      "sourceId": "chungbuk",
+      "source": "충청북도교육청",
+      "title": "충북교육청, 보육사무 이관 대비 실무 매뉴얼 제작‧보급",
+      "date": "2026-12-13",
+      "url": "https://www.cbe.go.kr/news/na/ntt/selectNttInfo.do?nttSn=1584211&bbsId=1158&mi=10301",
+      "category": "정책·행정",
+      "importance": 2,
+      "selectionReason": "교육청 차원에서 보육사무 이관에 대비한 실무 매뉴얼을 제작하여 행정 체계를 정비하고 보급하는 정책적 조치임.",
+      "summaryPoints": [
+        "영유아 보육사무 이관 대비 실무 매뉴얼 '어린이집 이해하기' 제작 및 보급",
+        "2026년 11월 기준 법령 및 보육사업 지침 반영",
+        "도교육청 누리집에 전자파일 게시 및 향후 신규 담당자 교육 자료로 활용 예정"
+      ],
+      "analysisPoints": [
+        "유보통합에 따른 보육사무 이관에 선제적으로 대응하기 위해 실무 중심의 매뉴얼을 제작 및 보급함",
+        "유치원과 어린이집의 제도 및 운영 기준을 비교 분석하여 행정적 혼선을 예방하고 신규 담당자의 업무 적응을 지원함",
+        "연간 업무 일정과 보육 용어 사전을 수록하여 실무 활용도와 편의성을 극대화함"
+      ],
+      "applicationReviewPoints": [
+        "유보통합 대비 보육사무 이관 관련 실무 매뉴얼 제작 사례를 참고하여 자체적인 업무 가이드라인 마련 방안을 검토해 볼 수 있음",
+        "유치원과 어린이집의 운영 기준 비교 자료 및 보육 용어 사전 등의 콘텐츠 활용 가능성을 확인할 필요가 있음"
+      ],
+      "sourceFacts": [
+        "충북교육청이 보육사무 이관에 대비해 실무 매뉴얼을 제작함",
+        "매뉴얼은 정책 및 기본계획, 설치 및 설립인가, 운영, 비용지원, 참고 및 부록 5개 영역으로 구성됨",
+        "어린이집 인가 절차, 보육교직원 관리, 재무회계, 보육료 지원 등 실무 내용을 포함함",
+        "유치원과 어린이집의 제도 및 운영 기준을 비교하여 수록함",
+        "연간 보육업무일정과 보육용어사전을 포함하여 실무 활용도를 높임",
+        "도교육청 누리집 유보통합 통합자료실에서 열람 가능함"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.95
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1.0
+      }
+    },
+    {
+      "newsId": "chungbuk-cba1509a1e7b1d6e",
+      "sourceId": "chungbuk",
+      "source": "충청북도교육청",
+      "title": "충북교육청, 지방계약 실무매뉴얼 제작보급",
+      "date": "2026-12-11",
+      "url": "https://www.cbe.go.kr/news/na/ntt/selectNttInfo.do?nttSn=1584115&bbsId=1158&mi=10301",
+      "category": "정책·행정",
+      "importance": 2,
+      "selectionReason": "지방계약 실무매뉴얼 제작 및 보급은 교육행정 전반의 계약 업무 기준과 절차를 체계화하는 제도적 지원 성격을 가집니다.",
+      "summaryPoints": [
+        "계약 담당자의 전문성 강화 및 투명한 행정 지원을 위한 '지방계약 실무매뉴얼' 제작",
+        "계약의 이해와 공사계약 2종으로 구성",
+        "도교육청 누리집 재정복지과 자료실에 전자파일 형태로 탑재"
+      ],
+      "analysisPoints": [
+        "계약 담당자의 전문성 강화와 행정 투명성 제고를 위해 최신 법령 개정사항을 반영한 실무 매뉴얼을 제작함",
+        "계약 방법 결정부터 대금 지급까지의 전 과정을 체계화하고 자주 발생하는 질의응답을 수록하여 업무 오류를 예방함"
+      ],
+      "applicationReviewPoints": [
+        "최신 법령과 예규 개정사항이 반영된 계약 실무 매뉴얼의 구성 방식을 비교해 볼 수 있음",
+        "계약 업무 과정의 질의응답 사례집을 활용한 업무 오류 예방 대책을 검토해 볼 수 있음"
+      ],
+      "sourceFacts": [
+        "충북교육청이 지방계약 실무매뉴얼을 제작하여 보급함",
+        "매뉴얼은 최신 법령 및 예규 개정사항을 반영함",
+        "계약 방법 결정, 발주 절차, 예정가격 작성, 적격심사 기준, 대금 지급 절차를 다룸",
+        "업무 과정에서 발생하는 질의응답(Q&A)을 수록하여 오류 예방을 도모함"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.95
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1.0
+      }
+    },
+    {
+      "newsId": "jeju-99fa411d25ba2506",
+      "sourceId": "jeju",
+      "source": "제주특별자치도교육청",
+      "title": "학교회계 업무, 책 한 권으로 쉽고 정확하게",
+      "date": "2026-12-11",
+      "url": "https://www.jje.go.kr/pro/board/view.jje?boardId=BBS_0000215&menuCd=DOM_000000203000000000&paging=ok&startPage=1&dataSid=1489432",
+      "category": "정책·행정",
+      "importance": 2,
+      "selectionReason": "도교육청 차원에서 학교회계 업무의 투명성과 효율성을 높이기 위해 제작한 실무 지침서 배포는 교육행정 운영의 제도적 변화로 볼 수 있습니다.",
+      "summaryPoints": [
+        "학교회계 업무 이해도 제고 및 투명성 강화를 위한 '학교회계 업무 길라잡이' 배포",
+        "예결산, 수입, 지출, 세입세출외현금, 학교발전기금 5개 분야로 구성",
+        "학교 현장 실무 경험을 반영하여 문답 형식으로 제작"
+      ],
+      "analysisPoints": [
+        "학교 현장의 실무 경험을 반영한 문답 형식의 가이드를 제작하여 학교회계 업무의 이해도와 투명성을 높임",
+        "현장 전문가인 행정실장 등으로 전담팀을 구성하여 실무 중심의 맞춤형 자료를 개발함"
+      ],
+      "applicationReviewPoints": [
+        "학교 현장 밀착형 문답 형식의 학교회계 업무 길라잡이 제작 방식을 벤치마킹하여 적용 가능성을 검토해 볼 수 있음",
+        "현장 실무자로 구성된 전담팀 운영을 통한 업무 매뉴얼 공동 개발 방안을 비교해 볼 수 있음"
+      ],
+      "sourceFacts": [
+        "제주특별자치도교육청이 학교회계 업무 길라잡이를 제작하여 각급 학교에 배포함",
+        "길라잡이는 분야별 업무 처리 절차, 유의 사항, 관련 법령 및 근거를 포함함",
+        "2026년 3월부터 10월까지 학교 행정실장 등 15명으로 구성된 전담팀이 제작에 참여함"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.95
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1.0
+      }
+    },
+    {
+      "newsId": "moe-a5c79db31ae9b04a",
+      "sourceId": "moe",
+      "source": "교육부",
+      "title": "데이터로 읽는 우리 교육 제20호 발간 - 한국의 아동, 건강하게 성장하고 있는가?",
+      "date": "2026-12-13",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108081&lev=0&m=020402&s=moe",
+      "category": "기타",
+      "importance": 1,
+      "selectionReason": "교육부 차원에서 발간한 교육 통계 및 정책 참고 자료로 교육 현황 분석을 포함함.",
+      "summaryPoints": [
+        "만 9세 이하 언어발달지연 환자 및 진료 청구 건수가 최근 10년간 크게 증가함",
+        "영유아의 스마트폰 사용 시기가 빨라지고 있으며, 사회성 발달 지연군에서 만 2세 이전 미디어 시청 비율이 높게 나타남",
+        "2025년 기준 한국 신생아의 평균 체중은 3.10kg이며, 최근 20년간 평균 체중이 지속적으로 감소하는 추세임",
+        "한국의 저체중 출생아 비율은 7.7%로 OECD 평균보다 다소 높은 수준임",
+        "영유아기 성장 속도가 가장 빠르며, 모든 월령에서 남아가 여아보다 평균 신장이 큰 것으로 확인됨"
+      ],
+      "analysisPoints": [
+        "영유아의 미디어 노출 시기 조기화와 언어발달지연 환자 증가 간의 연관성을 고려한 예방적 교육 대책 마련이 요구됨",
+        "저체중 출생아 비율 증가 및 아동 발달지연율 상승 등 영유아 건강·발달 지표 변화에 대응하는 교육적 지원 체계 구축이 필요함",
+        "팬데믹 이후 아동의 발달 지연 현상에 대한 지속적인 모니터링과 조기 개입의 중요성이 증대됨"
+      ],
+      "applicationReviewPoints": [
+        "전북 지역 영유아 및 유치원 단계에서의 미디어 과의존 예방 교육 및 언어발달 지원 프로그램을 검토할 수 있음",
+        "발달지연 위험군 아동을 조기에 발견하고 맞춤형 교육 지원을 제공하기 위한 유관 기관과의 연계 방안을 확인할 필요가 있음",
+        "타 시도의 영유아 건강 및 발달 지원 우수 사례와 비교하여 전북교육청 차원의 맞춤형 지원 대책을 비교해 볼 수 있음"
+      ],
+      "sourceFacts": [
+        "만 9세 이하 언어발달지연 환자는 2016년 1만 9,031명에서 2025년 2만 5,468명으로 33.8% 증가함",
+        "만 2세 이전 스마트폰 사용을 시작한 영유아 비율은 50.98%로 조사됨",
+        "2025년 출생아 평균 체중은 3.10kg이며, 2.5kg 미만 저체중아 비율은 8.03%임",
+        "출생 시 평균 체중은 2006년 3.24kg에서 2025년 3.10kg으로 0.14kg 감소함",
+        "2023년 한국의 저체중 출생아 비율 7.7%는 OECD 평균 6.7%보다 1.0%p 높음",
+        "팬데믹 기간 30~36개월 아동의 발달지연율은 17.2%로 이전 16.2% 대비 1%p 상승함",
+        "2024년 기준 14~35일 영아의 평균 신장은 53.36cm, 66~71개월 아동은 114.52cm임"
+      ],
+      "confidence": {
+        "facts": 1,
+        "analysis": 0.95
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1
+      }
+    }
+  ],
+  "ownOfficeItems": [
+    {
+      "newsId": "jeonbuk-d81551eef65530c8",
+      "sourceId": "jeonbuk",
+      "source": "전북특별자치도교육청",
+      "title": "교육공동체와 함께 인권친화학교 만든다",
+      "date": "2026-12-11",
+      "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1225588",
+      "summaryPoints": [
+        "7일부터 11일까지 도내 74개교 대상 2026년 전북교육인권주간 운영함",
+        "인권 존중 캠페인 및 노동인권 특강 등 실천 중심 인권교육 실시함"
+      ],
+      "confidence": {
+        "summary": 1
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1
+      }
+    },
+    {
+      "newsId": "jeonbuk-cb786d5ffff341c1",
+      "sourceId": "jeonbuk",
+      "source": "전북특별자치도교육청",
+      "title": "전북교육청, 감사원 자체감사활동평가 2년 연속 최고",
+      "date": "2026-12-11",
+      "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1225594",
+      "summaryPoints": [
+        "감사원 주관 공공기관 자체감사활동 심사평가에서 2년 연속 최고 등급인 A등급 획득함",
+        "자체감사활동 성과 부문 전국 1위 및 기관 지원 부문 2위를 기록함"
+      ],
+      "confidence": {
+        "summary": 1
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1
+      }
+    },
+    {
+      "newsId": "jeonbuk-baea33853e8da30f",
+      "sourceId": "jeonbuk",
+      "source": "전북특별자치도교육청",
+      "title": "연말 공직기강 확립… 청렴한 공직문화 조성",
+      "date": "2026-12-11",
+      "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1225590",
+      "summaryPoints": [
+        "14일부터 31일까지 도내 교육행정기관 및 학교 대상 연말 공직기강 특별점검 실시 예정임",
+        "금품 향응 수수 및 복무·보안 관리 실태 등을 중점 점검할 계획임"
+      ],
+      "confidence": {
+        "summary": 1
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1
+      }
+    },
+    {
+      "newsId": "jeonbuk-7482c9d302c1e5c3",
+      "sourceId": "jeonbuk",
+      "source": "전북특별자치도교육청",
+      "title": "사회정서교육 확대 앞두고 학교 현장 안착 지원",
+      "date": "2026-12-11",
+      "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1225751",
+      "summaryPoints": [
+        "10일부터 11일까지 2027학년도 사회정서교육 전면 확대 대비 설명회 개최함",
+        "2027학년도부터 모든 학교 전 학년 대상 연간 17차시 이상 사회정서교육 운영 예정임"
+      ],
+      "confidence": {
+        "summary": 1
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1
+      }
+    },
+    {
+      "newsId": "jeonbuk-2940cf0d9f37570a",
+      "sourceId": "jeonbuk",
+      "source": "전북특별자치도교육청",
+      "title": "사립학교장과 소통… 사학 발전 방안 함께 모색",
+      "date": "2026-12-11",
+      "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1225749",
+      "summaryPoints": [
+        "전북교육청이 11일 국립전주박물관에서 도내 사립 중·고·특수학교장 120여 명과 소통 간담회를 개최함",
+        "서술형 평가 확대에 따른 교원 업무 경감, 기간제 교원 확보 등 사립학교 현안과 발전 방안을 논의함"
+      ],
+      "confidence": {
+        "summary": 1
+      },
+      "validation": {
+        "status": "PASS",
+        "issues": [],
+        "confidence": 1
+      }
+    }
+  ],
+  "omittedItems": [],
+  "validation": {
+    "status": "PASS",
+    "issues": [],
+    "checks": {
+      "ownOfficeExcludedFromTrendAnalysis": true,
+      "ownOfficeAllIncluded": true,
+      "ownOfficeSummariesVerified": true,
+      "publishedItemsVerified": true,
+      "sourceWindowMatches": true
+    }
+  },
+  "providerErrors": {
+    "facts": [],
+    "ownOfficeSummaries": [],
+    "analysis": [],
+    "verification": [],
+    "repairs": [],
+    "repairVerifications": []
+  },
+  "trace": [
+    {
+      "step": "extract_facts",
+      "status": "success",
+      "startedAt": "2026-12-13T22:00:59+00:00",
+      "durationMs": 13220
+    },
+    {
+      "step": "summarize_own_office",
+      "status": "success",
+      "startedAt": "2026-12-13T22:01:12+00:00",
+      "durationMs": 3068
+    },
+    {
+      "step": "analyze_trends",
+      "status": "success",
+      "startedAt": "2026-12-13T22:01:15+00:00",
+      "durationMs": 44033
+    },
+    {
+      "step": "verify_report",
+      "status": "success",
+      "startedAt": "2026-12-13T22:01:59+00:00",
+      "durationMs": 6806
+    }
+  ],
+  "rendering": {
+    "canonical": "json",
+    "html": "오늘의 교육동향 (20261214).html",
+    "hwpx": "오늘의 교육동향 (20261214).hwpx",
+    "hwpxValidation": {
+      "hardGates": {
+        "package_validation": "pass",
+        "document_errors": "pass",
+        "schema_lint": "pass",
+        "reopen": "pass",
+        "editor_open_safety": "pass",
+        "id_integrity": "pass"
+      },
+      "packageOk": true,
+      "documentOk": true,
+      "reopenedOk": true,
+      "visualReviewRequired": true
+    }
+  }
+}
