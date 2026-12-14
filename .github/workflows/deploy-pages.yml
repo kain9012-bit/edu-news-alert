@@ -8,6 +8,8 @@ on:
     branches: [main]
     paths:
       - "public/**"
+  # 수집 워크플로가 끝나면 이 워크플로를 실행해 달라고 요청한다(collect-news.yml).
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -31,15 +33,20 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
+      # 이름에 실행 회차를 붙인다. 실패한 실행을 'Re-run' 하면 앞 회차 묶음이 남아
+      # 같은 이름이 둘이 되어 배포가 막혔다("Multiple artifacts named ..." 2026-12-15).
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: public
+          name: github-pages-${{ github.run_attempt }}
 
       - name: Deploy Pages
         id: deploy_first
         continue-on-error: true
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
 
       # 깃허브가 방금 올린 묶음을 못 찾는 일시 오류("Found 0 artifact(s)",
       # "No artifacts named github-pages")가 가끔 난다(11/24~12/4 사이 6번).
@@ -54,11 +61,11 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: public
-          name: github-pages-retry
+          name: github-pages-retry-${{ github.run_attempt }}
 
       - name: Deploy Pages (retry)
         id: deploy_retry
         if: steps.deploy_first.outcome == 'failure'
         uses: actions/deploy-pages@v4
         with:
-          artifact_name: github-pages-retry
+          artifact_name: github-pages-retry-${{ github.run_attempt }}
