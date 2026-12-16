@@ -1,49 +1,53 @@
 {
   "metadata": {
-    "runId": "20261215T210700Z-86d0d924",
+    "runId": "20261216T210708Z-4f20cdcc",
     "status": "completed",
     "provider": "openrouter",
     "model": "google/gemini-3.1-flash-lite",
-    "generatedAt": "2026-12-15T21:08:01+00:00",
-    "windowStart": "2026-12-15T06:00:00+09:00",
-    "windowEnd": "2026-12-16T06:00:00+09:00",
+    "generatedAt": "2026-12-16T21:07:58+00:00",
+    "windowStart": "2026-12-16T06:00:00+09:00",
+    "windowEnd": "2026-12-17T06:00:00+09:00",
     "windowHours": 24,
-    "inputCount": 95,
-    "candidateCount": 95,
-    "relevantCount": 20,
-    "filteredOutCount": 75,
-    "processedCount": 20,
+    "inputCount": 88,
+    "candidateCount": 88,
+    "relevantCount": 19,
+    "filteredOutCount": 69,
+    "processedCount": 19,
     "relevanceFallbackCount": 0,
-    "deterministicGuardCount": 10,
-    "educationSupportOfficeGuardCount": 10,
+    "deterministicGuardCount": 12,
+    "educationSupportOfficeGuardCount": 12,
     "institutionGuardCount": 0,
     "personnelAppointmentGuardCount": 0,
     "classificationFallbackCount": 0,
     "validationStatus": "PASS",
     "usage": {
-      "requests": 20,
-      "promptTokenCount": 62978,
-      "candidatesTokenCount": 15512,
+      "requests": 19,
+      "promptTokenCount": 56636,
+      "candidatesTokenCount": 14096,
       "thoughtsTokenCount": 0,
-      "totalTokenCount": 78490
+      "totalTokenCount": 70732
     }
   },
   "categorySummary": [
     {
       "category": "정책·행정",
-      "count": 8
-    },
-    {
-      "category": "학생지원·복지",
-      "count": 4
-    },
-    {
-      "category": "안전·시설",
-      "count": 3
+      "count": 9
     },
     {
       "category": "교육과정·수업",
+      "count": 3
+    },
+    {
+      "category": "학생지원·복지",
       "count": 2
+    },
+    {
+      "category": "디지털·AI",
+      "count": 2
+    },
+    {
+      "category": "안전·시설",
+      "count": 1
     },
     {
       "category": "진로·직업교육",
@@ -51,3029 +55,2837 @@
     },
     {
       "category": "교원·인사",
-      "count": 1
-    },
-    {
-      "category": "지역협력·행사",
       "count": 1
     }
   ],
   "selectedItems": [
     {
-      "newsId": "jeju-e96628c5643430af",
+      "newsId": "jeju-ab78ce5e5c8faec1",
       "sourceId": "jeju",
       "source": "제주특별자치도교육청",
-      "title": "교실로 간 제주의 가치, 교사·활동가 협력 수업으로 꽃피운다",
-      "date": "2026-12-15",
-      "url": "https://www.jje.go.kr/pro/board/view.jje?boardId=BBS_0000215&menuCd=DOM_000000203000000000&paging=ok&startPage=1&dataSid=1489795",
+      "title": "제주교육, ‘공공데이터 품질’로 행정안전부 장관상 수상",
+      "date": "2026-12-16",
+      "url": "https://www.jje.go.kr/pro/board/view.jje?boardId=BBS_0000215&menuCd=DOM_000000203000000000&paging=ok&startPage=1&dataSid=1489927",
+      "category": "정책·행정",
+      "changeLevel": "routine_operation",
+      "importance": 2,
+      "importanceReason": "공공데이터 품질 평가에 따른 우수기관 선정 및 기존 데이터 개방 사업의 연장선상에 있는 활동임.",
+      "importanceAdjusted": false,
+      "keywords": [
+        "공공데이터",
+        "품질진단",
+        "오픈API",
+        "행정안전부"
+      ],
+      "summary": "제주특별자치도교육청이 행정안전부 주관 2026년 공공데이터 품질진단·평가에서 우수기관으로 선정되어 장관상을 수상했다.",
+      "selectionReason": "공공데이터 품질 관리 및 학사정보 오픈 API 개방 등 교육행정 시스템의 디지털 전환 정책을 다루고 있음.",
+      "scope": "provincial",
+      "relevanceConfidence": 0.9,
+      "classificationConfidence": 0.9
+    },
+    {
+      "newsId": "gyeongnam-a9e603006c2ff31a",
+      "sourceId": "gyeongnam",
+      "source": "경상남도교육청",
+      "title": "경남교육청, 경남 농특산물로 만든 아침간편식 메뉴 겨룬다",
+      "date": "2026-12-16",
+      "url": "https://www.gne.go.kr/pr/user/bbs/BD_selectBbs.do?q_bbsSn=1350&q_bbsDocNo=20261216144537913",
+      "category": "학생지원·복지",
+      "changeLevel": "routine_operation",
+      "importance": 2,
+      "importanceReason": "기존 아침간편식 지원사업의 일환으로 메뉴 개발을 위한 일회성 경진대회를 개최하는 행사임.",
+      "importanceAdjusted": false,
+      "keywords": [
+        "아침간편식",
+        "경진대회",
+        "학생지원",
+        "농특산물"
+      ],
+      "summary": "경상남도교육청이 학생 아침간편식 지원사업의 실효성을 높이기 위해 학생과 소상공인이 참여하는 아침간편식 경진대회를 개최했다.",
+      "selectionReason": "교육감 공약 사업인 '학생 아침간편식 지원사업'의 일환으로 정책 실효성을 높이기 위한 행정적 추진 과정임.",
+      "scope": "provincial",
+      "relevanceConfidence": 0.85,
+      "classificationConfidence": 0.9
+    },
+    {
+      "newsId": "gyeongnam-09873a8453e136ca",
+      "sourceId": "gyeongnam",
+      "source": "경상남도교육청",
+      "title": "경남교육청, 24시간 민원 챗봇으로 더 편리해진 민원 행정",
+      "date": "2026-12-16",
+      "url": "https://www.gne.go.kr/pr/user/bbs/BD_selectBbs.do?q_bbsSn=1350&q_bbsDocNo=20261216150953899",
+      "category": "정책·행정",
+      "changeLevel": "project_change",
+      "importance": 3,
+      "importanceReason": "민원 챗봇 도입 및 민원 처리 시간 권장 등 실질적인 민원 서비스 운영 방식의 개선을 추진함.",
+      "importanceAdjusted": false,
+      "keywords": [
+        "민원서비스",
+        "챗봇",
+        "민원분석시스템",
+        "행정개선"
+      ],
+      "summary": "경상남도교육청이 24시간 민원 챗봇 도입, 민원 처리 시간 권장, 민원분석시스템 보급 등 민원 행정 서비스 개선을 추진했다.",
+      "selectionReason": "교육청 차원의 민원 서비스 개선 정책과 조례 개정 등 행정 시스템의 변화를 다루고 있어 교육행정 담당자에게 유의미한 정보임.",
+      "scope": "provincial",
+      "relevanceConfidence": 0.9,
+      "classificationConfidence": 0.9
+    },
+    {
+      "newsId": "gyeongbuk-9c35e73d0dfe95f2",
+      "sourceId": "gyeongbuk",
+      "source": "경상북도교육청",
+      "title": "[기획예산관]경북교육청, 제4기 제4차 경상북도미래교육위원회 개최",
+      "date": "2026-12-16",
+      "url": "https://www.gbe.kr/news/na/ntt/selectNttInfo.do?nttSn=1672876&bbsId=4744&mi=17643&searchCate=761",
+      "category": "정책·행정",
+      "changeLevel": "routine_operation",
+      "importance": 2,
+      "importanceReason": "교육 정책 방향을 논의하는 정기적인 위원회 개최 및 업무 계획 공유 활동임.",
+      "importanceAdjusted": false,
+      "keywords": [
+        "미래교육위원회",
+        "업무계획",
+        "직업교육",
+        "정책협의"
+      ],
+      "summary": "경상북도교육청이 제4기 제4차 미래교육위원회를 열어 2027년 주요 업무 계획과 직업교육 글로벌 확산 전략을 논의했다.",
+      "selectionReason": "차년도 주요 업무 계획 및 교육 정책 방향을 심의하는 위원회 활동으로 교육행정의 중장기적 정책 기조를 확인할 수 있음.",
+      "scope": "provincial",
+      "relevanceConfidence": 0.9,
+      "classificationConfidence": 0.9
+    },
+    {
+      "newsId": "gyeongbuk-d62db508c6a49902",
+      "sourceId": "gyeongbuk",
+      "source": "경상북도교육청",
+      "title": "[유초등교육과]경북교육청, 질문으로 시작한 배움 전국에 우뚝서다",
+      "date": "2026-12-16",
+      "url": "https://www.gbe.kr/news/na/ntt/selectNttInfo.do?nttSn=1672881&bbsId=4744&mi=17643&searchCate=761",
       "category": "교육과정·수업",
       "changeLevel": "project_change",
       "importance": 3,
-      "importanceReason": "기존에 개별 운영되던 3개 교육 프로그램을 통합하여 체계적인 협력 수업 지원 체계를 구축하였다.",
+      "importanceReason": "교육부 주관 선도학교 운영 성과 평가 및 인증을 통해 교실 수업 혁신 사업을 지속적으로 확대·운영함.",
       "importanceAdjusted": false,
       "keywords": [
-        "협력수업",
-        "교육활동가",
-        "민주시민교육",
-        "제주역사",
-        "제주어"
+        "질문하는학교",
+        "수업혁신",
+        "선도학교",
+        "교실문화"
       ],
-      "summary": "제주도교육청은 지역 교육활동가 '오늘지기'를 위촉하고 2027년부터 민주시민·역사·제주어 교육 프로그램을 통합하여 300학급에 찾아가는 협력 수업을 지원한다.",
-      "selectionReason": "지역 교육활동가 위촉 및 교육과정 연계 협력 수업 운영 체계의 통합·확대라는 정책적 변화를 포함함.",
+      "summary": "경상북도교육청이 교육부의 '질문하는 학교' 선도학교 성과평가에서 대상 학교 전원이 적격 판정을 받았으며, 구미원당초가 인증 선도학교로 선정되었다.",
+      "selectionReason": "교육부 주관 선도학교 성과평가 결과 및 교육과정 혁신 사업의 운영 성과를 다루고 있어 정책적 파급력이 있음.",
       "scope": "provincial",
       "relevanceConfidence": 0.9,
       "classificationConfidence": 0.9
     },
     {
-      "newsId": "gyeongnam-c68a84e0f3ccde0f",
-      "sourceId": "gyeongnam",
-      "source": "경상남도교육청",
-      "title": "경남교육청, 유치원 지원금 올바른 사용과 투명한 집행 위한 홍보 나서",
-      "date": "2026-12-15",
-      "url": "https://www.gne.go.kr/pr/user/bbs/BD_selectBbs.do?q_bbsSn=1350&q_bbsDocNo=20261215142612563",
+      "newsId": "chungnam-281b31389daf1973",
+      "sourceId": "chungnam",
+      "source": "충청남도교육청",
+      "title": "충남교육청, ‘2026 제2차 학교 환경교육 자문위원회’ 성황리 개최",
+      "date": "2026-12-16",
+      "url": "https://news.cne.go.kr/news/view.do?bbs_id=S2N1&bbs_seq=830961",
       "category": "정책·행정",
       "changeLevel": "routine_operation",
       "importance": 2,
-      "importanceReason": "유치원 지원금의 올바른 사용을 위한 기존 제도의 홍보 및 안내 활동이다.",
+      "importanceReason": "기존 환경교육 사업의 성과를 점검하고 향후 계획을 논의하는 정기 자문위원회 회의임.",
       "importanceAdjusted": false,
       "keywords": [
-        "유치원지원금",
-        "공공재정환수제도",
-        "유아학비",
-        "방과후과정비"
+        "환경교육",
+        "자문위원회",
+        "생태전환",
+        "교육과정"
       ],
-      "summary": "경남교육청은 유치원 지원금의 투명한 집행을 위해 12월 말까지 유아학비 및 방과후과정비 사용 기준과 공공재정환수제도를 홍보한다.",
-      "selectionReason": "유치원 지원금 사용 기준 안내 및 공공재정환수제도 홍보를 통해 교육 재정 집행의 투명성 강화라는 정책적 지침을 담고 있음.",
+      "summary": "충청남도교육청이 학교 환경교육의 현장 안착을 위해 2026년 제2차 학교 환경교육 자문위원회를 개최하여 주요 성과를 점검했다.",
+      "selectionReason": "교육과정 내 환경교육 필수 운영 및 생태 전환 교육 정책의 성과 점검과 향후 추진 과제를 다루고 있어 정책적 중요도가 높음.",
       "scope": "provincial",
       "relevanceConfidence": 0.9,
       "classificationConfidence": 0.9
     },
     {
-      "newsId": "gyeongnam-419c6294cb47857f",
-      "sourceId": "gyeongnam",
-      "source": "경상남도교육청",
-      "title": "경남교육청, 학생 맞춤형 지원 이력 꼼꼼히 챙긴다",
-      "date": "2026-12-15",
-      "url": "https://www.gne.go.kr/pr/user/bbs/BD_selectBbs.do?q_bbsSn=1350&q_bbsDocNo=20261215154246478",
-      "category": "학생지원·복지",
-      "changeLevel": "project_change",
-      "importance": 3,
-      "importanceReason": "교육지원청별로 상이하던 학생 지원 이력 관리 방식을 통합 프로그램 개발을 통해 체계화하였다.",
-      "importanceAdjusted": false,
-      "keywords": [
-        "학생맞춤통합지원",
-        "기록관리",
-        "사례관리",
-        "교육지원청"
-      ],
-      "summary": "경남교육청은 학생맞춤통합지원 대상 학생의 이력을 체계적으로 관리하기 위해 자체 개발한 기록관리 프로그램을 2027년 1월부터 도내 교육지원청에 도입한다.",
-      "selectionReason": "학생맞춤통합지원 기록관리 프로그램의 도내 전 교육지원청 도입은 교육행정 시스템의 실질적인 변화와 확대에 해당합니다.",
-      "scope": "provincial",
-      "relevanceConfidence": 0.95,
-      "classificationConfidence": 0.9
-    },
-    {
-      "newsId": "chungbuk-b74bc712f8b24608",
-      "sourceId": "chungbuk",
-      "source": "충청북도교육청",
-      "title": "충북교육청, 물품관리 실무매뉴얼‘물품 ON’제작‧보급",
-      "date": "2026-12-15",
-      "url": "https://www.cbe.go.kr/news/na/ntt/selectNttInfo.do?nttSn=1584311&bbsId=1158&mi=10301",
-      "category": "정책·행정",
+      "newsId": "chungnam-dd28ca0786e7e4c5",
+      "sourceId": "chungnam",
+      "source": "충청남도교육청",
+      "title": "충남교육청, 학교안전대응팀 구성으로 학교 안전 위기 대응체계 구축",
+      "date": "2026-12-16",
+      "url": "https://news.cne.go.kr/news/view.do?bbs_id=S2N1&bbs_seq=830963",
+      "category": "안전·시설",
       "changeLevel": "routine_operation",
       "importance": 2,
-      "importanceReason": "업무 효율화를 위한 실무 매뉴얼 제작 및 보급으로 통상적인 행정 지원 활동에 해당한다.",
+      "importanceReason": "학교 안전 실태 점검 및 대응팀 구성은 기존 안전 관리 체계의 연례적·통상적 강화 활동에 해당한다.",
       "importanceAdjusted": false,
       "keywords": [
-        "물품관리",
-        "실무매뉴얼",
-        "행정업무",
-        "물품ON"
+        "학교안전",
+        "안전점검",
+        "위기대응",
+        "CCTV",
+        "보안체계"
       ],
-      "summary": "충북교육청은 물품 담당자의 업무 부담을 줄이고 효율적인 관리를 돕기 위해 물품관리 실무매뉴얼 '물품 ON'을 제작하여 보급했다.",
-      "selectionReason": "교육청 차원에서 물품관리 실무 매뉴얼을 제작하여 전체 학교 현장에 보급하는 제도적 지원 자료입니다.",
+      "summary": "충남교육청은 학교 내 위기 상황 대응을 위해 학교안전대응팀을 구성하고 도내 전체 학교의 안전 실태를 종합 점검한다.",
+      "selectionReason": "학교 안전 대응체계 구축 및 AI 기반 정보 저장소 도입 등 교육청 차원의 종합적인 안전 정책 변화를 포함하고 있습니다.",
       "scope": "provincial",
       "relevanceConfidence": 0.9,
       "classificationConfidence": 0.9
     },
     {
-      "newsId": "gangwon-9a376b490a28cd5b",
+      "newsId": "gangwon-d9b69d3a31284d17",
       "sourceId": "gangwon",
       "source": "강원특별자치도교육청",
-      "title": "강원특별자치도교육청, 2026년도 종합청렴도 대폭 반등 청렴체감도‘2등급’쾌거",
-      "date": "2026-12-15",
-      "url": "https://gwe.go.kr/promotion/bbs/view.do?bbsSn=58748&key=bTI2MTEwMjkzMzg2NjA%3D",
+      "title": "2026년 직속기관·교육지원청 주요업무 추진실적 평가회 및 제4차 확대간부회의 개최",
+      "date": "2026-12-16",
+      "url": "https://gwe.go.kr/promotion/bbs/view.do?bbsSn=58776&key=bTI2MTEwMjkzMzg2NjA%3D",
       "category": "정책·행정",
       "changeLevel": "routine_operation",
       "importance": 2,
-      "importanceReason": "기관의 청렴도 평가 결과 발표 및 기존 정책 추진에 따른 성과 보고이다.",
+      "importanceReason": "직속기관 및 교육지원청의 업무 추진실적 평가회는 연례적인 내부 행정 절차이다.",
       "importanceAdjusted": false,
       "keywords": [
-        "종합청렴도",
-        "청렴체감도",
-        "반부패",
-        "교육감직접보고제"
-      ],
-      "summary": "강원교육청은 2026년 공공기관 종합청렴도 평가에서 청렴체감도 2등급을 달성하며 전년 대비 종합청렴도가 1단계 상승했다고 밝혔다.",
-      "selectionReason": "교육청 차원의 청렴도 평가 결과 및 이를 개선하기 위한 제도적 기반 마련과 정책적 노력이 포함되어 있어 교육행정 참고 가치가 높음.",
-      "scope": "provincial",
-      "relevanceConfidence": 0.9,
-      "classificationConfidence": 0.9
-    },
-    {
-      "newsId": "ulsan-63977cef4c310a92",
-      "sourceId": "ulsan",
-      "source": "울산광역시교육청",
-      "title": "[울산교육청] ‘오늘이 행복한 울산교육’ 다 함께 성장하며 내일을 연다",
-      "date": "2026-12-15",
-      "url": "https://use.go.kr/news/user/bbs/BD_selectBbs.do?q_bbsSn=1005&q_bbsDocNo=20261215174931750",
-      "category": "정책·행정",
-      "changeLevel": "routine_operation",
-      "importance": 2,
-      "importanceReason": "연례적인 교육계획 설명회 개최 및 차년도 정책 방향 공유 행사이다.",
-      "importanceAdjusted": false,
-      "keywords": [
-        "울산교육계획",
+        "업무평가",
+        "확대간부회의",
         "교육정책",
-        "외솔교육",
-        "교육공동체"
+        "성과공유"
       ],
-      "summary": "울산교육청은 15일 설명회를 열고 '오늘이 행복한 울산교육'을 비전으로 하는 2027년도 주요 교육 정책 방향과 5대 역점 과제를 발표했다.",
-      "selectionReason": "교육청의 차년도 교육 정책 방향과 5대 역점 과제를 발표하는 공식적인 교육 계획 수립 자료임.",
+      "summary": "강원특별자치도교육청은 2026년 주요업무 추진실적 평가회 및 제4차 확대간부회의를 개최하여 성과를 공유하고 차년도 사업을 설계한다.",
+      "selectionReason": "교육청 본청 주관의 주요 업무 추진실적 평가 및 차년도 정책 설계 회의로 교육행정 전반의 방향성을 다룸.",
       "scope": "provincial",
-      "relevanceConfidence": 0.95,
-      "classificationConfidence": 0.9
+      "relevanceConfidence": 0.9,
+      "classificationConfidence": 0.95
     },
     {
-      "newsId": "ulsan-7a491f793b9e1779",
+      "newsId": "ulsan-683ce74fc0d2f1c6",
       "sourceId": "ulsan",
       "source": "울산광역시교육청",
-      "title": "울산교육청, 2년 연속 종합청렴도 2등급 달성",
-      "date": "2026-12-15",
-      "url": "https://use.go.kr/news/user/bbs/BD_selectBbs.do?q_bbsSn=1005&q_bbsDocNo=20261215175310581",
-      "category": "정책·행정",
-      "changeLevel": "routine_operation",
-      "importance": 2,
-      "importanceReason": "기존 반부패·청렴 정책의 성과를 평가받은 연례적인 결과 보고이다.",
-      "importanceAdjusted": false,
-      "keywords": [
-        "종합청렴도",
-        "반부패",
-        "청렴행정"
-      ],
-      "summary": "울산광역시교육청이 국민권익위원회 주관 2026년도 공공기관 종합청렴도 평가에서 2년 연속 2등급을 달성했다.",
-      "selectionReason": "공공기관 종합청렴도 평가 결과 및 반부패·청렴 정책의 성과를 다루는 교육행정의 주요 지표임.",
-      "scope": "provincial",
-      "relevanceConfidence": 0.9,
-      "classificationConfidence": 0.9
-    },
-    {
-      "newsId": "daejeon-0ba2f89218ee94a1",
-      "sourceId": "daejeon",
-      "source": "대전광역시교육청",
-      "title": "대전시교육청, ‘처음 만나는 학교’로 입학 걱정은 덜고 설렘은 더하고(초등교육과)",
-      "date": "2026-12-15",
-      "url": "https://www.dje.go.kr/boardCnts/view.do?boardSeq=3369735&boardID=8&m=040201&s=dje&lev=0&searchType=null&statusYN=W&page=1&opType=N&prntBoardID=0&prntBoardSeq=0&prntLev=0",
-      "category": "학생지원·복지",
-      "changeLevel": "routine_operation",
-      "importance": 2,
-      "importanceReason": "신입생 보호자를 위한 도움자료를 개편하여 배부하는 통상적인 교육 지원 사업이다.",
-      "importanceAdjusted": false,
-      "keywords": [
-        "초등학교 입학",
-        "보호자 도움자료",
-        "학교 적응"
-      ],
-      "summary": "대전시교육청이 초등학교 신입생 보호자를 위한 도움자료 '처음 만나는 학교'를 전면 개편하여 배부한다.",
-      "selectionReason": "초등학교 신입생 보호자를 위한 도움자료를 전면 개편하고 다국어 번역본을 제공하는 등 교육 지원 체계의 변화를 담고 있습니다.",
-      "scope": "provincial",
-      "relevanceConfidence": 0.9,
-      "classificationConfidence": 0.9
-    },
-    {
-      "newsId": "daejeon-b9bb46f8a78d6eef",
-      "sourceId": "daejeon",
-      "source": "대전광역시교육청",
-      "title": "2027학년도 대전 학생 밥상이 달라진다! 무상급식 단가 인상에 고3 석식까지(체육예술건강과)",
-      "date": "2026-12-15",
-      "url": "https://www.dje.go.kr/boardCnts/view.do?boardSeq=3369736&boardID=8&m=040201&s=dje&lev=0&searchType=null&statusYN=W&page=1&opType=N&prntBoardID=0&prntBoardSeq=0&prntLev=0",
-      "category": "학생지원·복지",
-      "changeLevel": "project_change",
-      "importance": 3,
-      "importanceReason": "무상급식 단가 인상 및 고3 석식비 지원 신설 등 실질적인 복지 혜택이 확대되었다.",
-      "importanceAdjusted": false,
-      "keywords": [
-        "무상급식",
-        "급식비 인상",
-        "고3 석식 지원"
-      ],
-      "summary": "대전시교육청이 2027학년도부터 무상급식 단가를 인상하고 고등학교 3학년 석식비 지원 사업을 새롭게 추진한다.",
-      "selectionReason": "무상급식 단가 인상 및 고3 석식 지원 등 교육 복지 예산과 정책의 실질적인 확대 변화를 포함하고 있습니다.",
-      "scope": "provincial",
-      "relevanceConfidence": 0.95,
-      "classificationConfidence": 0.95
-    },
-    {
-      "newsId": "jngj_s1n1-54daf05d630de46b",
-      "sourceId": "jngj_s1n1",
-      "source": "전남광주통합특별시교육청",
-      "title": "전남광주특별시교육청-전남대, 지역책임 대입전형 도입 논의",
-      "date": "2026-12-15",
-      "url": "https://www.jngjedu.kr/news/articleView.html?idxno=301477",
-      "category": "진로·직업교육",
-      "changeLevel": "project_change",
-      "importance": 3,
-      "importanceReason": "지역 대학과 연계한 대입 전형 개선 및 지역인재 육성 방안을 구체적으로 논의하는 단계이다.",
-      "importanceAdjusted": false,
-      "keywords": [
-        "지역책임 대입전형",
-        "지역인재전형",
-        "대입 연계"
-      ],
-      "summary": "전남광주특별시교육청이 전남대학교와 간담회를 열고 지역인재전형 확대 및 대입 전형 연계 방안을 논의했다.",
-      "selectionReason": "지역 대학과의 협력을 통한 지역인재전형 확대 및 대입 전형 제도 개선을 논의하는 정책적 사안입니다.",
-      "scope": "provincial",
-      "relevanceConfidence": 0.9,
-      "classificationConfidence": 0.9
-    },
-    {
-      "newsId": "jngj_s1n1-19c9709a40c8cd2a",
-      "sourceId": "jngj_s1n1",
-      "source": "전남광주통합특별시교육청",
-      "title": "김대중 교육감, 교육활동 침해 사례 실시간으로 살핀다",
-      "date": "2026-12-15",
-      "url": "https://www.jngjedu.kr/news/articleView.html?idxno=301479",
-      "category": "교원·인사",
-      "changeLevel": "project_change",
-      "importance": 3,
-      "importanceReason": "데이터 기반의 교육활동 보호 시스템을 구축하여 실시간 대응 체계를 강화하였다.",
-      "importanceAdjusted": false,
-      "keywords": [
-        "교육활동 보호",
-        "스마트 상황판",
-        "교권 보호"
-      ],
-      "summary": "전남광주특별시교육청이 교육활동 침해 사안에 신속히 대응하기 위해 교육감실에 스마트 상황판을 설치했다.",
-      "selectionReason": "교육활동 보호를 위한 데이터 기반의 통합 관리 시스템 구축은 교육청 차원의 정책적 대응 체계 강화에 해당합니다.",
-      "scope": "provincial",
-      "relevanceConfidence": 0.9,
-      "classificationConfidence": 0.95
-    },
-    {
-      "newsId": "jngj_s1n1-eda4f141bfa71081",
-      "sourceId": "jngj_s1n1",
-      "source": "전남광주통합특별시교육청",
-      "title": "전남광주특별시교육청, 직업계고 현장실습 안전관리 점검",
-      "date": "2026-12-15",
-      "url": "https://www.jngjedu.kr/news/articleView.html?idxno=301497",
-      "category": "안전·시설",
-      "changeLevel": "routine_operation",
-      "importance": 2,
-      "importanceReason": "직업계고 현장실습 운영 상황 및 안전관리 실태를 점검하는 통상적인 현장 지도 활동이다.",
-      "importanceAdjusted": false,
-      "keywords": [
-        "현장실습",
-        "안전관리",
-        "직업계고"
-      ],
-      "summary": "전남광주특별시교육청이 직업계고 학생들의 안전한 현장실습 환경 조성을 위해 산업체 현장 점검을 실시했다.",
-      "selectionReason": "직업계고 현장실습 안전관리 및 AI 위기징후 모니터링 체계는 학생 안전을 위한 공통 적용 사업으로 정책적 중요도가 높습니다.",
-      "scope": "provincial",
-      "relevanceConfidence": 0.9,
-      "classificationConfidence": 0.9
-    },
-    {
-      "newsId": "jngj_s1n1-dfeeccf7f0002d0e",
-      "sourceId": "jngj_s1n1",
-      "source": "전남광주통합특별시교육청",
-      "title": "전남광주특별시교육청, 국민신문고 민원 응대 역량 강화 연수",
-      "date": "2026-12-15",
-      "url": "https://www.jngjedu.kr/news/articleView.html?idxno=301501",
-      "category": "정책·행정",
-      "changeLevel": "routine_operation",
-      "importance": 2,
-      "importanceReason": "민원 처리체계 개편에 따른 실무자 대상의 통상적인 역량 강화 연수이다.",
-      "importanceAdjusted": false,
-      "keywords": [
-        "국민신문고",
-        "민원응대",
-        "역량강화",
-        "연수"
-      ],
-      "summary": "전남광주통합특별시교육청이 내년 1월 국민신문고 민원 처리체계 개편을 앞두고 민원 담당자 대상 역량 강화 연수를 실시했다.",
-      "selectionReason": "국민신문고 민원 처리체계 개편 및 직속기관 직접 처리 전환이라는 행정 제도 변화를 포함하고 있음.",
-      "scope": "provincial",
-      "relevanceConfidence": 0.9,
-      "classificationConfidence": 0.9
-    },
-    {
-      "newsId": "daegu-8ec3d175442cc281",
-      "sourceId": "daegu",
-      "source": "대구광역시교육청",
-      "title": "대구시교육청, ‘한국형 바칼로레아(KB) 실현을 위한 교육공감 토론회’ 개최",
-      "date": "2026-12-15",
-      "url": "https://www.dge.go.kr/pr/na/ntt/selectNttInfo.do?nttSn=2227632&bbsId=2680&mi=9870",
+      "title": "인공지능 시대 질문하는 학교 수업, 울산교육청 수업 사례집 2편 제작",
+      "date": "2026-12-16",
+      "url": "https://use.go.kr/news/user/bbs/BD_selectBbs.do?q_bbsSn=1005&q_bbsDocNo=20261216171902525",
       "category": "교육과정·수업",
-      "changeLevel": "project_change",
-      "importance": 3,
-      "importanceReason": "기존 IB 운영 경험을 바탕으로 한국형 바칼로레아(KB) 모델을 구체화하기 위한 현장 의견 수렴 및 정책 연구 과정이다.",
-      "importanceAdjusted": false,
-      "keywords": [
-        "한국형바칼로레아",
-        "KB",
-        "교육공감토론회",
-        "공교육혁신"
-      ],
-      "summary": "대구시교육청이 한국형 바칼로레아(KB) 실현을 위해 교육공동체 270여 명이 참여하는 교육공감 토론회를 개최했다.",
-      "selectionReason": "한국형 바칼로레아(KB)라는 교육과정 및 평가 체제 혁신 정책의 추진 방향을 논의하는 공론화 과정임.",
-      "scope": "provincial",
-      "relevanceConfidence": 0.9,
-      "classificationConfidence": 0.9
-    },
-    {
-      "newsId": "gyeonggi-35a00ebae4465003",
-      "sourceId": "gyeonggi",
-      "source": "경기도교육청",
-      "title": "경기도교육청, BTL학교 인계·인수 시범운영 완료",
-      "date": "2026-12-15",
-      "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?nttSn=2385382&bbsId=1922&mi=10102",
-      "category": "안전·시설",
       "changeLevel": "routine_operation",
       "importance": 2,
-      "importanceReason": "BTL 사업 계약 만료에 따른 통상적인 시설 인계·인수 절차를 시범 운영한 사례이다.",
+      "importanceReason": "교사의 수업 사례집 제작 및 보급은 기존 수업 개선 지원 사업의 일환으로 통상적인 교육 활동이다.",
       "importanceAdjusted": false,
       "keywords": [
-        "BTL",
-        "관리운영권",
-        "인계인수",
-        "재정학교"
+        "수업사례집",
+        "질문하는학교",
+        "AI활용수업",
+        "교실수업개선"
       ],
-      "summary": "경기도교육청이 BTL 학교의 안정적인 재정학교 전환을 위해 나산초 등 선도학교를 대상으로 인계·인수 절차 시범운영을 완료했다.",
-      "selectionReason": "BTL 학교의 재정학교 전환을 위한 가이드라인 수립 및 인계·인수 절차 정립은 교육행정 체계의 변화를 포함합니다.",
+      "summary": "울산교육청은 교사들의 질문 및 AI 활용 수업 사례를 담은 자료집을 개발하여 지역 내 중고등학교에 보급했다.",
+      "selectionReason": "교육청 차원에서 AI 및 질문 중심 수업 사례집을 제작하여 관내 학교에 보급하는 수업 개선 정책입니다.",
       "scope": "provincial",
       "relevanceConfidence": 0.9,
       "classificationConfidence": 0.9
     },
     {
-      "newsId": "seoul-018d515f55ea4cb1",
-      "sourceId": "seoul",
-      "source": "서울특별시교육청",
-      "title": "아이의“괜찮아”, 그 너머를 읽다... 서울시교육청, 학부모를 생명지킴이로",
-      "date": "2026-12-15",
-      "url": "https://enews.sen.go.kr/news/view.do?bbsSn=192793&step1=3&step2=1",
-      "category": "학생지원·복지",
-      "changeLevel": "routine_operation",
-      "importance": 2,
-      "importanceReason": "기존에 운영하던 생명지킴이 연수 프로그램의 일환으로 학부모 대상 교육을 실시하는 것이다.",
-      "importanceAdjusted": false,
-      "keywords": [
-        "생명지킴이",
-        "학부모연수",
-        "마음건강",
-        "학생위기"
-      ],
-      "summary": "서울시교육청이 학생의 위기 신호를 조기에 포착하고 대응하기 위해 학부모 대상 생명지킴이 연수를 개최한다.",
-      "selectionReason": "학생 위기 대응을 위한 생명지킴이 교육 체계를 학교 관리자에서 학부모까지 확장하는 교육청 차원의 학생 지원 정책입니다.",
-      "scope": "provincial",
-      "relevanceConfidence": 0.9,
-      "classificationConfidence": 0.9
-    },
-    {
-      "newsId": "seoul-2e667c8fc89202a3",
-      "sourceId": "seoul",
-      "source": "서울특별시교육청",
-      "title": "서울시교육청, 모든 공립초 돌봄교실에 ‘경찰 연계 비상벨’설치 지원한다",
-      "date": "2026-12-15",
-      "url": "https://enews.sen.go.kr/news/view.do?bbsSn=192792&step1=3&step2=1",
-      "category": "안전·시설",
-      "changeLevel": "project_change",
-      "importance": 3,
-      "importanceReason": "기존 비상벨 체계를 경찰서 직통 112 연계 방식으로 개선하여 돌봄교실 안전망을 실질적으로 강화하는 조치이다.",
-      "importanceAdjusted": false,
-      "keywords": [
-        "돌봄교실",
-        "비상벨",
-        "경찰연계",
-        "안전강화"
-      ],
-      "summary": "서울시교육청이 모든 공립 초등학교 돌봄교실에 경찰서와 직접 연결되는 비상벨 설치비를 지원한다.",
-      "selectionReason": "모든 공립 초등학교 돌봄교실을 대상으로 하는 안전 대책이자 예산 지원 정책입니다.",
-      "scope": "provincial",
-      "relevanceConfidence": 0.95,
-      "classificationConfidence": 0.9
-    },
-    {
-      "newsId": "jeonbuk-3569dd85bc55fece",
-      "sourceId": "jeonbuk",
-      "source": "전북특별자치도교육청",
-      "title": "종합청렴도 2년 연속 2등급… 청렴 상위권 안착",
-      "date": "2026-12-15",
-      "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1227346",
-      "category": "정책·행정",
-      "changeLevel": "routine_operation",
-      "importance": 2,
-      "importanceReason": "기관의 연례적인 청렴도 평가 결과 발표 및 성과 공유이다.",
-      "importanceAdjusted": false,
-      "keywords": [
-        "종합청렴도",
-        "반부패",
-        "청렴노력도",
-        "전북교육청"
-      ],
-      "summary": "전북특별자치도교육청이 국민권익위원회 주관 2026년도 공공기관 종합청렴도 평가에서 2년 연속 2등급을 달성했다.",
-      "selectionReason": "공공기관 종합청렴도 평가 결과 및 반부패 추진 정책의 성과는 교육행정 전반의 제도적 역량을 보여주는 지표입니다.",
-      "scope": "provincial",
-      "relevanceConfidence": 0.9,
-      "classificationConfidence": 0.9
-    },
-    {
-      "newsId": "jeonbuk-32670172203d7b61",
-      "sourceId": "jeonbuk",
-      "source": "전북특별자치도교육청",
-      "title": "작은학교 생존을 넘어 지역의 지속가능성을 묻다",
-      "date": "2026-12-15",
-      "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1227369",
-      "category": "지역협력·행사",
-      "changeLevel": "routine_operation",
-      "importance": 2,
-      "importanceReason": "기존 정책의 성과를 점검하고 향후 방향을 논의하기 위해 개최된 포럼으로 통상적인 정책 검토 활동에 해당한다.",
-      "importanceAdjusted": false,
-      "keywords": [
-        "작은학교",
-        "지역소멸",
-        "마을교육공동체",
-        "교육정책포럼"
-      ],
-      "summary": "전북특별자치도교육청은 학령인구 감소와 지역소멸 위기에 대응하여 작은학교와 지역사회의 상생 방안을 모색하는 교육정책 포럼을 개최했다.",
-      "selectionReason": "작은학교 및 지역 상생 교육정책의 성과를 점검하고 향후 정책 방향을 논의하는 포럼은 교육청의 주요 정책 기조와 직결됩니다.",
-      "scope": "provincial",
-      "relevanceConfidence": 0.9,
-      "classificationConfidence": 0.9
-    },
-    {
-      "newsId": "moe-5f37ebe9e1ff73c1",
-      "sourceId": "moe",
-      "source": "교육부",
-      "title": "「지방교육재정교부금법 시행령 및 시행규칙」 일부개정령 공포",
-      "date": "2026-12-15",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108096&lev=0&m=020402&s=moe",
+      "newsId": "ulsan-2f437aacf455201b",
+      "sourceId": "ulsan",
+      "source": "울산광역시교육청",
+      "title": "[지방교육재정교부금법 시행령 개정에 대한 입장문] 보편적 교육복지의 후퇴를 우려한다",
+      "date": "2026-12-16",
+      "url": "https://use.go.kr/news/user/bbs/BD_selectBbs.do?q_bbsSn=1005&q_bbsDocNo=20261216172159972",
       "category": "정책·행정",
       "changeLevel": "system_change",
       "importance": 5,
-      "importanceReason": "지방교육재정교부금법령 개정을 통해 전국 교육청의 보통교부금 산정 및 배분 기준을 직접적으로 변경하는 제도적 변화이다.",
+      "importanceReason": "교육부의 지방교육재정교부금법 시행령 개정은 전국 교육청의 재정 운용 방식과 복지 정책에 직접적인 영향을 미치는 제도적 변화이다.",
       "importanceAdjusted": false,
       "keywords": [
         "지방교육재정교부금",
-        "보통교부금",
-        "교육재정",
-        "법령개정"
+        "교육복지",
+        "재정감액",
+        "교육자치"
       ],
-      "summary": "교육부는 지방교육재정의 효율성과 책무성을 강화하기 위해 보통교부금 산정 및 배분 기준을 정비한 지방교육재정교부금법 시행령 및 시행규칙을 개정·공포했다.",
-      "selectionReason": "지방교육재정교부금법 시행령 및 시행규칙 개정을 통해 교부금 산정 및 배분 기준 등 교육재정 정책의 변화를 다루고 있어 교육행정 담당자에게 필수적인 정보임.",
+      "summary": "울산교육청은 현금성 교육복지 지출이 많은 교육청의 교부금을 감액하는 교육부의 지방교육재정교부금법 시행령 개정에 대해 우려를 표명했다.",
+      "selectionReason": "지방교육재정교부금법 시행령 개정에 따른 교육청의 공식 입장과 재정 운용 변화에 대한 대응을 다루고 있어 정책적 중요도가 높습니다.",
+      "scope": "provincial",
+      "relevanceConfidence": 0.95,
+      "classificationConfidence": 0.95
+    },
+    {
+      "newsId": "daejeon-040f8ad703464b29",
+      "sourceId": "daejeon",
+      "source": "대전광역시교육청",
+      "title": "대전시교육청, 2026년 대전희망인재 70명 선정(과학직업정보과)",
+      "date": "2026-12-16",
+      "url": "https://www.dje.go.kr/boardCnts/view.do?boardSeq=3369776&boardID=8&m=040201&s=dje&lev=0&searchType=null&statusYN=W&page=1&opType=N&prntBoardID=0&prntBoardSeq=0&prntLev=0",
+      "category": "진로·직업교육",
+      "changeLevel": "project_change",
+      "importance": 3,
+      "importanceReason": "지자체와 협력하여 지역 정주 인재를 양성하는 사업으로, 직업교육 혁신지구 사업으로의 연계 등 사업 방식의 구체화가 이루어지고 있다.",
+      "importanceAdjusted": false,
+      "keywords": [
+        "대전희망인재",
+        "직업계고",
+        "지역정주",
+        "교육발전특구"
+      ],
+      "summary": "대전시교육청은 직업계고 학생 70명을 대전희망인재로 선정하고 지역 기업 취업 및 정주를 지원하는 사업을 추진한다.",
+      "selectionReason": "교육발전특구 사업의 일환으로 지역 산업 맞춤형 인재 양성 및 취업 연계 정책의 구체적인 실행 사례임.",
+      "scope": "provincial",
+      "relevanceConfidence": 0.9,
+      "classificationConfidence": 0.9
+    },
+    {
+      "newsId": "daejeon-1ff4227552256f09",
+      "sourceId": "daejeon",
+      "source": "대전광역시교육청",
+      "title": "대전시교육청, 지방교육재정 운용 성과평가‘최우수 교육청’(기획예산과)",
+      "date": "2026-12-16",
+      "url": "https://www.dje.go.kr/boardCnts/view.do?boardSeq=3369778&boardID=8&m=040201&s=dje&lev=0&searchType=null&statusYN=W&page=1&opType=N&prntBoardID=0&prntBoardSeq=0&prntLev=0",
+      "category": "정책·행정",
+      "changeLevel": "routine_operation",
+      "importance": 2,
+      "importanceReason": "지방교육재정 분석 평가 결과에 따른 우수 교육청 선정 및 인센티브 확보는 매년 실시되는 통상적인 재정 관리 절차이다.",
+      "importanceAdjusted": false,
+      "keywords": [
+        "지방교육재정",
+        "성과평가",
+        "특별교부금",
+        "재정운용"
+      ],
+      "summary": "대전시교육청은 교육부의 2026년 지방교육재정 분석 평가에서 최우수 교육청으로 선정되어 특별교부금 20억 원을 확보했다.",
+      "selectionReason": "지방교육재정 운용 성과평가 결과 및 특별교부금 확보를 통한 재정 운용 방향을 다루고 있어 교육행정 판단에 참고할 가치가 있음.",
+      "scope": "provincial",
+      "relevanceConfidence": 0.9,
+      "classificationConfidence": 0.95
+    },
+    {
+      "newsId": "daegu-dd7b66cb80e3f832",
+      "sourceId": "daegu",
+      "source": "대구광역시교육청",
+      "title": "대구시교육청, 교사 성찰과 학생 탐구 돕는 질문자료집 개발·보급",
+      "date": "2026-12-16",
+      "url": "https://www.dge.go.kr/pr/na/ntt/selectNttInfo.do?nttSn=2227802&bbsId=2680&mi=9870",
+      "category": "교육과정·수업",
+      "changeLevel": "routine_operation",
+      "importance": 2,
+      "importanceReason": "교사의 수업 역량 강화를 위한 보조 자료집 개발 및 보급은 통상적인 교육 지원 사업에 해당한다.",
+      "importanceAdjusted": false,
+      "keywords": [
+        "질문자료집",
+        "수업혁신",
+        "AI시대",
+        "교사성장"
+      ],
+      "summary": "대구시교육청이 AI 시대 교사의 질문 역량 강화와 학생의 탐구 활동을 돕기 위한 수업 질문 자료집 2종을 개발하여 초등학교에 보급한다.",
+      "selectionReason": "AI 시대에 대응하여 교사의 수업 역량 강화를 위한 교수학습 자료를 개발하고 관내 학교에 보급하는 교육과정 지원 정책입니다.",
+      "scope": "provincial",
+      "relevanceConfidence": 0.9,
+      "classificationConfidence": 0.9
+    },
+    {
+      "newsId": "busan-d3e6d06223ff7b91",
+      "sourceId": "busan",
+      "source": "부산광역시교육청",
+      "title": "모든 학생이 AI를 배우는 학교, 부산교육청이 앞장선다",
+      "date": "2026-12-16",
+      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?nttSn=1186553&bbsId=2286&mi=30397",
+      "category": "디지털·AI",
+      "changeLevel": "project_change",
+      "importance": 3,
+      "importanceReason": "AI 교육 선도학교 및 중점학교 운영을 확대하여 학교 현장의 AI 보편교육 체계를 강화하는 사업이다.",
+      "importanceAdjusted": false,
+      "keywords": [
+        "AI교육",
+        "디지털소양",
+        "선도학교",
+        "디지털튜터"
+      ],
+      "summary": "부산광역시교육청이 내년부터 AI 교육 선도학교와 중점학교를 운영하고 디지털 튜터를 지원하는 등 모든 학생을 위한 AI 보편교육을 추진한다.",
+      "selectionReason": "AI 교육 선도학교 및 중점학교 운영 확대, 디지털튜터 지원 등 구체적인 교육 정책 추진 계획을 담고 있습니다.",
+      "scope": "provincial",
+      "relevanceConfidence": 0.95,
+      "classificationConfidence": 0.95
+    },
+    {
+      "newsId": "gyeonggi-238487f7c2a14bb8",
+      "sourceId": "gyeonggi",
+      "source": "경기도교육청",
+      "title": "‘경기교육 대전환, 크게 제대로!’ 경기도교육청, 내년 3월 조직개편 본격화",
+      "date": "2026-12-16",
+      "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?nttSn=2385556&bbsId=1922&mi=10102",
+      "category": "정책·행정",
+      "changeLevel": "policy_change",
+      "importance": 4,
+      "importanceReason": "조례 개정에 따른 대규모 조직개편으로 교육청의 행정 체계와 지원 방식이 근본적으로 변화한다.",
+      "importanceAdjusted": false,
+      "keywords": [
+        "조직개편",
+        "경기교육",
+        "교권보호국",
+        "책임행정"
+      ],
+      "summary": "경기도교육청이 기능 중심에서 지역 중심의 현장 밀착형 지원체계로 전환하기 위해 2027년 3월 자 조직개편을 단행한다.",
+      "selectionReason": "교육청 조직개편 및 행정기구 설치 조례 개정에 따른 대규모 조직 체계 변화를 다루고 있음.",
+      "scope": "provincial",
+      "relevanceConfidence": 0.98,
+      "classificationConfidence": 0.95
+    },
+    {
+      "newsId": "seoul-3def6f1171f9f5eb",
+      "sourceId": "seoul",
+      "source": "서울특별시교육청",
+      "title": "서울시교육청·서울시, 초등학교 입학 정보 32개 언어로 안내한다",
+      "date": "2026-12-16",
+      "url": "https://enews.sen.go.kr/news/view.do?bbsSn=192800&step1=3&step2=1",
+      "category": "학생지원·복지",
+      "changeLevel": "project_change",
+      "importance": 3,
+      "importanceReason": "외국인 아동의 취학 사각지대를 해소하기 위해 교육청과 지자체가 협력 체계를 구축한 의미 있는 개선 사례이다.",
+      "importanceAdjusted": false,
+      "keywords": [
+        "취학안내",
+        "외국인아동",
+        "다국어지원",
+        "교육복지"
+      ],
+      "summary": "서울시교육청과 서울시가 협력하여 서울 거주 외국인 아동에게 32개 언어로 초등학교 입학 정보를 제공하고 취학을 지원한다.",
+      "selectionReason": "외국인 아동의 초등학교 취학 지원을 위한 다국어 안내 및 입학 절차 개선 등 교육행정 체계 변화를 담고 있어 정책적 가치가 높음.",
+      "scope": "provincial",
+      "relevanceConfidence": 0.95,
+      "classificationConfidence": 0.9
+    },
+    {
+      "newsId": "jeonbuk-67a97fb7f4992ac0",
+      "sourceId": "jeonbuk",
+      "source": "전북특별자치도교육청",
+      "title": "교권침해 보호조치 비용 구상권 행사 추진",
+      "date": "2026-12-16",
+      "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1227754",
+      "category": "교원·인사",
+      "changeLevel": "policy_change",
+      "importance": 4,
+      "importanceReason": "교육활동 침해에 대한 구상권 행사를 공식화하여 교권 보호의 실질적 책임을 강화하는 제도적 변화이다.",
+      "importanceAdjusted": false,
+      "keywords": [
+        "교권보호",
+        "구상권",
+        "교육활동침해",
+        "피해교원지원"
+      ],
+      "summary": "전북특별자치도교육청이 교육활동 침해 피해 교원의 보호조치 비용을 교육청이 선부담한 뒤 가해 학생 측에 구상권을 행사하는 제도를 본격 추진한다.",
+      "selectionReason": "교권침해 피해 교원 보호를 위한 구상권 행사라는 구체적인 제도적 절차와 정책적 대응 방안을 명시하고 있음.",
+      "scope": "provincial",
+      "relevanceConfidence": 0.95,
+      "classificationConfidence": 0.95
+    },
+    {
+      "newsId": "moe-a1007c3c8f4d8927",
+      "sourceId": "moe",
+      "source": "교육부",
+      "title": "학생의 목소리로 교육정책을 함께 만들어 간다",
+      "date": "2026-12-16",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108102&lev=0&m=020402&s=moe",
+      "category": "정책·행정",
+      "changeLevel": "project_change",
+      "importance": 3,
+      "importanceReason": "전국 단위의 상설 학생자치 공론장을 마련하여 학생의 정책 참여 체계를 공식화한 사업이다.",
+      "importanceAdjusted": false,
+      "keywords": [
+        "학생참여",
+        "교육정책",
+        "학생자치",
+        "토론회"
+      ],
+      "summary": "교육부가 학생이 교육정책을 직접 제안하고 논의하는 전국 단위의 상설 학생자치 공론장인 '전국학생참여토론회'를 개최한다.",
+      "selectionReason": "교육부 차원에서 전국 단위의 학생 참여 정책 체계를 구축하고 운영하는 정책적 변화를 담고 있습니다.",
       "scope": "national",
-      "relevanceConfidence": 1.0,
+      "relevanceConfidence": 0.9,
+      "classificationConfidence": 0.9
+    },
+    {
+      "newsId": "moe-c87ac3e1fee4c363",
+      "sourceId": "moe",
+      "source": "교육부",
+      "title": "‘교육분야 인공지능 윤리원칙’ 개정안 시안 발표",
+      "date": "2026-12-16",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108103&lev=0&m=020402&s=moe",
+      "category": "디지털·AI",
+      "changeLevel": "policy_change",
+      "importance": 4,
+      "importanceReason": "교육 분야의 인공지능 활용에 대한 국가적 윤리 기준을 개정하여 교육 현장의 AI 도입 방향성을 제시하는 정책적 변화이다.",
+      "importanceAdjusted": false,
+      "keywords": [
+        "인공지능",
+        "AI윤리원칙",
+        "디지털교육",
+        "교육정책"
+      ],
+      "summary": "교육부는 인공지능 기술의 교육적 활용 확대에 대응하여 교육의 본질과 가치를 보전하기 위한 '교육분야 인공지능 윤리원칙' 개정안 시안을 발표하였다.",
+      "selectionReason": "교육 전반에 적용되는 AI 윤리원칙 개정안으로, 교육 정책의 방향성을 제시하는 중요한 변화입니다.",
+      "scope": "national",
+      "relevanceConfidence": 0.95,
       "classificationConfidence": 0.95
     }
   ],
   "excludedItems": [
     {
-      "newsId": "jeju-521e00513b5d282f",
+      "newsId": "incheon-a0605d24f4760427",
+      "sourceId": "incheon",
+      "source": "인천광역시교육청",
+      "title": "인천광역시교육청, 2027년 3월 검단교육지원청 개청 앞두고 주민설명회 개최",
+      "date": "2026-12-16",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?nttSn=3392658&bbsId=1519&mi=11620",
+      "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
+      "scope": "local",
+      "confidence": 1.0
+    },
+    {
+      "newsId": "incheon-36e696e3e882c38f",
+      "sourceId": "incheon",
+      "source": "인천광역시교육청",
+      "title": "인천광역시교육청, 부교육감 주재 학교 안전관리 실태 현장 점검",
+      "date": "2026-12-16",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?nttSn=3392658&bbsId=1519&mi=11620",
+      "reason": "교육청 본청의 현장 방문 및 점검 활동은 일회성 행보에 해당하며, 새로운 정책이나 제도 변화를 담고 있지 않습니다.",
+      "scope": "provincial",
+      "confidence": 0.9
+    },
+    {
+      "newsId": "incheon-52efa1f711ca252e",
+      "sourceId": "incheon",
+      "source": "인천광역시교육청",
+      "title": "인천광역시교육청, 학생건강증진센터 공감 포럼 개최",
+      "date": "2026-12-16",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?nttSn=3392658&bbsId=1519&mi=11620",
+      "reason": "기존 사업의 성과를 공유하고 의견을 수렴하는 일회성 포럼 및 행사로, 정책적 변화를 포함하지 않습니다.",
+      "scope": "provincial",
+      "confidence": 0.9
+    },
+    {
+      "newsId": "incheon-ebbfce6702513f1b",
+      "sourceId": "incheon",
+      "source": "인천광역시교육청",
+      "title": "인천광역시교육청, 직업계고 인공지능 (AI)·디지털 활용 수업 혁신 성과 공유",
+      "date": "2026-12-16",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?nttSn=3392658&bbsId=1519&mi=11620",
+      "reason": "교원 대상의 연수 성과나눔회는 특정 대상자를 위한 내부 활동 및 행사로 분류됩니다.",
+      "scope": "provincial",
+      "confidence": 0.9
+    },
+    {
+      "newsId": "incheon-25ffbf5e5d694053",
+      "sourceId": "incheon",
+      "source": "인천광역시교육청",
+      "title": "인천광역시교육청, 공무원과 시공사가 함께하는 부실시공 방지 ‧ 안전사고 예방 교육 실시",
+      "date": "2026-12-16",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?nttSn=3392658&bbsId=1519&mi=11620",
+      "reason": "공사 관계자 및 행정실장을 대상으로 한 안전 교육은 일회성 직무 교육에 해당합니다.",
+      "scope": "provincial",
+      "confidence": 0.9
+    },
+    {
+      "newsId": "incheon-5668a850a7346fa2",
+      "sourceId": "incheon",
+      "source": "인천광역시교육청",
+      "title": "인천남부교육지원청, 학생이 학교 변화 이끌어 … 실천 사례 공유·정책 제안",
+      "date": "2026-12-16",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?nttSn=3392658&bbsId=1519&mi=11620",
+      "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
+      "scope": "local",
+      "confidence": 1.0
+    },
+    {
+      "newsId": "jeju-ff5bf326c481fbf7",
       "sourceId": "jeju",
       "source": "제주특별자치도교육청",
-      "title": "배움으로 찾은 새로운 출발, 후배 위한 나눔으로 보답하다",
-      "date": "2026-12-15",
-      "url": "https://www.jje.go.kr/pro/board/view.jje?boardId=BBS_0000215&menuCd=DOM_000000203000000000&paging=ok&startPage=1&dataSid=1489790",
-      "reason": "개별 학교의 학교발전기금 기탁 소식으로 교육행정 정책 변화와 무관함.",
+      "title": "수학으로 풀고 해양 지식으로 찾는 배움의 즐거움",
+      "date": "2026-12-16",
+      "url": "https://www.jje.go.kr/pro/board/view.jje?boardId=BBS_0000215&menuCd=DOM_000000203000000000&paging=ok&startPage=1&dataSid=1489923",
+      "reason": "개별 학교에서 운영한 일회성 체험 캠프 소식으로 교육 정책적 파급력이 없음.",
       "scope": "institution",
       "confidence": 0.95
     },
     {
-      "newsId": "jeju-05f1eb8d38974835",
+      "newsId": "jeju-c6af307a293d4fc1",
       "sourceId": "jeju",
       "source": "제주특별자치도교육청",
-      "title": "꾸준한 노력으로 정보기술 역량 전국에 입증",
-      "date": "2026-12-15",
-      "url": "https://www.jje.go.kr/pro/board/view.jje?boardId=BBS_0000215&menuCd=DOM_000000203000000000&paging=ok&startPage=1&dataSid=1489791",
-      "reason": "개별 학교 학생의 대회 수상 소식으로 교육행정 정책 변화와 무관함.",
+      "title": "책으로 읽고 글로 나누며 함께 성장한 1년의 기록",
+      "date": "2026-12-16",
+      "url": "https://www.jje.go.kr/pro/board/view.jje?boardId=BBS_0000215&menuCd=DOM_000000203000000000&paging=ok&startPage=1&dataSid=1489924",
+      "reason": "개별 학교의 독서 교육 성과 및 매거진 발간 소식으로 일반적인 학교 활동에 해당함.",
       "scope": "institution",
       "confidence": 0.95
     },
     {
-      "newsId": "jeju-4276b6ed11c67a47",
+      "newsId": "jeju-32a4c1ab4c062334",
       "sourceId": "jeju",
       "source": "제주특별자치도교육청",
-      "title": "지역 바다를 지킬 전문 인재의 첫걸음",
-      "date": "2026-12-15",
-      "url": "https://www.jje.go.kr/pro/board/view.jje?boardId=BBS_0000215&menuCd=DOM_000000203000000000&paging=ok&startPage=1&dataSid=1489792",
-      "reason": "개별 학교 학생의 공무원 시험 합격 소식으로 교육행정 정책 변화와 무관함.",
+      "title": "아이들의 꿈에 보탬이 된 지역 의료인의 정성",
+      "date": "2026-12-16",
+      "url": "https://www.jje.go.kr/pro/board/view.jje?boardId=BBS_0000215&menuCd=DOM_000000203000000000&paging=ok&startPage=1&dataSid=1489925",
+      "reason": "개별 학교에 전달된 외부 후원금 소식으로 교육행정적 변화와 무관함.",
       "scope": "institution",
       "confidence": 0.95
     },
     {
-      "newsId": "jeju-49b36b4c5809880e",
+      "newsId": "jeju-fe97ebc2e085b701",
       "sourceId": "jeju",
       "source": "제주특별자치도교육청",
-      "title": "아이들의 방과 후 배움, 더 알차게 준비합니다",
-      "date": "2026-12-15",
-      "url": "https://www.jje.go.kr/pro/board/view.jje?boardId=BBS_0000215&menuCd=DOM_000000203000000000&paging=ok&startPage=1&dataSid=1489793",
-      "reason": "교육청 본청 주관이나 단순 실무자 대상 연수 및 운영 안내로 정책적 변화가 아닌 일상적인 행정 업무임.",
+      "title": "교실의 고민을 디지털 기술로 풀어낸 제주 교사들",
+      "date": "2026-12-16",
+      "url": "https://www.jje.go.kr/pro/board/view.jje?boardId=BBS_0000215&menuCd=DOM_000000203000000000&paging=ok&startPage=1&dataSid=1489926",
+      "reason": "교원들의 연구대회 수상 소식은 개인의 성과이며 정책적 제도 변화를 담고 있지 않음.",
+      "scope": "provincial",
+      "confidence": 0.9
+    },
+    {
+      "newsId": "gyeongnam-571e71424fa2c8c3",
+      "sourceId": "gyeongnam",
+      "source": "경상남도교육청",
+      "title": "경남교육청, ‘다름이 힘이 되는 교실’ 통합교육 모델학교 성과 나눔회 개최",
+      "date": "2026-12-16",
+      "url": "https://www.gne.go.kr/pr/user/bbs/BD_selectBbs.do?q_bbsSn=1350&q_bbsDocNo=20261216155248230",
+      "reason": "통합교육 모델학교 운영 성과를 공유하는 일회성 행사 및 사례 나눔회 성격의 자료임.",
+      "scope": "provincial",
+      "confidence": 0.9
+    },
+    {
+      "newsId": "gyeongbuk-1dcb3333d08162fe",
+      "sourceId": "gyeongbuk",
+      "source": "경상북도교육청",
+      "title": "[기획예산관]경북교육청, 2027학년도 공립학교회계 예산편성 기본지침 전달연수 실시",
+      "date": "2026-12-16",
+      "url": "https://www.gbe.kr/news/na/ntt/selectNttInfo.do?nttSn=1672875&bbsId=4744&mi=17643&searchCate=761",
+      "reason": "학교회계 예산편성 지침 전달을 위한 실무자 대상 연수 안내로, 정책의 직접적인 변경보다는 단순 교육 및 안내 성격이 강함.",
       "scope": "provincial",
       "confidence": 0.85
     },
     {
-      "newsId": "gyeongnam-49ca7a9239f896d0",
-      "sourceId": "gyeongnam",
-      "source": "경상남도교육청",
-      "title": "경남교육청, 모든 학생이 함께 즐기는 학교체육 활성화",
-      "date": "2026-12-15",
-      "url": "https://www.gne.go.kr/pr/user/bbs/BD_selectBbs.do?q_bbsSn=1350&q_bbsDocNo=20261215151550948",
-      "reason": "학교체육 활성화 성과 보고회 및 우수 사례 공유는 일회성 행사 및 기존 사업의 성과 공유에 해당합니다.",
-      "scope": "provincial",
-      "confidence": 0.9
-    },
-    {
-      "newsId": "gyeongnam-243cad387198ca7a",
-      "sourceId": "gyeongnam",
-      "source": "경상남도교육청",
-      "title": "경남교육청, 국민권익위 종합청렴도 평가 2등급 달성",
-      "date": "2026-12-15",
-      "url": "https://www.gne.go.kr/pr/user/bbs/BD_selectBbs.do?q_bbsSn=1350&q_bbsDocNo=20261215145519678",
-      "reason": "종합청렴도 평가 결과 발표는 기관의 성과 홍보성 자료이며 정책적 변화를 담고 있지 않습니다.",
-      "scope": "provincial",
-      "confidence": 0.9
-    },
-    {
-      "newsId": "gyeongbuk-48df37092055289e",
+      "newsId": "gyeongbuk-30536271c7d0df19",
       "sourceId": "gyeongbuk",
       "source": "경상북도교육청",
-      "title": "[재무과]경북교육청, 2026년 계약업무 유공자 교육감 표창 수여",
-      "date": "2026-12-15",
-      "url": "https://www.gbe.kr/news/na/ntt/selectNttInfo.do?nttSn=1672606&bbsId=4744&mi=17643&searchCate=761",
-      "reason": "계약업무 유공자 표창 수여는 단순 포상 및 인사 관련 행사입니다.",
+      "title": "[미래교육정보과]경북교육청, 2026년 작은 학교 운영 성과보고회 개최",
+      "date": "2026-12-16",
+      "url": "https://www.gbe.kr/news/na/ntt/selectNttInfo.do?nttSn=1672877&bbsId=4744&mi=17643&searchCate=761",
+      "reason": "기존에 추진해 온 작은 학교 정책의 성과를 보고하고 공유하는 행사 중심의 자료임.",
       "scope": "provincial",
+      "confidence": 0.9
+    },
+    {
+      "newsId": "gyeongbuk-e1040b58e7d1316a",
+      "sourceId": "gyeongbuk",
+      "source": "경상북도교육청",
+      "title": "[미래교육정보과]경북교육청, 인공지능(AI)으로 일하는 방식을 바꾸고 교육행정의 역량을 높이다",
+      "date": "2026-12-16",
+      "url": "https://www.gbe.kr/news/na/ntt/selectNttInfo.do?nttSn=1672879&bbsId=4744&mi=17643&searchCate=761",
+      "reason": "일반직 공무원을 대상으로 한 단순 역량 강화 연수 및 실습 교육 운영 소식임.",
+      "scope": "provincial",
+      "confidence": 0.9
+    },
+    {
+      "newsId": "chungnam-204da33f70882dee",
+      "sourceId": "chungnam",
+      "source": "충청남도교육청",
+      "title": "충남교육청, 2026년 학교운영위원장 전문성 향상 연수 개최",
+      "date": "2026-12-16",
+      "url": "https://news.cne.go.kr/news/view.do?bbs_id=S2N1&bbs_seq=830957",
+      "reason": "학교운영위원장 대상의 일회성 연수 및 협의회 활동으로 정책적 변화가 없는 일반 행사임.",
+      "scope": "provincial",
+      "confidence": 0.9
+    },
+    {
+      "newsId": "chungnam-bc81d7ac99af987f",
+      "sourceId": "chungnam",
+      "source": "충청남도교육청",
+      "title": "충남교육청, 고3 학생의 새로운 출발을 응원하다",
+      "date": "2026-12-16",
+      "url": "https://news.cne.go.kr/news/view.do?bbs_id=S2N1&bbs_seq=830958",
+      "reason": "수능 이후 고3 학생 대상의 일회성 특강 및 문화 행사로 정책적 변화를 포함하지 않음.",
+      "scope": "provincial",
+      "confidence": 0.9
+    },
+    {
+      "newsId": "chungnam-e5720e9acb536c58",
+      "sourceId": "chungnam",
+      "source": "충청남도교육청",
+      "title": "충남교육청, 근골격계질환 예방 위한 맞춤형 프로그램 도교육청까지 확대",
+      "date": "2026-12-16",
+      "url": "https://news.cne.go.kr/news/view.do?bbs_id=S2N1&bbs_seq=830959",
+      "reason": "교직원 대상의 건강 관리 프로그램 운영으로, 교육행정 전반에 적용되는 제도적 변화가 아닌 내부 복지 사업임.",
+      "scope": "provincial",
+      "confidence": 0.8
+    },
+    {
+      "newsId": "chungnam-420352441fbfba58",
+      "sourceId": "chungnam",
+      "source": "충청남도교육청",
+      "title": "충남교육청, 일반직공무원 1월 1일자 정기인사 단행",
+      "date": "2026-12-16",
+      "url": "https://news.cne.go.kr/news/view.do?bbs_id=S2N1&bbs_seq=830960",
+      "reason": "일반직 공무원의 정기 인사발령 명단 및 전보 내용을 담고 있어 인사 정책 변경과 무관함.",
+      "scope": "provincial",
+      "confidence": 0.9
+    },
+    {
+      "newsId": "chungnam-fb5f48224dde7b01",
+      "sourceId": "chungnam",
+      "source": "충청남도교육청",
+      "title": "방탄소년단(BTS) 지민, 충남 학생들에게 장학금 1억 원 기탁",
+      "date": "2026-12-16",
+      "url": "https://news.cne.go.kr/news/view.do?bbs_id=S2N1&bbs_seq=830962",
+      "reason": "외부 기탁금에 의한 장학사업 확대는 교육청의 정책적 변화라기보다 일회성 기부금 활용 사례에 해당합니다.",
+      "scope": "provincial",
+      "confidence": 0.8
+    },
+    {
+      "newsId": "chungnam-143b72714f01d3f0",
+      "sourceId": "chungnam",
+      "source": "충청남도교육청",
+      "title": "충남교육청, 2027년 학교민주시민교육 정책 방향 논의",
+      "date": "2026-12-16",
+      "url": "https://news.cne.go.kr/news/view.do?bbs_id=S2N1&bbs_seq=830964",
+      "reason": "자문위원회 개최 및 기존 민주시민교육 운영 개선 논의는 일반적인 정책 운영 과정으로 정책의 실질적인 제도 변화로 보기 어렵습니다.",
+      "scope": "provincial",
+      "confidence": 0.8
+    },
+    {
+      "newsId": "chungbuk-fad160824c98c5b5",
+      "sourceId": "chungbuk",
+      "source": "충청북도교육청",
+      "title": "충북교육청, 충북교육청노동조합과 노사협의회 협약 체결",
+      "date": "2026-12-16",
+      "url": "https://www.cbe.go.kr/news/na/ntt/selectNttInfo.do?nttSn=1584381&bbsId=1158&mi=10301",
+      "reason": "노사협의회 합의안은 특정 직종의 근무 여건 개선에 관한 사항으로 교육행정 전반의 제도 변화로 보기 어렵습니다.",
+      "scope": "provincial",
+      "confidence": 0.8
+    },
+    {
+      "newsId": "chungbuk-7eb6e0edb626f6a2",
+      "sourceId": "chungbuk",
+      "source": "충청북도교육청",
+      "title": "충북교육청, 퇴직교직원의 경험을 학교지원의 힘으로",
+      "date": "2026-12-16",
+      "url": "https://www.cbe.go.kr/news/na/ntt/selectNttInfo.do?nttSn=1584373&bbsId=1158&mi=10301",
+      "reason": "기존에 시행 중인 사업의 우수사례 선정 소식으로 새로운 정책적 변화를 담고 있지 않습니다.",
+      "scope": "provincial",
+      "confidence": 0.9
+    },
+    {
+      "newsId": "chungbuk-ee9adca9fe487ab0",
+      "sourceId": "chungbuk",
+      "source": "충청북도교육청",
+      "title": "충북교육청, 물품담당자 특별 교육 실시",
+      "date": "2026-12-16",
+      "url": "https://www.cbe.go.kr/news/na/ntt/selectNttInfo.do?nttSn=1584384&bbsId=1158&mi=10301",
+      "reason": "담당자 대상의 실무 교육 및 표창 수여는 일반적인 행정 업무 수행 과정입니다.",
+      "scope": "provincial",
+      "confidence": 0.9
+    },
+    {
+      "newsId": "chungbuk-c9faa11189b74b36",
+      "sourceId": "chungbuk",
+      "source": "충청북도교육청",
+      "title": "교육연구정보원, 수업에 바로 쓰는 AI‧디지털 실습 연수 운영",
+      "date": "2026-12-16",
+      "url": "https://www.cbe.go.kr/news/na/ntt/selectNttInfo.do?nttSn=1584375&bbsId=1158&mi=10301",
+      "reason": "직속기관에서 운영하는 교원 대상의 일회성 연수 프로그램으로 정책적 변화가 아님.",
+      "scope": "institution",
       "confidence": 0.95
     },
     {
-      "newsId": "gyeongbuk-641940465c2bb9e8",
-      "sourceId": "gyeongbuk",
-      "source": "경상북도교육청",
-      "title": "[중등교육과]경북교육청, '2027 정시모집 대비 정시 집중상담 주간'운영",
-      "date": "2026-12-15",
-      "url": "https://www.gbe.kr/news/na/ntt/selectNttInfo.do?nttSn=1672607&bbsId=4744&mi=17643&searchCate=761",
-      "reason": "정시 집중상담 주간 운영은 정기적인 진학 지원 행사로, 제도적 변화가 없는 단순 안내입니다.",
-      "scope": "provincial",
-      "confidence": 0.9
-    },
-    {
-      "newsId": "gyeongbuk-e2d94745ef061056",
-      "sourceId": "gyeongbuk",
-      "source": "경상북도교육청",
-      "title": "[중등교육과]경북교육청, 교원의 빛나는 열정과 성장의 순간을 나누다",
-      "date": "2026-12-15",
-      "url": "https://www.gbe.kr/news/na/ntt/selectNttInfo.do?nttSn=1672608&bbsId=4744&mi=17643&searchCate=761",
-      "reason": "교원 인증제 성과나눔회는 기존 사업의 운영 결과 공유 및 일회성 행사입니다.",
-      "scope": "provincial",
-      "confidence": 0.9
-    },
-    {
-      "newsId": "gyeongbuk-3e14d07049514990",
-      "sourceId": "gyeongbuk",
-      "source": "경상북도교육청",
-      "title": "[중등교육과]경북교육청, 학교를 잇고 지역과 함께 성장하는 경북형 IB 교육",
-      "date": "2026-12-15",
-      "url": "https://www.gbe.kr/news/na/ntt/selectNttInfo.do?nttSn=1672609&bbsId=4744&mi=17643&searchCate=761",
-      "reason": "특정 지역(구미)의 IB 학교 지정 및 설명회 개최 소식으로, 교육청 차원의 제도 변화보다는 개별 학교 및 지역 단위의 사업 운영에 해당함.",
-      "scope": "provincial",
-      "confidence": 0.9
-    },
-    {
-      "newsId": "gyeongbuk-8ecbbd32c87539f6",
-      "sourceId": "gyeongbuk",
-      "source": "경상북도교육청",
-      "title": "[총무과]경북교육청, 학도병의 시간을 기록하고 기억을 다음 세대로 잇다",
-      "date": "2026-12-15",
-      "url": "https://www.gbe.kr/news/na/ntt/selectNttInfo.do?nttSn=1672610&bbsId=4744&mi=17643&searchCate=761",
-      "reason": "학도병 기록물 도록 발간 및 기념식 개최는 일회성 행사 및 기록 사업으로 정책적 변화와 거리가 멂.",
-      "scope": "provincial",
-      "confidence": 0.9
-    },
-    {
-      "newsId": "gyeongbuk-0a7a60e313d35c5d",
-      "sourceId": "gyeongbuk",
-      "source": "경상북도교육청",
-      "title": "[학교지원과]경북교육청, 교육 현장을 뒷받침해 온 노력과 헌신에 감사",
-      "date": "2026-12-15",
-      "url": "https://www.gbe.kr/news/na/ntt/selectNttInfo.do?nttSn=1672611&bbsId=4744&mi=17643&searchCate=761",
-      "reason": "교육공무직 및 사학기관 유공자 표창 수여식은 내부 구성원 격려를 위한 일회성 행사임.",
-      "scope": "provincial",
-      "confidence": 0.9
-    },
-    {
-      "newsId": "chungbuk-0d2cc3c8125b9933",
+      "newsId": "chungbuk-02e75cf1f296059a",
       "sourceId": "chungbuk",
       "source": "충청북도교육청",
-      "title": "충북교육청, 2027년 신년화두 ‘학이치용(學以致用)’선정",
-      "date": "2026-12-15",
-      "url": "https://www.cbe.go.kr/news/na/ntt/selectNttInfo.do?nttSn=1584308&bbsId=1158&mi=10301",
-      "reason": "신년화두 선정은 기관의 상징적인 행사일 뿐 교육 정책이나 제도 변화를 포함하지 않음.",
-      "scope": "provincial",
-      "confidence": 0.9
-    },
-    {
-      "newsId": "chungbuk-f45640b78a871c75",
-      "sourceId": "chungbuk",
-      "source": "충청북도교육청",
-      "title": "충북교육청, 위기학생 지원 위한 교원 전문성 높인다",
-      "date": "2026-12-15",
-      "url": "https://www.cbe.go.kr/news/na/ntt/selectNttInfo.do?nttSn=1584310&bbsId=1158&mi=10301",
-      "reason": "교원 대상의 위기학생 대응 연수는 일반적인 교원 역량 강화 연수 프로그램에 해당함.",
-      "scope": "provincial",
-      "confidence": 0.9
-    },
-    {
-      "newsId": "chungbuk-01b82e2bb4eb6af1",
-      "sourceId": "chungbuk",
-      "source": "충청북도교육청",
-      "title": "충북교육청, 크리스마스 씰 모금 운동에 동참",
-      "date": "2026-12-15",
-      "url": "https://www.cbe.go.kr/news/na/ntt/selectNttInfo.do?nttSn=1584309&bbsId=1158&mi=10301",
-      "reason": "크리스마스 씰 성금 전달식은 일회성 캠페인 및 행사로 교육행정 판단에 참고할 변화가 없음.",
-      "scope": "provincial",
-      "confidence": 0.9
-    },
-    {
-      "newsId": "chungbuk-17b4495ef4341f9d",
-      "sourceId": "chungbuk",
-      "source": "충청북도교육청",
-      "title": "충북교육청, 청소년단체 활동 활성화에 힘 모아",
-      "date": "2026-12-15",
-      "url": "https://www.cbe.go.kr/news/na/ntt/selectNttInfo.do?nttSn=1584318&bbsId=1158&mi=10301",
-      "reason": "청소년단체 활성화를 위한 일회성 워크숍 및 유공자 표창 수여 행사입니다.",
-      "scope": "provincial",
-      "confidence": 0.9
-    },
-    {
-      "newsId": "chungbuk-d2c453745fc325ac",
-      "sourceId": "chungbuk",
-      "source": "충청북도교육청",
-      "title": "학생수련원 청풍마움쉼터, 찾아가는 마음근육 성장캠프 운영",
-      "date": "2026-12-15",
-      "url": "https://www.cbe.go.kr/news/na/ntt/selectNttInfo.do?nttSn=1584319&bbsId=1158&mi=10301",
-      "reason": "직속기관에서 운영하는 학생 대상 일회성 체험 프로그램입니다.",
+      "title": "진로교육원, 2027년 진로체험 활동강사 81명 공개 모집",
+      "date": "2026-12-16",
+      "url": "https://www.cbe.go.kr/news/na/ntt/selectNttInfo.do?nttSn=1584374&bbsId=1158&mi=10301",
+      "reason": "직속기관의 단순 강사 채용 공고로 정책적 제도 개편이 아님.",
       "scope": "institution",
-      "confidence": 0.9
+      "confidence": 0.95
     },
     {
-      "newsId": "chungbuk-acb876bb99952512",
+      "newsId": "chungbuk-00aa6284cd2cddb4",
       "sourceId": "chungbuk",
       "source": "충청북도교육청",
-      "title": "청주공고, 36회 동문 이만제 대표로부터 장학금 1,000만 원 기탁받아",
-      "date": "2026-12-15",
-      "url": "https://www.cbe.go.kr/news/na/ntt/selectNttInfo.do?nttSn=1584313&bbsId=1158&mi=10301",
-      "reason": "개별 학교 단위의 장학금 기탁 소식으로 교육행정 정책 변화와 무관합니다.",
+      "title": "숭덕학교, 유‧초 이음교육으로 초등학교 첫걸음 지원",
+      "date": "2026-12-16",
+      "url": "https://www.cbe.go.kr/news/na/ntt/selectNttInfo.do?nttSn=1584385&bbsId=1158&mi=10301",
+      "reason": "개별 학교 단위에서 운영하는 일회성 체험 활동 소식임.",
       "scope": "institution",
-      "confidence": 0.9
+      "confidence": 0.95
     },
     {
-      "newsId": "chungbuk-f94568f839af64a6",
+      "newsId": "chungbuk-0cb95a6f5bee8525",
       "sourceId": "chungbuk",
       "source": "충청북도교육청",
-      "title": "자연과학교육원,‘아이 안의 거장 찾기’숙박캠프 운영",
-      "date": "2026-12-15",
-      "url": "https://www.cbe.go.kr/news/na/ntt/selectNttInfo.do?nttSn=1584312&bbsId=1158&mi=10301",
-      "reason": "직속기관에서 운영하는 학생 대상 심화 탐구 숙박 캠프입니다.",
+      "title": "동성고, 부산 봉래초와 국제교류 운영 사례 나눈다",
+      "date": "2026-12-16",
+      "url": "https://www.cbe.go.kr/news/na/ntt/selectNttInfo.do?nttSn=1584421&bbsId=1158&mi=10301",
+      "reason": "개별 학교의 국제교류 운영 사례 공유 및 컨설팅 활동임.",
       "scope": "institution",
-      "confidence": 0.9
+      "confidence": 0.95
     },
     {
-      "newsId": "chungbuk-b5d141c7d4fadafd",
-      "sourceId": "chungbuk",
-      "source": "충청북도교육청",
-      "title": "음성고, 변화하는 대입 환경에 맞춘 진학전략 특강 운영",
-      "date": "2026-12-15",
-      "url": "https://www.cbe.go.kr/news/na/ntt/selectNttInfo.do?nttSn=1584314&bbsId=1158&mi=10301",
-      "reason": "개별 학교에서 주최한 일회성 진학 전략 특강입니다.",
-      "scope": "institution",
-      "confidence": 0.9
-    },
-    {
-      "newsId": "gangwon-ee7c60c1290fda65",
+      "newsId": "gangwon-1920b01f052b5654",
       "sourceId": "gangwon",
       "source": "강원특별자치도교육청",
-      "title": "화면을 끄고, 생각을 켜요! 「스마트폰 청정 시범학교 및 협약 유치원운영 사례 공유 및 협의회」 운영",
-      "date": "2026-12-15",
-      "url": "https://gwe.go.kr/promotion/bbs/view.do?bbsSn=58750&key=bTI2MTEwMjkzMzg2NjA%3D",
-      "reason": "특정 사업의 사례 공유 및 협의회 운영은 일회성 행사 및 내부 활동에 해당함.",
+      "title": "강원특별자치도교육청, 학생 안전을 위한 유관기관 합동 캠페인 실시",
+      "date": "2026-12-16",
+      "url": "https://gwe.go.kr/promotion/bbs/view.do?bbsSn=58772&key=bTI2MTEwMjkzMzg2NjA%3D",
+      "reason": "교육청 본청이 참여했으나 일회성 캠페인 행사에 해당함.",
       "scope": "provincial",
       "confidence": 0.9
     },
     {
-      "newsId": "gangwon-a85b0fdab28fda35",
-      "sourceId": "gangwon",
-      "source": "강원특별자치도교육청",
-      "title": "장애학생 97명, 대학 캠퍼스에서 꿈을 그리다",
-      "date": "2026-12-15",
-      "url": "https://gwe.go.kr/promotion/bbs/view.do?bbsSn=58763&key=bTI2MTEwMjkzMzg2NjA%3D",
-      "reason": "특수교육대상학생을 위한 일회성 체험 프로그램 운영 소식으로 정책적 변화를 담고 있지 않음.",
-      "scope": "provincial",
-      "confidence": 0.9
+      "newsId": "sejong-e4e41073fa04a6ae",
+      "sourceId": "sejong",
+      "source": "세종특별자치시교육청",
+      "title": "세종대성고 총학생회, 학교 곳곳에서 묵묵히 헌신하는 교육공동체에 감사의 마음 전해(세종 대성교등학교)",
+      "date": "2026-12-16",
+      "url": "https://www.sje.go.kr/sje/na/ntt/selectNttInfo.do?nttSn=3076481&bbsId=1039263&mi=52234",
+      "reason": "개별 학교 단위에서 진행한 일회성 감사 행사로 교육행정 정책 변화와 무관합니다.",
+      "scope": "institution",
+      "confidence": 1.0
     },
     {
-      "newsId": "gangwon-5975c66f9d2bec6e",
-      "sourceId": "gangwon",
-      "source": "강원특별자치도교육청",
-      "title": "제5회 강원청소년 180초 영화제 개최… 3년 만에 9팀에서 43팀으로 참여 증가, 학생 호응 커",
-      "date": "2026-12-15",
-      "url": "https://gwe.go.kr/promotion/bbs/view.do?bbsSn=58769&key=bTI2MTEwMjkzMzg2NjA%3D",
-      "reason": "학생 대상의 일회성 문화 행사 및 대회 개최 소식임.",
-      "scope": "provincial",
-      "confidence": 0.9
-    },
-    {
-      "newsId": "ulsan-74f23d7e461979c8",
+      "newsId": "ulsan-050252d51a304358",
       "sourceId": "ulsan",
       "source": "울산광역시교육청",
-      "title": "[울산유아교육진흥원] 큰나무놀이터, 모닥모닥 캠핑 놀이터 놀이기획전",
-      "date": "2026-12-15",
-      "url": "https://use.go.kr/news/user/bbs/BD_selectBbs.do?q_bbsSn=1005&q_bbsDocNo=20261215174013595",
-      "reason": "직속기관에서 운영하는 일회성 체험 프로그램 및 놀이기획전 소식임.",
+      "title": "울산남부도서관, 초등생 대상 겨울방학 특강",
+      "date": "2026-12-16",
+      "url": "https://use.go.kr/news/user/bbs/BD_selectBbs.do?q_bbsSn=1005&q_bbsDocNo=20261216170651686",
+      "reason": "도서관에서 운영하는 학생 대상의 일회성 방학 특강 프로그램 안내입니다.",
       "scope": "institution",
-      "confidence": 0.9
+      "confidence": 1.0
     },
     {
-      "newsId": "ulsan-8d21eea30f6b4aaf",
+      "newsId": "ulsan-1b9b0cc81d9f3a13",
       "sourceId": "ulsan",
       "source": "울산광역시교육청",
-      "title": "울산교육청, 2027 대입 정시 상담 주간 운영",
-      "date": "2026-12-15",
-      "url": "https://use.go.kr/news/user/bbs/BD_selectBbs.do?q_bbsSn=1005&q_bbsDocNo=20261215174104293",
-      "reason": "정기적인 대입 상담 주간 운영 및 특강 안내로, 제도적 변화가 없는 단순 시행 안내에 해당함.",
-      "scope": "provincial",
-      "confidence": 0.9
+      "title": "강북교육지원청, 학생들의 새로운 출발 함께 응원",
+      "date": "2026-12-16",
+      "url": "https://use.go.kr/news/user/bbs/BD_selectBbs.do?q_bbsSn=1005&q_bbsDocNo=20261216170814261",
+      "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
+      "scope": "local",
+      "confidence": 1.0
     },
     {
-      "newsId": "ulsan-e8012f05a2417b08",
+      "newsId": "ulsan-85398c470aabf181",
       "sourceId": "ulsan",
       "source": "울산광역시교육청",
-      "title": "울산교육청, 서로나눔학교 학부모 소통과 협력 강화",
-      "date": "2026-12-15",
-      "url": "https://use.go.kr/news/user/bbs/BD_selectBbs.do?q_bbsSn=1005&q_bbsDocNo=20261215174338317",
-      "reason": "학교 단위의 학부모 관계망 성과나눔회 및 체험 활동으로 일회성 행사 성격이 강함.",
-      "scope": "provincial",
-      "confidence": 0.95
+      "title": "강남교육지원청, 학교운영위원회 교육자치 유공자 감사장 전달",
+      "date": "2026-12-16",
+      "url": "https://use.go.kr/news/user/bbs/BD_selectBbs.do?q_bbsSn=1005&q_bbsDocNo=20261216170924350",
+      "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
+      "scope": "local",
+      "confidence": 1.0
     },
     {
-      "newsId": "ulsan-7b73d9a8b6f5a15b",
+      "newsId": "ulsan-e383141a2cf66a81",
       "sourceId": "ulsan",
       "source": "울산광역시교육청",
-      "title": "[울산교육청] 금속노조 현대중공업지부, 노옥희재단에 학생 지원금 1,000만 원 전달",
-      "date": "2026-12-15",
-      "url": "https://use.go.kr/news/user/bbs/BD_selectBbs.do?q_bbsSn=1005&q_bbsDocNo=20261215174459019",
-      "reason": "외부 기관의 기부금을 전달하는 일회성 행사로 교육 정책의 변화와 무관함.",
-      "scope": "provincial",
-      "confidence": 0.95
+      "title": "[울산교육청] 호주 현장실습 생생한 경험 나눈다",
+      "date": "2026-12-16",
+      "url": "https://use.go.kr/news/user/bbs/BD_selectBbs.do?q_bbsSn=1005&q_bbsDocNo=20261216171740253",
+      "reason": "기존에 운영 중인 해외 현장학습 사업의 성과보고회 및 설명회로 새로운 정책 변화가 아닙니다.",
+      "scope": "institution",
+      "confidence": 0.9
     },
     {
-      "newsId": "ulsan-168524f1c2b223c9",
+      "newsId": "ulsan-853db4bf99133212",
       "sourceId": "ulsan",
       "source": "울산광역시교육청",
-      "title": "[울산교육청] 조용식 울산교육감, ‘사랑의 열매 참여 잇기’ 동참",
-      "date": "2026-12-15",
-      "url": "https://use.go.kr/news/user/bbs/BD_selectBbs.do?q_bbsSn=1005&q_bbsDocNo=20261215174608222",
-      "reason": "기관장의 대외적인 캠페인 참여 및 학교 모금 활동 안내로 정책적 변화가 없음.",
+      "title": "울산교육청, 직업교육 발전 이끈 기업·공공기관에 표창",
+      "date": "2026-12-16",
+      "url": "https://use.go.kr/news/user/bbs/BD_selectBbs.do?q_bbsSn=1005&q_bbsDocNo=20261216172108084",
+      "reason": "직업교육 유공자 표창 수여는 일회성 행사 및 포상 소식에 해당하여 교육행정 정책 변화로 보기 어렵습니다.",
       "scope": "provincial",
       "confidence": 0.95
     },
     {
-      "newsId": "daejeon-d7f3f1dfd44cd0f0",
+      "newsId": "daejeon-fb213cb7ae9ec841",
       "sourceId": "daejeon",
       "source": "대전광역시교육청",
-      "title": "‘안마사랑방’으로 모은 따뜻한 손길, 동구청에 이웃돕기 성금 407만 원 기탁(대전맹학교)",
-      "date": "2026-12-15",
-      "url": "https://www.dje.go.kr/boardCnts/view.do?boardSeq=3369728&boardID=8&m=040201&s=dje&lev=0&searchType=null&statusYN=W&page=1&opType=N&prntBoardID=0&prntBoardSeq=0&prntLev=0",
-      "reason": "특수학교 학생회의 재능기부 및 성금 기탁 소식으로 학교 단위의 일회성 행사임.",
+      "title": "학교-가정-지역사회와 손잡고 경계선 지능 아동 맞춤형 성장 지원(대전서부초등학교)",
+      "date": "2026-12-16",
+      "url": "https://www.dje.go.kr/boardCnts/view.do?boardSeq=3369767&boardID=8&m=040201&s=dje&lev=0&searchType=null&statusYN=W&page=1&opType=N&prntBoardID=0&prntBoardSeq=0&prntLev=0",
+      "reason": "개별 학교 단위에서 수행한 외부 공모 사업 및 프로그램 운영 성과 공유회로 일반적인 학교 활동에 해당합니다.",
       "scope": "institution",
       "confidence": 0.95
     },
     {
-      "newsId": "daejeon-f4d47f5b3223e79c",
+      "newsId": "daejeon-57f26c75ec030d62",
       "sourceId": "daejeon",
       "source": "대전광역시교육청",
-      "title": "대전대성여고, 2026 국가기술자격 취득 최우수학교 선정(대전대성여자고등학교)",
-      "date": "2026-12-15",
-      "url": "https://www.dje.go.kr/boardCnts/view.do?boardSeq=3369729&boardID=8&m=040201&s=dje&lev=0&searchType=null&statusYN=W&page=1&opType=N&prntBoardID=0&prntBoardSeq=0&prntLev=0",
-      "reason": "개별 학교의 수상 소식 및 학교 단위의 교육 활동 사례로 정책적 파급력이 낮음.",
+      "title": "33명의 교사 작가, 교실 속 배움과 성찰을 책으로 엮다(대전교육연수원)",
+      "date": "2026-12-16",
+      "url": "https://www.dje.go.kr/boardCnts/view.do?boardSeq=3369768&boardID=8&m=040201&s=dje&lev=0&searchType=null&statusYN=W&page=1&opType=N&prntBoardID=0&prntBoardSeq=0&prntLev=0",
+      "reason": "직속기관인 교육연수원에서 주관한 교원 대상 연수 프로그램의 결과 보고 및 출판기념회로 일회성 행사입니다.",
       "scope": "institution",
       "confidence": 0.95
     },
     {
-      "newsId": "daejeon-23184c8bdd1f26cc",
+      "newsId": "daejeon-44e2a112bde040aa",
       "sourceId": "daejeon",
       "source": "대전광역시교육청",
-      "title": "겨울방학 학습 공백 줄이고 배움의 자신감 키운다(대전서부교육지원청)",
-      "date": "2026-12-15",
-      "url": "https://www.dje.go.kr/boardCnts/view.do?boardSeq=3369730&boardID=8&m=040201&s=dje&lev=0&searchType=null&statusYN=W&page=1&opType=N&prntBoardID=0&prntBoardSeq=0&prntLev=0",
+      "title": "시가 노래가 되듯 독서 수업도 문화예술을 만나다(대전동부교육지원청)",
+      "date": "2026-12-16",
+      "url": "https://www.dje.go.kr/boardCnts/view.do?boardSeq=3369769&boardID=8&m=040201&s=dje&lev=0&searchType=null&statusYN=W&page=1&opType=N&prntBoardID=0&prntBoardSeq=0&prntLev=0",
       "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
       "scope": "local",
       "confidence": 1.0
     },
     {
-      "newsId": "daejeon-84e260e36a094263",
+      "newsId": "daejeon-3145e4729fb1f7a6",
       "sourceId": "daejeon",
       "source": "대전광역시교육청",
-      "title": "교육 현장의 연구 성과 공유로 미래교육 실천과 학교 교육력 제고(대전교육과학연구원)",
-      "date": "2026-12-15",
-      "url": "https://www.dje.go.kr/boardCnts/view.do?boardSeq=3369731&boardID=8&m=040201&s=dje&lev=0&searchType=null&statusYN=W&page=1&opType=N&prntBoardID=0&prntBoardSeq=0&prntLev=0",
-      "reason": "직속기관 주관의 교육연구 성과공유회 및 시상식으로 일회성 행사에 해당함.",
+      "title": "대전시교육청, 역사·통일·지역을 잇는 사제동행‘평화 탐방’ 운영(미래생활교육과)",
+      "date": "2026-12-16",
+      "url": "https://www.dje.go.kr/boardCnts/view.do?boardSeq=3369770&boardID=8&m=040201&s=dje&lev=0&searchType=null&statusYN=W&page=1&opType=N&prntBoardID=0&prntBoardSeq=0&prntLev=0",
+      "reason": "학생과 교사를 대상으로 하는 일회성 역사 캠프 및 체험 활동으로 정책적 변화를 포함하지 않습니다.",
+      "scope": "provincial",
+      "confidence": 0.95
+    },
+    {
+      "newsId": "daejeon-ed2f256c1cdd2d79",
+      "sourceId": "daejeon",
+      "source": "대전광역시교육청",
+      "title": "대전시교육청, ‘소통·공감 대토론회’ 성료(미래생활교육과)",
+      "date": "2026-12-16",
+      "url": "https://www.dje.go.kr/boardCnts/view.do?boardSeq=3369771&boardID=8&m=040201&s=dje&lev=0&searchType=null&statusYN=W&page=1&opType=N&prntBoardID=0&prntBoardSeq=0&prntLev=0",
+      "reason": "학생 대상의 일회성 토론 행사 개최 소식으로 정책적 변화나 제도적 파급력이 부족함.",
+      "scope": "provincial",
+      "confidence": 0.9
+    },
+    {
+      "newsId": "daejeon-58743de101ce7aee",
+      "sourceId": "daejeon",
+      "source": "대전광역시교육청",
+      "title": "학교와 마을이 함께 만든 배움, 그 결실을 나누다!(혁신정책과)",
+      "date": "2026-12-16",
+      "url": "https://www.dje.go.kr/boardCnts/view.do?boardSeq=3369774&boardID=8&m=040201&s=dje&lev=0&searchType=null&statusYN=W&page=1&opType=N&prntBoardID=0&prntBoardSeq=0&prntLev=0",
+      "reason": "마을교육공동체 사업의 성과를 공유하는 일회성 행사로 정책적 변화를 담고 있지 않음.",
+      "scope": "provincial",
+      "confidence": 0.9
+    },
+    {
+      "newsId": "daejeon-3c5405a6876a0b75",
+      "sourceId": "daejeon",
+      "source": "대전광역시교육청",
+      "title": "대전시교육청, 교육공무직원 대전교육발전 유공자 표창(행정과)",
+      "date": "2026-12-16",
+      "url": "https://www.dje.go.kr/boardCnts/view.do?boardSeq=3369777&boardID=8&m=040201&s=dje&lev=0&searchType=null&statusYN=W&page=1&opType=N&prntBoardID=0&prntBoardSeq=0&prntLev=0",
+      "reason": "교육공무직원 대상의 유공자 표창 수여 소식으로 인사 및 포상 관련 단순 행사임.",
+      "scope": "provincial",
+      "confidence": 0.9
+    },
+    {
+      "newsId": "daejeon-b5229135e714dadd",
+      "sourceId": "daejeon",
+      "source": "대전광역시교육청",
+      "title": "학교안전 기반 시설 현장 점검 및 개선 방안 모색(교육복지안전과)",
+      "date": "2026-12-16",
+      "url": "https://www.dje.go.kr/boardCnts/view.do?boardSeq=3369799&boardID=8&m=040201&s=dje&lev=0&searchType=null&statusYN=W&page=1&opType=N&prntBoardID=0&prntBoardSeq=0&prntLev=0",
+      "reason": "교육감의 개별 학교 방문 및 현장 점검 활동으로 일회성 행보에 해당함.",
+      "scope": "provincial",
+      "confidence": 0.9
+    },
+    {
+      "newsId": "jngj_s1n1-52f0daeef65869cc",
+      "sourceId": "jngj_s1n1",
+      "source": "전남광주통합특별시교육청",
+      "title": "전남광주교육청, 학생들이 만든 글로컬 美연수 영상 공개",
+      "date": "2026-12-16",
+      "url": "https://www.jngjedu.kr/news/articleView.html?idxno=301570",
+      "reason": "학생들의 해외 연수 활동 및 영상 공개는 일회성 체험 활동에 해당하여 정책적 파급력이 낮습니다.",
       "scope": "institution",
       "confidence": 0.95
     },
     {
-      "newsId": "daejeon-64342c5836b62e44",
-      "sourceId": "daejeon",
-      "source": "대전광역시교육청",
-      "title": "대전시교육청, 다문화교육 한국어학급·선도학교 운영 사례 나눔 및 그룹컨설팅 실시(중등교육과)",
-      "date": "2026-12-15",
-      "url": "https://www.dje.go.kr/boardCnts/view.do?boardSeq=3369732&boardID=8&m=040201&s=dje&lev=0&searchType=null&statusYN=W&page=1&opType=N&prntBoardID=0&prntBoardSeq=0&prntLev=0",
-      "reason": "기존에 운영 중인 다문화교육 사업의 사례 나눔 및 컨설팅 행사로 일회성 프로그램 운영에 해당함.",
-      "scope": "provincial",
-      "confidence": 0.9
-    },
-    {
-      "newsId": "daejeon-f6143c9995d2e925",
-      "sourceId": "daejeon",
-      "source": "대전광역시교육청",
-      "title": "대전시교육청, 제40회 학생상담자원봉사제 총회 개최(미래생활교육과)",
-      "date": "2026-12-15",
-      "url": "https://www.dje.go.kr/boardCnts/view.do?boardSeq=3369733&boardID=8&m=040201&s=dje&lev=0&searchType=null&statusYN=W&page=1&opType=N&prntBoardID=0&prntBoardSeq=0&prntLev=0",
-      "reason": "학생상담자원봉사자 대상의 정기 총회 및 보수교육으로 내부 활동 및 일회성 행사에 해당함.",
-      "scope": "provincial",
-      "confidence": 0.95
-    },
-    {
-      "newsId": "daejeon-bb9d2bb567d4a372",
-      "sourceId": "daejeon",
-      "source": "대전광역시교육청",
-      "title": "대전시교육청, 전국대회 11팀 입상, 디지털교육 선도 역량 입증(과학직업정보과, 대전교육정보원)",
-      "date": "2026-12-15",
-      "url": "https://www.dje.go.kr/boardCnts/view.do?boardSeq=3369734&boardID=8&m=040201&s=dje&lev=0&searchType=null&statusYN=W&page=1&opType=N&prntBoardID=0&prntBoardSeq=0&prntLev=0",
-      "reason": "교원 대상 연구대회 입상 결과 발표로, 정책 변화가 아닌 단순 수상 실적 홍보 자료임.",
-      "scope": "provincial",
-      "confidence": 0.95
-    },
-    {
-      "newsId": "jngj_s1n1-fe059b0cf3c469f5",
+      "newsId": "jngj_s1n1-89f92f8c69f8aa4f",
       "sourceId": "jngj_s1n1",
       "source": "전남광주통합특별시교육청",
-      "title": "전남광주특별시교육청, 광일고 학교복합시설 조성사업 추진",
-      "date": "2026-12-15",
-      "url": "https://www.jngjedu.kr/news/articleView.html?idxno=301443",
-      "reason": "특정 학교(광일고)를 대상으로 하는 학교복합시설 조성 사업으로, 개별 학교 단위의 사업에 해당합니다.",
+      "title": "폐교, ‘관리’에서 ‘활용’으로...현장에서 해법찾은 재정업무담당자 연수",
+      "date": "2026-12-16",
+      "url": "https://www.jngjedu.kr/news/articleView.html?idxno=301543",
+      "reason": "재정업무담당자 대상의 역량 강화 연수는 특정 직무 대상의 내부 교육 및 사례 공유 활동으로 정책 변화에 해당하지 않습니다.",
       "scope": "institution",
       "confidence": 0.9
     },
     {
-      "newsId": "jngj_s1n1-10c3b6214ed9f0a0",
-      "sourceId": "jngj_s1n1",
-      "source": "전남광주통합특별시교육청",
-      "title": "전남광주특별시교육청, 전남고서 등굣길 흡연예방 캠페인",
-      "date": "2026-12-15",
-      "url": "https://www.jngjedu.kr/news/articleView.html?idxno=301473",
-      "reason": "특정 학교에서 실시하는 일회성 캠페인 및 홍보 활동에 해당합니다.",
-      "scope": "institution",
-      "confidence": 0.95
-    },
-    {
-      "newsId": "jngj_s1n1-79d642a208184cc1",
-      "sourceId": "jngj_s1n1",
-      "source": "전남광주통합특별시교육청",
-      "title": "전남광주특별시교육청, 교육복지 담당자 연찬회 ‘성료’",
-      "date": "2026-12-15",
-      "url": "https://www.jngjedu.kr/news/articleView.html?idxno=301471",
-      "reason": "업무 담당자를 대상으로 하는 내부 연찬회 및 소통 행사로, 정책 변화가 아닌 일반적인 내부 활동입니다.",
-      "scope": "provincial",
-      "confidence": 0.9
-    },
-    {
-      "newsId": "jngj_s1n1-c1505f13359e0283",
-      "sourceId": "jngj_s1n1",
-      "source": "전남광주통합특별시교육청",
-      "title": "전남광주특별시교육청, 2026년 크리스마스 씰 성금 전달",
-      "date": "2026-12-15",
-      "url": "https://www.jngjedu.kr/news/articleView.html?idxno=301478",
-      "reason": "일회성 성금 전달 및 기부 행사로 교육 정책의 변화나 제도적 파급력이 없는 단순 행사 소식입니다.",
-      "scope": "provincial",
-      "confidence": 0.95
-    },
-    {
-      "newsId": "jngj_s1n1-f289e1a7a6ee4d6c",
-      "sourceId": "jngj_s1n1",
-      "source": "전남광주통합특별시교육청",
-      "title": "김대중 전남광주특별시교육감, 광주 1호 빛고을혁신학교 현장 방문",
-      "date": "2026-12-15",
-      "url": "https://www.jngjedu.kr/news/articleView.html?idxno=301492",
-      "reason": "교육감의 개별 학교 방문 및 간담회는 일회성 현장 소통 활동으로 정책적 변화를 포함하지 않습니다.",
-      "scope": "provincial",
-      "confidence": 0.95
-    },
-    {
-      "newsId": "jngj_s1n1-3ebe8ba09675ef0e",
-      "sourceId": "jngj_s1n1",
-      "source": "전남광주통합특별시교육청",
-      "title": "전남광주특별시교육청, 2026년 종합청렴도 평가 3등급 달성",
-      "date": "2026-12-15",
-      "url": "https://www.jngjedu.kr/news/articleView.html?idxno=301493",
-      "reason": "종합청렴도 평가 결과 발표는 기관의 성과 홍보 성격이 강하며, 새로운 정책적 변화를 담고 있지 않습니다.",
-      "scope": "provincial",
-      "confidence": 0.9
-    },
-    {
-      "newsId": "jngj_s1n1-559091934fcf42ab",
-      "sourceId": "jngj_s1n1",
-      "source": "전남광주통합특별시교육청",
-      "title": "전남광주특별시교육청, 지역교육 발전 위한 교육공동체 의견 수렴",
-      "date": "2026-12-15",
-      "url": "https://www.jngjedu.kr/news/articleView.html?idxno=301498",
-      "reason": "교육공동체 의견 수렴회는 정책 수립을 위한 과정적 행사이며, 확정된 정책이나 제도 변화를 알리는 자료가 아닙니다.",
-      "scope": "provincial",
-      "confidence": 0.9
-    },
-    {
-      "newsId": "jngj_s1n1-829b0d9c843ab603",
-      "sourceId": "jngj_s1n1",
-      "source": "전남광주통합특별시교육청",
-      "title": "전남광주특별시교육청, 학생 정치참여 소통 강연 개최",
-      "date": "2026-12-15",
-      "url": "https://www.jngjedu.kr/news/articleView.html?idxno=301524",
-      "reason": "일회성 강연 및 행사 개최 소식으로 정책적 변화나 제도적 파급력이 부족함.",
-      "scope": "provincial",
-      "confidence": 0.95
-    },
-    {
-      "newsId": "daegu-237ea17a65396087",
+      "newsId": "daegu-bb07a9d0520ddb81",
       "sourceId": "daegu",
       "source": "대구광역시교육청",
-      "title": "대구시교육청, 10개 공공도서관 늘봄프로그램 운영",
-      "date": "2026-12-15",
-      "url": "https://www.dge.go.kr/pr/na/ntt/selectNttInfo.do?nttSn=2227629&bbsId=2680&mi=9870",
-      "reason": "방학 중 공공도서관에서 운영하는 일회성 늘봄 프로그램 안내로 정책적 변화가 아닌 일반 사업 운영임.",
+      "title": "대구동부도서관, 동구자원봉사자대회 활동처 부문 대구광역시장 표창 수상",
+      "date": "2026-12-16",
+      "url": "https://www.dge.go.kr/pr/na/ntt/selectNttInfo.do?nttSn=2227796&bbsId=2680&mi=9870",
+      "reason": "도서관의 표창 수상은 일회성 행사 및 수상 소식으로 교육행정 정책과 무관합니다.",
+      "scope": "institution",
+      "confidence": 0.95
+    },
+    {
+      "newsId": "daegu-6c6945fdd8b549a0",
+      "sourceId": "daegu",
+      "source": "대구광역시교육청",
+      "title": "대구서부교육지원청, ‘2026년 학생맞춤통합지원 나눔과 소통의 사례발표회’ 개최",
+      "date": "2026-12-16",
+      "url": "https://www.dge.go.kr/pr/na/ntt/selectNttInfo.do?nttSn=2227797&bbsId=2680&mi=9870",
+      "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
+      "scope": "local",
+      "confidence": 1.0
+    },
+    {
+      "newsId": "daegu-4941551447bd69c5",
+      "sourceId": "daegu",
+      "source": "대구광역시교육청",
+      "title": "대구동부교육지원청, 연말 지역 아동복지시설에 온정 전해",
+      "date": "2026-12-16",
+      "url": "https://www.dge.go.kr/pr/na/ntt/selectNttInfo.do?nttSn=2227798&bbsId=2680&mi=9870",
+      "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
+      "scope": "local",
+      "confidence": 1.0
+    },
+    {
+      "newsId": "daegu-252f6e53cc7325f2",
+      "sourceId": "daegu",
+      "source": "대구광역시교육청",
+      "title": "대구시교육청, 라이온스 대구장학회 장학금 전달식 개최",
+      "date": "2026-12-16",
+      "url": "https://www.dge.go.kr/pr/na/ntt/selectNttInfo.do?nttSn=2227799&bbsId=2680&mi=9870",
+      "reason": "외부 장학재단의 장학금 전달식은 일회성 행사 및 기부 활동으로 정책적 변화를 포함하지 않습니다.",
+      "scope": "institution",
+      "confidence": 0.95
+    },
+    {
+      "newsId": "daegu-fede7e92e943a287",
+      "sourceId": "daegu",
+      "source": "대구광역시교육청",
+      "title": "대구시교육청, 결핵퇴치를 위한 따뜻한 나눔 동참",
+      "date": "2026-12-16",
+      "url": "https://www.dge.go.kr/pr/na/ntt/selectNttInfo.do?nttSn=2227800&bbsId=2680&mi=9870",
+      "reason": "결핵퇴치 성금 전달 및 모금 독려는 일회성 행사 및 캠페인 성격의 활동으로 교육 정책적 변화로 보기 어렵습니다.",
+      "scope": "provincial",
+      "confidence": 0.95
+    },
+    {
+      "newsId": "daegu-7a89a6c90fec94ab",
+      "sourceId": "daegu",
+      "source": "대구광역시교육청",
+      "title": "대구시교육청, 2027학년도 유치원 유아 추가모집 실시",
+      "date": "2026-12-16",
+      "url": "https://www.dge.go.kr/pr/na/ntt/selectNttInfo.do?nttSn=2227801&bbsId=2680&mi=9870",
+      "reason": "유치원 추가모집은 정기적인 행정 절차 안내이며, 제도적 변화가 아닌 단순 시행 안내에 해당합니다.",
       "scope": "provincial",
       "confidence": 0.9
     },
     {
-      "newsId": "daegu-51252b9d56011be0",
-      "sourceId": "daegu",
-      "source": "대구광역시교육청",
-      "title": "대구달성교육지원청, 2027 달성교육의 방향 수립을 위한 「교육장과의 대화」 개최",
-      "date": "2026-12-15",
-      "url": "https://www.dge.go.kr/pr/na/ntt/selectNttInfo.do?nttSn=2227630&bbsId=2680&mi=9870",
+      "newsId": "busan-5027736e820c8e83",
+      "sourceId": "busan",
+      "source": "부산광역시교육청",
+      "title": "부산남부교육지원청, 학생맞춤통합지원 유공 민간기관 표창",
+      "date": "2026-12-16",
+      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?nttSn=1186547&bbsId=2286&mi=30397",
       "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
       "scope": "local",
       "confidence": 1.0
     },
     {
-      "newsId": "daegu-d5204b18270c819e",
-      "sourceId": "daegu",
-      "source": "대구광역시교육청",
-      "title": "대구남부교육지원청, 겨울방학 돌봄취약계층 학생 지원을 위한 지역사회 안전망 강화",
-      "date": "2026-12-15",
-      "url": "https://www.dge.go.kr/pr/na/ntt/selectNttInfo.do?nttSn=2227631&bbsId=2680&mi=9870",
+      "newsId": "busan-0a88df0db136f91f",
+      "sourceId": "busan",
+      "source": "부산광역시교육청",
+      "title": "부산남부교육지원청, 동구 교육혁신 위한 학교장 협의회 개최",
+      "date": "2026-12-16",
+      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?nttSn=1186546&bbsId=2286&mi=30397",
       "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
       "scope": "local",
       "confidence": 1.0
     },
     {
-      "newsId": "daegu-275870e68ca0bb10",
-      "sourceId": "daegu",
-      "source": "대구광역시교육청",
-      "title": "대구시교육청, 고3 대상 ‘찾아가는 성년예비학교’ 운영",
-      "date": "2026-12-15",
-      "url": "https://www.dge.go.kr/pr/na/ntt/selectNttInfo.do?nttSn=2227633&bbsId=2680&mi=9870",
-      "reason": "일부 학교를 대상으로 진행하는 일회성 체험 프로그램 운영 소식으로 정책적 파급력이 낮음.",
-      "scope": "institution",
-      "confidence": 0.95
-    },
-    {
-      "newsId": "daegu-15acc63a9c754404",
-      "sourceId": "daegu",
-      "source": "대구광역시교육청",
-      "title": "대구시교육청, 교육가족과 함께 여는 따뜻한 연말 음악회 개최",
-      "date": "2026-12-15",
-      "url": "https://www.dge.go.kr/pr/na/ntt/selectNttInfo.do?nttSn=2227634&bbsId=2680&mi=9870",
-      "reason": "교육청 주관의 일회성 문화 행사로 교육 정책의 변화나 제도적 개선을 포함하지 않음.",
-      "scope": "institution",
-      "confidence": 0.95
-    },
-    {
-      "newsId": "daegu-39262330e9e89e0d",
-      "sourceId": "daegu",
-      "source": "대구광역시교육청",
-      "title": "대구시교육청, ‘제40회 대구교육상’ 시상",
-      "date": "2026-12-15",
-      "url": "https://www.dge.go.kr/pr/na/ntt/selectNttInfo.do?nttSn=2227635&bbsId=2680&mi=9870",
-      "reason": "교육상 시상 및 수상자 발표는 일회성 행사 및 결과 안내에 해당함.",
-      "scope": "institution",
-      "confidence": 0.95
-    },
-    {
-      "newsId": "busan-b2aa8f54f5ab01c3",
+      "newsId": "busan-faf46780ca4c6e62",
       "sourceId": "busan",
       "source": "부산광역시교육청",
-      "title": "부산남부교육지원청, 학교폭력대책심의위원 역량강화 워크숍",
-      "date": "2026-12-15",
-      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?nttSn=1186420&bbsId=2286&mi=30397",
+      "title": "부산서부교육지원청, 중대산업재해 대응 훈련 실시",
+      "date": "2026-12-16",
+      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?nttSn=1186549&bbsId=2286&mi=30397",
       "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
       "scope": "local",
       "confidence": 1.0
     },
     {
-      "newsId": "busan-30cf61e00ac35b4b",
+      "newsId": "busan-449436f1d0130d04",
       "sourceId": "busan",
       "source": "부산광역시교육청",
-      "title": "부산서동도서관, 겨울방학특강‘똑똑한 경제탐험대’운영",
-      "date": "2026-12-15",
-      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?nttSn=1186422&bbsId=2286&mi=30397",
-      "reason": "직속기관인 도서관에서 운영하는 학생 대상 방학 특강 프로그램 안내임.",
-      "scope": "institution",
-      "confidence": 0.95
-    },
-    {
-      "newsId": "busan-5a6d4ef7875676a4",
-      "sourceId": "busan",
-      "source": "부산광역시교육청",
-      "title": "부산서부교육지원청, 지역학생맞춤통합지원위원회 개최",
-      "date": "2026-12-15",
-      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?nttSn=1186421&bbsId=2286&mi=30397",
+      "title": "부산남부교육지원청, 학생맞춤통합지원 위원회·민관협의체 개최",
+      "date": "2026-12-16",
+      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?nttSn=1186548&bbsId=2286&mi=30397",
       "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
       "scope": "local",
       "confidence": 1.0
     },
     {
-      "newsId": "busan-addb282b30848445",
+      "newsId": "busan-a76ced5fc2d44c8d",
       "sourceId": "busan",
       "source": "부산광역시교육청",
-      "title": "부산교육청, 한국주택금융공사로부터 장학금 5천만원 전달받아",
-      "date": "2026-12-15",
-      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?nttSn=1186424&bbsId=2286&mi=30397",
-      "reason": "외부 기관의 장학금 전달식은 일회성 행사 및 기부 소식으로 교육 정책의 변화와 무관합니다.",
-      "scope": "provincial",
-      "confidence": 0.95
-    },
-    {
-      "newsId": "busan-41ebc85a2375c8d8",
-      "sourceId": "busan",
-      "source": "부산광역시교육청",
-      "title": "부산교육역사관, 겨울방학 교육프로그램 운영",
-      "date": "2026-12-15",
-      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?nttSn=1186423&bbsId=2286&mi=30397",
-      "reason": "직속기관에서 운영하는 방학 중 일회성 교육 프로그램 안내입니다.",
-      "scope": "institution",
-      "confidence": 0.95
-    },
-    {
-      "newsId": "busan-f30d777148270746",
-      "sourceId": "busan",
-      "source": "부산광역시교육청",
-      "title": "부산교육청,“AI가 써주는 시대, 진짜 경쟁력은‘읽고 질문하는 힘’”",
-      "date": "2026-12-15",
-      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?nttSn=1186425&bbsId=2286&mi=30397",
-      "reason": "학부모 대상의 일회성 정책 공감 특강 행사로 정책의 제도적 변화를 담고 있지 않습니다.",
+      "title": "부산교육청,‘2026 부산 고교학점제 박람회’대성황",
+      "date": "2026-12-16",
+      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?nttSn=1186551&bbsId=2286&mi=30397",
+      "reason": "고교학점제 박람회는 일회성 행사 및 홍보성 성격이 강하여 정책 변화로 보기 어렵습니다.",
       "scope": "provincial",
       "confidence": 0.9
     },
     {
-      "newsId": "busan-2caa2a2c4a497a47",
+      "newsId": "busan-0a90650f1ae68724",
       "sourceId": "busan",
       "source": "부산광역시교육청",
-      "title": "부산교육청, 권익위 종합 청렴도 평가‘사상 첫 1등급’달성",
-      "date": "2026-12-15",
-      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?nttSn=1186505&bbsId=2286&mi=30397",
-      "reason": "외부 기관의 평가 결과 발표는 교육행정의 성과 홍보일 뿐 제도적 변화를 포함하지 않습니다.",
+      "title": "부산교육청, 공간재구조화사업‘교육공동체 나눔의 장’개최",
+      "date": "2026-12-16",
+      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?nttSn=1186550&bbsId=2286&mi=30397",
+      "reason": "공간재구조화사업 관련 나눔의 장은 우수사례 공유 및 표창을 위한 일회성 행사입니다.",
       "scope": "provincial",
       "confidence": 0.9
     },
     {
-      "newsId": "busan-c24b00ac8cfd6523",
+      "newsId": "busan-fde982ca315dbc45",
       "sourceId": "busan",
       "source": "부산광역시교육청",
-      "title": "부산교육청,‘제39회 부산교육대상’수상자 5명 선정",
-      "date": "2026-12-15",
-      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?nttSn=1186426&bbsId=2286&mi=30397",
-      "reason": "교육대상 수상자 선정은 일회성 포상 행사로 교육 정책 변화와 무관합니다.",
+      "title": "부산교육청, 홍보캐릭터‘부션’카카오톡 이모티콘 무료 배포",
+      "date": "2026-12-16",
+      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?nttSn=1186552&bbsId=2286&mi=30397",
+      "reason": "홍보 캐릭터 이모티콘 배포는 단순 홍보성 이벤트로 교육행정 변화와 무관합니다.",
       "scope": "provincial",
       "confidence": 0.95
     },
     {
-      "newsId": "gyeonggi-59e7938830bbcb0f",
-      "sourceId": "gyeonggi",
-      "source": "경기도교육청",
-      "title": "기억을 지켜온 12년, 세계가 인정한 기록의 가치",
-      "date": "2026-12-15",
-      "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?nttSn=2385384&bbsId=1922&mi=10102",
-      "reason": "특정 직속기관의 기념 행사 및 제막식 소식으로 교육행정 전반에 적용되는 정책 변화가 아니기 때문입니다.",
-      "scope": "institution",
+      "newsId": "busan-0da9beeff5f5d54e",
+      "sourceId": "busan",
+      "source": "부산광역시교육청",
+      "title": "부산교육청, 전국 초등 수업혁신사례연구대회 1·2등급 최다",
+      "date": "2026-12-16",
+      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?nttSn=1186577&bbsId=2286&mi=30397",
+      "reason": "수업혁신사례연구대회 수상 결과 발표는 단순 실적 홍보에 해당합니다.",
+      "scope": "provincial",
+      "confidence": 0.9
+    },
+    {
+      "newsId": "busan-9aec9853da8a58e9",
+      "sourceId": "busan",
+      "source": "부산광역시교육청",
+      "title": "부산교육청, 함께 즐기는 교육축제‘2026 부산교육한마당’개최",
+      "date": "2026-12-16",
+      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?nttSn=1186554&bbsId=2286&mi=30397",
+      "reason": "교육청 주관의 일회성 교육 축제 및 체험 행사로 정책적 변화를 담고 있지 않음.",
+      "scope": "provincial",
       "confidence": 0.95
     },
     {
-      "newsId": "gyeonggi-292d86d601e02c9a",
+      "newsId": "gyeonggi-91b81dcfaac0578e",
       "sourceId": "gyeonggi",
       "source": "경기도교육청",
-      "title": "동두천양주교육지원청, 차세대 글로벌 리더 공유학교 제주 현지 프로그램 운영",
-      "date": "2026-12-15",
-      "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?nttSn=2385404&bbsId=1922&mi=10102",
-      "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
-      "scope": "local",
-      "confidence": 1.0
+      "title": "경기도교육청, ‘2026년 학생맞춤통합지원 콘퍼런스’ 개최",
+      "date": "2026-12-16",
+      "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?nttSn=2385540&bbsId=1922&mi=10102",
+      "reason": "학생맞춤통합지원 관련 콘퍼런스는 정책 성과 공유 및 현장 소통을 위한 일회성 행사임.",
+      "scope": "provincial",
+      "confidence": 0.9
     },
     {
-      "newsId": "gyeonggi-57b04fcbbd000bd5",
+      "newsId": "gyeonggi-7ba8cc15d2d86b07",
       "sourceId": "gyeonggi",
       "source": "경기도교육청",
-      "title": "동두천양주교육지원청, 현장 중심 급여 연수로 교육공무직원 급여 업무 역량 제고",
-      "date": "2026-12-15",
-      "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?nttSn=2385406&bbsId=1922&mi=10102",
-      "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
-      "scope": "local",
-      "confidence": 1.0
-    },
-    {
-      "newsId": "gyeonggi-3a09f3379d56e2c8",
-      "sourceId": "gyeonggi",
-      "source": "경기도교육청",
-      "title": "‘따뜻한 연말 선물!’ 양평 다문초, '맞춤형 그림책 독후활동'",
-      "date": "2026-12-15",
-      "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?nttSn=2385408&bbsId=1922&mi=10102",
-      "reason": "개별 학교에서 운영하는 일회성 독서 프로그램 및 체험 행사로 교육행정 전반에 파급력이 없습니다.",
-      "scope": "institution",
+      "title": "경기도교육청 학생건강증진센터, 수능 이후 특별 건강체험 프로그램 운영",
+      "date": "2026-12-16",
+      "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?nttSn=2385543&bbsId=1922&mi=10102",
+      "reason": "수능 이후 고등학생을 대상으로 운영하는 일회성 건강체험 프로그램임.",
+      "scope": "provincial",
       "confidence": 0.95
     },
     {
-      "newsId": "gyeonggi-e86c2ec71066dda1",
+      "newsId": "gyeonggi-7fca07099b5a43c7",
       "sourceId": "gyeonggi",
       "source": "경기도교육청",
-      "title": "“예산 흐름으로 읽는 세입 실무” 수원교육지원청, 행정실무사 역량강화 연수 실시",
-      "date": "2026-12-15",
-      "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?nttSn=2385410&bbsId=1922&mi=10102",
-      "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
-      "scope": "local",
-      "confidence": 1.0
+      "title": "‘경기교육 청렴을 잇다, 조직문화를 바꾸다’ 경기도교육청, 2026년 청렴조직문화 우수사례 경진대회",
+      "date": "2026-12-16",
+      "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?nttSn=2385568&bbsId=1922&mi=10102",
+      "reason": "청렴조직문화 우수사례 경진대회는 내부 행사 및 포상 성격의 일회성 이벤트임.",
+      "scope": "provincial",
+      "confidence": 0.9
     },
     {
-      "newsId": "gyeonggi-7d628decfc9bb37f",
-      "sourceId": "gyeonggi",
-      "source": "경기도교육청",
-      "title": "포천교육지원청, EBS 자기주도학습센터 학생 간담회 개최",
-      "date": "2026-12-15",
-      "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?nttSn=2385414&bbsId=1922&mi=10102",
-      "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
-      "scope": "local",
-      "confidence": 1.0
-    },
-    {
-      "newsId": "gyeonggi-96f9cdb1e299dac4",
-      "sourceId": "gyeonggi",
-      "source": "경기도교육청",
-      "title": "포천교육지원청, 2026 폰프리 스쿨 성장나눔 정책 포럼 성료",
-      "date": "2026-12-15",
-      "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?nttSn=2385416&bbsId=1922&mi=10102",
-      "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
-      "scope": "local",
-      "confidence": 1.0
-    },
-    {
-      "newsId": "gyeonggi-5de072e282ce4472",
-      "sourceId": "gyeonggi",
-      "source": "경기도교육청",
-      "title": "학생자치회 공약이 분홍빛 킨볼로… 아인초 아이들이 띄운 ‘RAS 스포츠’",
-      "date": "2026-12-15",
-      "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?nttSn=2385418&bbsId=1922&mi=10102",
-      "reason": "개별 학교에서 운영하는 일회성 스포츠 행사 및 학생 자치 활동 소식입니다.",
-      "scope": "institution",
-      "confidence": 0.95
-    },
-    {
-      "newsId": "seoul-4c7c5c2e73a9dfb1",
+      "newsId": "seoul-f57fd9fcb96ad4c9",
       "sourceId": "seoul",
       "source": "서울특별시교육청",
-      "title": "서울시교육청, 15일 「함께 웃고, 함께 크는 초등 방과후 붐! 페스티벌」개최",
-      "date": "2026-12-15",
-      "url": "https://enews.sen.go.kr/news/view.do?bbsSn=192794&step1=3&step2=1",
-      "reason": "교육청 주관의 일회성 방과후 활동 성과 공유 및 체험 행사입니다.",
-      "scope": "provincial",
+      "title": "서울동부교육지원청, 중·고교 학생 대표와 「AI 시대의 교육과 수능의 미래」를 논하다",
+      "date": "2026-12-16",
+      "url": "https://enews.sen.go.kr/news/view.do?bbsSn=192801&step1=3&step2=1",
+      "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
+      "scope": "local",
+      "confidence": 1.0
+    },
+    {
+      "newsId": "jeonbuk-38dad8952e22493b",
+      "sourceId": "jeonbuk",
+      "source": "전북특별자치도교육청",
+      "title": "“학교세무사와 함께 학생 실용 금융교육 강화”",
+      "date": "2026-12-16",
+      "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1227753",
+      "reason": "외부 기관과의 업무협약(MOU) 체결 및 일반적인 교육 프로그램 운영 계획으로, 정책적 제도 변화보다는 일회성 협력 사업에 해당함.",
+      "scope": "institution",
+      "confidence": 0.9
+    },
+    {
+      "newsId": "jeonbuk-9ec4c5aab263565f",
+      "sourceId": "jeonbuk",
+      "source": "전북특별자치도교육청",
+      "title": "전북교육청, 전화응대 친절도 93.80점… 1.31점 상승",
+      "date": "2026-12-16",
+      "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1227752",
+      "reason": "단순한 민원행정 서비스 만족도 조사 결과 및 기관별 평가 순위를 알리는 자료로, 교육 정책의 변화나 제도 개선과는 거리가 멂.",
+      "scope": "institution",
       "confidence": 0.95
     },
     {
-      "newsId": "seoul-9c77f49f7148f383",
-      "sourceId": "seoul",
-      "source": "서울특별시교육청",
-      "title": "서울시교육청교육연구정보원, 2026 서울교육정책연구 심포지엄 개최",
-      "date": "2026-12-15",
-      "url": "https://enews.sen.go.kr/news/view.do?bbsSn=192795&step1=3&step2=1",
-      "reason": "직속기관에서 개최하는 연구 결과 공유 심포지엄으로, 정책 시행 자체가 아닌 연구 발표 행사입니다.",
-      "scope": "institution",
-      "confidence": 0.9
-    },
-    {
-      "newsId": "jeonbuk-19fa21682b3971e6",
+      "newsId": "jeonbuk-e56ea85a36245539",
       "sourceId": "jeonbuk",
       "source": "전북특별자치도교육청",
-      "title": "학교 현장 탄소중립 실천 경험 나눈다",
-      "date": "2026-12-15",
-      "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1227230",
-      "reason": "특정 사업의 성과공유회 및 사례 발표는 일회성 행사로 분류되어 제외합니다.",
+      "title": "도민의 목소리가 전북교육 정책이 되다",
+      "date": "2026-12-16",
+      "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1227867",
+      "reason": "정책 제안 공모 및 발표회 개최라는 일회성 행사 소식으로, 실제 정책의 제도적 변화나 확산과는 무관함.",
       "scope": "institution",
       "confidence": 0.9
     },
     {
-      "newsId": "jeonbuk-d5e2ec35371e4a33",
+      "newsId": "jeonbuk-0962314e1f5e3f47",
       "sourceId": "jeonbuk",
       "source": "전북특별자치도교육청",
-      "title": "“국어·영어 변별력 약화, 수학·탐구 영향력 커져”",
-      "date": "2026-12-15",
-      "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1227258",
-      "reason": "수능 성적 분석 및 정시 지원 전략 안내는 교육청의 일반적인 정보 제공 활동으로 정책 변화와 무관합니다.",
+      "title": "유보통합 실행기반 강화 사업 성과 공유",
+      "date": "2026-12-16",
+      "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1227890",
+      "reason": "유보통합 관련 사업의 운영 성과를 공유하는 사례 나눔 행사로, 정책의 제도적 변화보다는 일회성 성과 보고 및 연수 성격이 강함.",
       "scope": "institution",
       "confidence": 0.9
     },
     {
-      "newsId": "jeonbuk-9587d75695a8e22b",
-      "sourceId": "jeonbuk",
-      "source": "전북특별자치도교육청",
-      "title": "전북교육청, 학교협동조합 한 해 성과 공유",
-      "date": "2026-12-15",
-      "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1227314",
-      "reason": "학교협동조합 성과공유회는 특정 사업의 운영 사례를 공유하는 일회성 행사입니다.",
+      "newsId": "moe-8ef37f3a2ceb4037",
+      "sourceId": "moe",
+      "source": "교육부",
+      "title": "2027년 대학 인공지능(AI) 기본교육과정 개발 지원사업 공고 안내",
+      "date": "2026-12-16",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108104&lev=0&m=020402&s=moe",
+      "reason": "특정 사업에 대한 공고 및 추진 계획으로, 일반적인 사업 운영 안내에 해당하여 정책적 변화로 보기 어렵습니다.",
       "scope": "institution",
-      "confidence": 0.9
+      "confidence": 0.85
     },
     {
-      "newsId": "jeonbuk-a24f8cc145812279",
-      "sourceId": "jeonbuk",
-      "source": "전북특별자치도교육청",
-      "title": "전북과 세계를 잇는 교육… 함께 배우고 성장한다",
-      "date": "2026-12-15",
-      "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&menuCd=DOM_000001201001000000&paging=ok&startPage=1&searchOperation=AND&dataSid=1227402",
-      "reason": "국제교류 콘퍼런스는 일회성 행사 및 네트워킹 성격이 강하여 정책 변화로 보기 어렵습니다.",
+      "newsId": "moe-c0008f132f08632a",
+      "sourceId": "moe",
+      "source": "교육부",
+      "title": "모두를 위한 진로교육, 미래를 여는 희망",
+      "date": "2026-12-16",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108105&lev=0&m=020402&s=moe",
+      "reason": "진로교육 성과공유회라는 일회성 행사 안내 자료로, 정책적 파급력이 있는 제도 변화가 포함되어 있지 않습니다.",
       "scope": "institution",
-      "confidence": 0.9
-    },
-    {
-      "newsId": "moe-cf58ea3c9526b75d",
-      "sourceId": "moe",
-      "source": "교육부",
-      "title": "다양성을 존중하고 함께 성장하는 학교, 다문화교육의 성과를 나누다",
-      "date": "2026-12-15",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108097&lev=0&m=020402&s=moe",
-      "reason": "다문화교육 관련 우수사례 공유 및 시상식을 목적으로 하는 일회성 행사 소식으로 정책적 변화나 제도적 개선 사항이 포함되어 있지 않음.",
-      "scope": "national",
-      "confidence": 0.9
-    },
-    {
-      "newsId": "moe-14c7117f4455ddca",
-      "sourceId": "moe",
-      "source": "교육부",
-      "title": "삼국유사 최초 영문 주석 완역부터 뇌 기억 원리 규명까지, 2026년 교육부 학술연구지원사업 우수성과 50선 선정",
-      "date": "2026-12-15",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108098&lev=0&m=020402&s=moe",
-      "reason": "학술연구지원사업의 우수성과 선정 및 시상식 개최 소식으로, 교육행정의 제도적 변화나 정책적 파급력이 없는 단순 행사임.",
-      "scope": "national",
-      "confidence": 0.9
-    },
-    {
-      "newsId": "moe-1cecd319500917af",
-      "sourceId": "moe",
-      "source": "교육부",
-      "title": "인공지능(AI) 기술로 세상을 이롭게, 디지털새싹 문제해결 경진대회 성황리에 마쳐",
-      "date": "2026-12-15",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108091&lev=0&m=020402&s=moe",
-      "reason": "디지털새싹 문제해결 경진대회라는 일회성 학생 대상 행사 소식으로, 교육 정책의 변화나 제도적 확대와는 거리가 먼 단순 행사임.",
-      "scope": "national",
-      "confidence": 0.9
-    },
-    {
-      "newsId": "moe-f52dbe5c13965b63",
-      "sourceId": "moe",
-      "source": "교육부",
-      "title": "2026 정부 초청 외국인 장학생 송년의 밤 개최",
-      "date": "2026-12-15",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108092&lev=0&m=020402&s=moe",
-      "reason": "정부 초청 외국인 장학생 대상의 송년 행사 소식으로, 교육행정 판단에 참고할 만한 정책적 변화가 없는 일회성 행사임.",
-      "scope": "national",
       "confidence": 0.9
     }
   ],
   "relevance": [
     {
-      "newsId": "jeju-521e00513b5d282f",
+      "newsId": "incheon-a0605d24f4760427",
       "decision": "DROP",
-      "scope": "institution",
-      "reason": "개별 학교의 학교발전기금 기탁 소식으로 교육행정 정책 변화와 무관함.",
-      "confidence": 0.95,
+      "scope": "local",
+      "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
+      "confidence": 1.0,
       "evidenceIds": [
-        "jeju-521e00513b5d282f"
+        "incheon-a0605d24f4760427"
       ],
-      "source": "제주특별자치도교육청",
-      "title": "배움으로 찾은 새로운 출발, 후배 위한 나눔으로 보답하다",
-      "date": "2026-12-15"
+      "source": "인천광역시교육청",
+      "title": "인천광역시교육청, 2027년 3월 검단교육지원청 개청 앞두고 주민설명회 개최",
+      "date": "2026-12-16",
+      "guarded": true,
+      "guardType": "education_support_office"
     },
     {
-      "newsId": "jeju-05f1eb8d38974835",
-      "decision": "DROP",
-      "scope": "institution",
-      "reason": "개별 학교 학생의 대회 수상 소식으로 교육행정 정책 변화와 무관함.",
-      "confidence": 0.95,
-      "evidenceIds": [
-        "jeju-05f1eb8d38974835"
-      ],
-      "source": "제주특별자치도교육청",
-      "title": "꾸준한 노력으로 정보기술 역량 전국에 입증",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "jeju-4276b6ed11c67a47",
-      "decision": "DROP",
-      "scope": "institution",
-      "reason": "개별 학교 학생의 공무원 시험 합격 소식으로 교육행정 정책 변화와 무관함.",
-      "confidence": 0.95,
-      "evidenceIds": [
-        "jeju-4276b6ed11c67a47"
-      ],
-      "source": "제주특별자치도교육청",
-      "title": "지역 바다를 지킬 전문 인재의 첫걸음",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "jeju-49b36b4c5809880e",
+      "newsId": "incheon-36e696e3e882c38f",
       "decision": "DROP",
       "scope": "provincial",
-      "reason": "교육청 본청 주관이나 단순 실무자 대상 연수 및 운영 안내로 정책적 변화가 아닌 일상적인 행정 업무임.",
+      "reason": "교육청 본청의 현장 방문 및 점검 활동은 일회성 행보에 해당하며, 새로운 정책이나 제도 변화를 담고 있지 않습니다.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "incheon-36e696e3e882c38f"
+      ],
+      "source": "인천광역시교육청",
+      "title": "인천광역시교육청, 부교육감 주재 학교 안전관리 실태 현장 점검",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "incheon-52efa1f711ca252e",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "기존 사업의 성과를 공유하고 의견을 수렴하는 일회성 포럼 및 행사로, 정책적 변화를 포함하지 않습니다.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "incheon-52efa1f711ca252e"
+      ],
+      "source": "인천광역시교육청",
+      "title": "인천광역시교육청, 학생건강증진센터 공감 포럼 개최",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "incheon-ebbfce6702513f1b",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "교원 대상의 연수 성과나눔회는 특정 대상자를 위한 내부 활동 및 행사로 분류됩니다.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "incheon-ebbfce6702513f1b"
+      ],
+      "source": "인천광역시교육청",
+      "title": "인천광역시교육청, 직업계고 인공지능 (AI)·디지털 활용 수업 혁신 성과 공유",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "incheon-25ffbf5e5d694053",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "공사 관계자 및 행정실장을 대상으로 한 안전 교육은 일회성 직무 교육에 해당합니다.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "incheon-25ffbf5e5d694053"
+      ],
+      "source": "인천광역시교육청",
+      "title": "인천광역시교육청, 공무원과 시공사가 함께하는 부실시공 방지 ‧ 안전사고 예방 교육 실시",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "incheon-5668a850a7346fa2",
+      "decision": "DROP",
+      "scope": "local",
+      "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
+      "confidence": 1.0,
+      "evidenceIds": [
+        "incheon-5668a850a7346fa2"
+      ],
+      "source": "인천광역시교육청",
+      "title": "인천남부교육지원청, 학생이 학교 변화 이끌어 … 실천 사례 공유·정책 제안",
+      "date": "2026-12-16",
+      "guarded": true,
+      "guardType": "education_support_office"
+    },
+    {
+      "newsId": "jeju-ff5bf326c481fbf7",
+      "decision": "DROP",
+      "scope": "institution",
+      "reason": "개별 학교에서 운영한 일회성 체험 캠프 소식으로 교육 정책적 파급력이 없음.",
+      "confidence": 0.95,
+      "evidenceIds": [
+        "jeju-ff5bf326c481fbf7"
+      ],
+      "source": "제주특별자치도교육청",
+      "title": "수학으로 풀고 해양 지식으로 찾는 배움의 즐거움",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "jeju-c6af307a293d4fc1",
+      "decision": "DROP",
+      "scope": "institution",
+      "reason": "개별 학교의 독서 교육 성과 및 매거진 발간 소식으로 일반적인 학교 활동에 해당함.",
+      "confidence": 0.95,
+      "evidenceIds": [
+        "jeju-c6af307a293d4fc1"
+      ],
+      "source": "제주특별자치도교육청",
+      "title": "책으로 읽고 글로 나누며 함께 성장한 1년의 기록",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "jeju-32a4c1ab4c062334",
+      "decision": "DROP",
+      "scope": "institution",
+      "reason": "개별 학교에 전달된 외부 후원금 소식으로 교육행정적 변화와 무관함.",
+      "confidence": 0.95,
+      "evidenceIds": [
+        "jeju-32a4c1ab4c062334"
+      ],
+      "source": "제주특별자치도교육청",
+      "title": "아이들의 꿈에 보탬이 된 지역 의료인의 정성",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "jeju-fe97ebc2e085b701",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "교원들의 연구대회 수상 소식은 개인의 성과이며 정책적 제도 변화를 담고 있지 않음.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "jeju-fe97ebc2e085b701"
+      ],
+      "source": "제주특별자치도교육청",
+      "title": "교실의 고민을 디지털 기술로 풀어낸 제주 교사들",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "jeju-ab78ce5e5c8faec1",
+      "decision": "KEEP",
+      "scope": "provincial",
+      "reason": "공공데이터 품질 관리 및 학사정보 오픈 API 개방 등 교육행정 시스템의 디지털 전환 정책을 다루고 있음.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "jeju-ab78ce5e5c8faec1"
+      ],
+      "source": "제주특별자치도교육청",
+      "title": "제주교육, ‘공공데이터 품질’로 행정안전부 장관상 수상",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "gyeongnam-a9e603006c2ff31a",
+      "decision": "KEEP",
+      "scope": "provincial",
+      "reason": "교육감 공약 사업인 '학생 아침간편식 지원사업'의 일환으로 정책 실효성을 높이기 위한 행정적 추진 과정임.",
       "confidence": 0.85,
       "evidenceIds": [
-        "jeju-49b36b4c5809880e"
-      ],
-      "source": "제주특별자치도교육청",
-      "title": "아이들의 방과 후 배움, 더 알차게 준비합니다",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "jeju-e96628c5643430af",
-      "decision": "KEEP",
-      "scope": "provincial",
-      "reason": "지역 교육활동가 위촉 및 교육과정 연계 협력 수업 운영 체계의 통합·확대라는 정책적 변화를 포함함.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "jeju-e96628c5643430af"
-      ],
-      "source": "제주특별자치도교육청",
-      "title": "교실로 간 제주의 가치, 교사·활동가 협력 수업으로 꽃피운다",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "gyeongnam-c68a84e0f3ccde0f",
-      "decision": "KEEP",
-      "scope": "provincial",
-      "reason": "유치원 지원금 사용 기준 안내 및 공공재정환수제도 홍보를 통해 교육 재정 집행의 투명성 강화라는 정책적 지침을 담고 있음.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "gyeongnam-c68a84e0f3ccde0f"
+        "gyeongnam-a9e603006c2ff31a"
       ],
       "source": "경상남도교육청",
-      "title": "경남교육청, 유치원 지원금 올바른 사용과 투명한 집행 위한 홍보 나서",
-      "date": "2026-12-15"
+      "title": "경남교육청, 경남 농특산물로 만든 아침간편식 메뉴 겨룬다",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "gyeongnam-49ca7a9239f896d0",
-      "decision": "DROP",
+      "newsId": "gyeongnam-09873a8453e136ca",
+      "decision": "KEEP",
       "scope": "provincial",
-      "reason": "학교체육 활성화 성과 보고회 및 우수 사례 공유는 일회성 행사 및 기존 사업의 성과 공유에 해당합니다.",
+      "reason": "교육청 차원의 민원 서비스 개선 정책과 조례 개정 등 행정 시스템의 변화를 다루고 있어 교육행정 담당자에게 유의미한 정보임.",
       "confidence": 0.9,
       "evidenceIds": [
-        "gyeongnam-49ca7a9239f896d0"
+        "gyeongnam-09873a8453e136ca"
       ],
       "source": "경상남도교육청",
-      "title": "경남교육청, 모든 학생이 함께 즐기는 학교체육 활성화",
-      "date": "2026-12-15"
+      "title": "경남교육청, 24시간 민원 챗봇으로 더 편리해진 민원 행정",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "gyeongnam-243cad387198ca7a",
+      "newsId": "gyeongnam-571e71424fa2c8c3",
       "decision": "DROP",
       "scope": "provincial",
-      "reason": "종합청렴도 평가 결과 발표는 기관의 성과 홍보성 자료이며 정책적 변화를 담고 있지 않습니다.",
+      "reason": "통합교육 모델학교 운영 성과를 공유하는 일회성 행사 및 사례 나눔회 성격의 자료임.",
       "confidence": 0.9,
       "evidenceIds": [
-        "gyeongnam-243cad387198ca7a"
+        "gyeongnam-571e71424fa2c8c3"
       ],
       "source": "경상남도교육청",
-      "title": "경남교육청, 국민권익위 종합청렴도 평가 2등급 달성",
-      "date": "2026-12-15"
+      "title": "경남교육청, ‘다름이 힘이 되는 교실’ 통합교육 모델학교 성과 나눔회 개최",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "gyeongnam-419c6294cb47857f",
+      "newsId": "gyeongbuk-1dcb3333d08162fe",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "학교회계 예산편성 지침 전달을 위한 실무자 대상 연수 안내로, 정책의 직접적인 변경보다는 단순 교육 및 안내 성격이 강함.",
+      "confidence": 0.85,
+      "evidenceIds": [
+        "gyeongbuk-1dcb3333d08162fe"
+      ],
+      "source": "경상북도교육청",
+      "title": "[기획예산관]경북교육청, 2027학년도 공립학교회계 예산편성 기본지침 전달연수 실시",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "gyeongbuk-9c35e73d0dfe95f2",
       "decision": "KEEP",
       "scope": "provincial",
-      "reason": "학생맞춤통합지원 기록관리 프로그램의 도내 전 교육지원청 도입은 교육행정 시스템의 실질적인 변화와 확대에 해당합니다.",
+      "reason": "차년도 주요 업무 계획 및 교육 정책 방향을 심의하는 위원회 활동으로 교육행정의 중장기적 정책 기조를 확인할 수 있음.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "gyeongbuk-9c35e73d0dfe95f2"
+      ],
+      "source": "경상북도교육청",
+      "title": "[기획예산관]경북교육청, 제4기 제4차 경상북도미래교육위원회 개최",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "gyeongbuk-30536271c7d0df19",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "기존에 추진해 온 작은 학교 정책의 성과를 보고하고 공유하는 행사 중심의 자료임.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "gyeongbuk-30536271c7d0df19"
+      ],
+      "source": "경상북도교육청",
+      "title": "[미래교육정보과]경북교육청, 2026년 작은 학교 운영 성과보고회 개최",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "gyeongbuk-e1040b58e7d1316a",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "일반직 공무원을 대상으로 한 단순 역량 강화 연수 및 실습 교육 운영 소식임.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "gyeongbuk-e1040b58e7d1316a"
+      ],
+      "source": "경상북도교육청",
+      "title": "[미래교육정보과]경북교육청, 인공지능(AI)으로 일하는 방식을 바꾸고 교육행정의 역량을 높이다",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "gyeongbuk-d62db508c6a49902",
+      "decision": "KEEP",
+      "scope": "provincial",
+      "reason": "교육부 주관 선도학교 성과평가 결과 및 교육과정 혁신 사업의 운영 성과를 다루고 있어 정책적 파급력이 있음.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "gyeongbuk-d62db508c6a49902"
+      ],
+      "source": "경상북도교육청",
+      "title": "[유초등교육과]경북교육청, 질문으로 시작한 배움 전국에 우뚝서다",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "chungnam-204da33f70882dee",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "학교운영위원장 대상의 일회성 연수 및 협의회 활동으로 정책적 변화가 없는 일반 행사임.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "chungnam-204da33f70882dee"
+      ],
+      "source": "충청남도교육청",
+      "title": "충남교육청, 2026년 학교운영위원장 전문성 향상 연수 개최",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "chungnam-bc81d7ac99af987f",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "수능 이후 고3 학생 대상의 일회성 특강 및 문화 행사로 정책적 변화를 포함하지 않음.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "chungnam-bc81d7ac99af987f"
+      ],
+      "source": "충청남도교육청",
+      "title": "충남교육청, 고3 학생의 새로운 출발을 응원하다",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "chungnam-e5720e9acb536c58",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "교직원 대상의 건강 관리 프로그램 운영으로, 교육행정 전반에 적용되는 제도적 변화가 아닌 내부 복지 사업임.",
+      "confidence": 0.8,
+      "evidenceIds": [
+        "chungnam-e5720e9acb536c58"
+      ],
+      "source": "충청남도교육청",
+      "title": "충남교육청, 근골격계질환 예방 위한 맞춤형 프로그램 도교육청까지 확대",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "chungnam-420352441fbfba58",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "일반직 공무원의 정기 인사발령 명단 및 전보 내용을 담고 있어 인사 정책 변경과 무관함.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "chungnam-420352441fbfba58"
+      ],
+      "source": "충청남도교육청",
+      "title": "충남교육청, 일반직공무원 1월 1일자 정기인사 단행",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "chungnam-281b31389daf1973",
+      "decision": "KEEP",
+      "scope": "provincial",
+      "reason": "교육과정 내 환경교육 필수 운영 및 생태 전환 교육 정책의 성과 점검과 향후 추진 과제를 다루고 있어 정책적 중요도가 높음.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "chungnam-281b31389daf1973"
+      ],
+      "source": "충청남도교육청",
+      "title": "충남교육청, ‘2026 제2차 학교 환경교육 자문위원회’ 성황리 개최",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "chungnam-fb5f48224dde7b01",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "외부 기탁금에 의한 장학사업 확대는 교육청의 정책적 변화라기보다 일회성 기부금 활용 사례에 해당합니다.",
+      "confidence": 0.8,
+      "evidenceIds": [
+        "chungnam-fb5f48224dde7b01"
+      ],
+      "source": "충청남도교육청",
+      "title": "방탄소년단(BTS) 지민, 충남 학생들에게 장학금 1억 원 기탁",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "chungnam-dd28ca0786e7e4c5",
+      "decision": "KEEP",
+      "scope": "provincial",
+      "reason": "학교 안전 대응체계 구축 및 AI 기반 정보 저장소 도입 등 교육청 차원의 종합적인 안전 정책 변화를 포함하고 있습니다.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "chungnam-dd28ca0786e7e4c5"
+      ],
+      "source": "충청남도교육청",
+      "title": "충남교육청, 학교안전대응팀 구성으로 학교 안전 위기 대응체계 구축",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "chungnam-143b72714f01d3f0",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "자문위원회 개최 및 기존 민주시민교육 운영 개선 논의는 일반적인 정책 운영 과정으로 정책의 실질적인 제도 변화로 보기 어렵습니다.",
+      "confidence": 0.8,
+      "evidenceIds": [
+        "chungnam-143b72714f01d3f0"
+      ],
+      "source": "충청남도교육청",
+      "title": "충남교육청, 2027년 학교민주시민교육 정책 방향 논의",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "chungbuk-fad160824c98c5b5",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "노사협의회 합의안은 특정 직종의 근무 여건 개선에 관한 사항으로 교육행정 전반의 제도 변화로 보기 어렵습니다.",
+      "confidence": 0.8,
+      "evidenceIds": [
+        "chungbuk-fad160824c98c5b5"
+      ],
+      "source": "충청북도교육청",
+      "title": "충북교육청, 충북교육청노동조합과 노사협의회 협약 체결",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "chungbuk-7eb6e0edb626f6a2",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "기존에 시행 중인 사업의 우수사례 선정 소식으로 새로운 정책적 변화를 담고 있지 않습니다.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "chungbuk-7eb6e0edb626f6a2"
+      ],
+      "source": "충청북도교육청",
+      "title": "충북교육청, 퇴직교직원의 경험을 학교지원의 힘으로",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "chungbuk-ee9adca9fe487ab0",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "담당자 대상의 실무 교육 및 표창 수여는 일반적인 행정 업무 수행 과정입니다.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "chungbuk-ee9adca9fe487ab0"
+      ],
+      "source": "충청북도교육청",
+      "title": "충북교육청, 물품담당자 특별 교육 실시",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "chungbuk-c9faa11189b74b36",
+      "decision": "DROP",
+      "scope": "institution",
+      "reason": "직속기관에서 운영하는 교원 대상의 일회성 연수 프로그램으로 정책적 변화가 아님.",
       "confidence": 0.95,
       "evidenceIds": [
-        "gyeongnam-419c6294cb47857f"
+        "chungbuk-c9faa11189b74b36"
       ],
-      "source": "경상남도교육청",
-      "title": "경남교육청, 학생 맞춤형 지원 이력 꼼꼼히 챙긴다",
-      "date": "2026-12-15"
+      "source": "충청북도교육청",
+      "title": "교육연구정보원, 수업에 바로 쓰는 AI‧디지털 실습 연수 운영",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "gyeongbuk-48df37092055289e",
+      "newsId": "chungbuk-02e75cf1f296059a",
       "decision": "DROP",
-      "scope": "provincial",
-      "reason": "계약업무 유공자 표창 수여는 단순 포상 및 인사 관련 행사입니다.",
+      "scope": "institution",
+      "reason": "직속기관의 단순 강사 채용 공고로 정책적 제도 개편이 아님.",
       "confidence": 0.95,
       "evidenceIds": [
-        "gyeongbuk-48df37092055289e"
-      ],
-      "source": "경상북도교육청",
-      "title": "[재무과]경북교육청, 2026년 계약업무 유공자 교육감 표창 수여",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "gyeongbuk-641940465c2bb9e8",
-      "decision": "DROP",
-      "scope": "provincial",
-      "reason": "정시 집중상담 주간 운영은 정기적인 진학 지원 행사로, 제도적 변화가 없는 단순 안내입니다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "gyeongbuk-641940465c2bb9e8"
-      ],
-      "source": "경상북도교육청",
-      "title": "[중등교육과]경북교육청, '2027 정시모집 대비 정시 집중상담 주간'운영",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "gyeongbuk-e2d94745ef061056",
-      "decision": "DROP",
-      "scope": "provincial",
-      "reason": "교원 인증제 성과나눔회는 기존 사업의 운영 결과 공유 및 일회성 행사입니다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "gyeongbuk-e2d94745ef061056"
-      ],
-      "source": "경상북도교육청",
-      "title": "[중등교육과]경북교육청, 교원의 빛나는 열정과 성장의 순간을 나누다",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "gyeongbuk-3e14d07049514990",
-      "decision": "DROP",
-      "scope": "provincial",
-      "reason": "특정 지역(구미)의 IB 학교 지정 및 설명회 개최 소식으로, 교육청 차원의 제도 변화보다는 개별 학교 및 지역 단위의 사업 운영에 해당함.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "gyeongbuk-3e14d07049514990"
-      ],
-      "source": "경상북도교육청",
-      "title": "[중등교육과]경북교육청, 학교를 잇고 지역과 함께 성장하는 경북형 IB 교육",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "gyeongbuk-8ecbbd32c87539f6",
-      "decision": "DROP",
-      "scope": "provincial",
-      "reason": "학도병 기록물 도록 발간 및 기념식 개최는 일회성 행사 및 기록 사업으로 정책적 변화와 거리가 멂.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "gyeongbuk-8ecbbd32c87539f6"
-      ],
-      "source": "경상북도교육청",
-      "title": "[총무과]경북교육청, 학도병의 시간을 기록하고 기억을 다음 세대로 잇다",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "gyeongbuk-0a7a60e313d35c5d",
-      "decision": "DROP",
-      "scope": "provincial",
-      "reason": "교육공무직 및 사학기관 유공자 표창 수여식은 내부 구성원 격려를 위한 일회성 행사임.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "gyeongbuk-0a7a60e313d35c5d"
-      ],
-      "source": "경상북도교육청",
-      "title": "[학교지원과]경북교육청, 교육 현장을 뒷받침해 온 노력과 헌신에 감사",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "chungbuk-0d2cc3c8125b9933",
-      "decision": "DROP",
-      "scope": "provincial",
-      "reason": "신년화두 선정은 기관의 상징적인 행사일 뿐 교육 정책이나 제도 변화를 포함하지 않음.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "chungbuk-0d2cc3c8125b9933"
+        "chungbuk-02e75cf1f296059a"
       ],
       "source": "충청북도교육청",
-      "title": "충북교육청, 2027년 신년화두 ‘학이치용(學以致用)’선정",
-      "date": "2026-12-15"
+      "title": "진로교육원, 2027년 진로체험 활동강사 81명 공개 모집",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "chungbuk-f45640b78a871c75",
+      "newsId": "chungbuk-00aa6284cd2cddb4",
       "decision": "DROP",
-      "scope": "provincial",
-      "reason": "교원 대상의 위기학생 대응 연수는 일반적인 교원 역량 강화 연수 프로그램에 해당함.",
-      "confidence": 0.9,
+      "scope": "institution",
+      "reason": "개별 학교 단위에서 운영하는 일회성 체험 활동 소식임.",
+      "confidence": 0.95,
       "evidenceIds": [
-        "chungbuk-f45640b78a871c75"
+        "chungbuk-00aa6284cd2cddb4"
       ],
       "source": "충청북도교육청",
-      "title": "충북교육청, 위기학생 지원 위한 교원 전문성 높인다",
-      "date": "2026-12-15"
+      "title": "숭덕학교, 유‧초 이음교육으로 초등학교 첫걸음 지원",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "chungbuk-01b82e2bb4eb6af1",
+      "newsId": "chungbuk-0cb95a6f5bee8525",
       "decision": "DROP",
-      "scope": "provincial",
-      "reason": "크리스마스 씰 성금 전달식은 일회성 캠페인 및 행사로 교육행정 판단에 참고할 변화가 없음.",
-      "confidence": 0.9,
+      "scope": "institution",
+      "reason": "개별 학교의 국제교류 운영 사례 공유 및 컨설팅 활동임.",
+      "confidence": 0.95,
       "evidenceIds": [
-        "chungbuk-01b82e2bb4eb6af1"
+        "chungbuk-0cb95a6f5bee8525"
       ],
       "source": "충청북도교육청",
-      "title": "충북교육청, 크리스마스 씰 모금 운동에 동참",
-      "date": "2026-12-15"
+      "title": "동성고, 부산 봉래초와 국제교류 운영 사례 나눈다",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "chungbuk-b74bc712f8b24608",
+      "newsId": "gangwon-d9b69d3a31284d17",
       "decision": "KEEP",
       "scope": "provincial",
-      "reason": "교육청 차원에서 물품관리 실무 매뉴얼을 제작하여 전체 학교 현장에 보급하는 제도적 지원 자료입니다.",
+      "reason": "교육청 본청 주관의 주요 업무 추진실적 평가 및 차년도 정책 설계 회의로 교육행정 전반의 방향성을 다룸.",
       "confidence": 0.9,
       "evidenceIds": [
-        "chungbuk-b74bc712f8b24608"
-      ],
-      "source": "충청북도교육청",
-      "title": "충북교육청, 물품관리 실무매뉴얼‘물품 ON’제작‧보급",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "chungbuk-17b4495ef4341f9d",
-      "decision": "DROP",
-      "scope": "provincial",
-      "reason": "청소년단체 활성화를 위한 일회성 워크숍 및 유공자 표창 수여 행사입니다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "chungbuk-17b4495ef4341f9d"
-      ],
-      "source": "충청북도교육청",
-      "title": "충북교육청, 청소년단체 활동 활성화에 힘 모아",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "chungbuk-d2c453745fc325ac",
-      "decision": "DROP",
-      "scope": "institution",
-      "reason": "직속기관에서 운영하는 학생 대상 일회성 체험 프로그램입니다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "chungbuk-d2c453745fc325ac"
-      ],
-      "source": "충청북도교육청",
-      "title": "학생수련원 청풍마움쉼터, 찾아가는 마음근육 성장캠프 운영",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "chungbuk-acb876bb99952512",
-      "decision": "DROP",
-      "scope": "institution",
-      "reason": "개별 학교 단위의 장학금 기탁 소식으로 교육행정 정책 변화와 무관합니다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "chungbuk-acb876bb99952512"
-      ],
-      "source": "충청북도교육청",
-      "title": "청주공고, 36회 동문 이만제 대표로부터 장학금 1,000만 원 기탁받아",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "chungbuk-f94568f839af64a6",
-      "decision": "DROP",
-      "scope": "institution",
-      "reason": "직속기관에서 운영하는 학생 대상 심화 탐구 숙박 캠프입니다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "chungbuk-f94568f839af64a6"
-      ],
-      "source": "충청북도교육청",
-      "title": "자연과학교육원,‘아이 안의 거장 찾기’숙박캠프 운영",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "chungbuk-b5d141c7d4fadafd",
-      "decision": "DROP",
-      "scope": "institution",
-      "reason": "개별 학교에서 주최한 일회성 진학 전략 특강입니다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "chungbuk-b5d141c7d4fadafd"
-      ],
-      "source": "충청북도교육청",
-      "title": "음성고, 변화하는 대입 환경에 맞춘 진학전략 특강 운영",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "gangwon-9a376b490a28cd5b",
-      "decision": "KEEP",
-      "scope": "provincial",
-      "reason": "교육청 차원의 청렴도 평가 결과 및 이를 개선하기 위한 제도적 기반 마련과 정책적 노력이 포함되어 있어 교육행정 참고 가치가 높음.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "gangwon-9a376b490a28cd5b"
+        "gangwon-d9b69d3a31284d17"
       ],
       "source": "강원특별자치도교육청",
-      "title": "강원특별자치도교육청, 2026년도 종합청렴도 대폭 반등 청렴체감도‘2등급’쾌거",
-      "date": "2026-12-15"
+      "title": "2026년 직속기관·교육지원청 주요업무 추진실적 평가회 및 제4차 확대간부회의 개최",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "gangwon-ee7c60c1290fda65",
+      "newsId": "gangwon-1920b01f052b5654",
       "decision": "DROP",
       "scope": "provincial",
-      "reason": "특정 사업의 사례 공유 및 협의회 운영은 일회성 행사 및 내부 활동에 해당함.",
+      "reason": "교육청 본청이 참여했으나 일회성 캠페인 행사에 해당함.",
       "confidence": 0.9,
       "evidenceIds": [
-        "gangwon-ee7c60c1290fda65"
+        "gangwon-1920b01f052b5654"
       ],
       "source": "강원특별자치도교육청",
-      "title": "화면을 끄고, 생각을 켜요! 「스마트폰 청정 시범학교 및 협약 유치원운영 사례 공유 및 협의회」 운영",
-      "date": "2026-12-15"
+      "title": "강원특별자치도교육청, 학생 안전을 위한 유관기관 합동 캠페인 실시",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "gangwon-a85b0fdab28fda35",
-      "decision": "DROP",
-      "scope": "provincial",
-      "reason": "특수교육대상학생을 위한 일회성 체험 프로그램 운영 소식으로 정책적 변화를 담고 있지 않음.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "gangwon-a85b0fdab28fda35"
-      ],
-      "source": "강원특별자치도교육청",
-      "title": "장애학생 97명, 대학 캠퍼스에서 꿈을 그리다",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "gangwon-5975c66f9d2bec6e",
-      "decision": "DROP",
-      "scope": "provincial",
-      "reason": "학생 대상의 일회성 문화 행사 및 대회 개최 소식임.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "gangwon-5975c66f9d2bec6e"
-      ],
-      "source": "강원특별자치도교육청",
-      "title": "제5회 강원청소년 180초 영화제 개최… 3년 만에 9팀에서 43팀으로 참여 증가, 학생 호응 커",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "ulsan-74f23d7e461979c8",
+      "newsId": "sejong-e4e41073fa04a6ae",
       "decision": "DROP",
       "scope": "institution",
-      "reason": "직속기관에서 운영하는 일회성 체험 프로그램 및 놀이기획전 소식임.",
-      "confidence": 0.9,
+      "reason": "개별 학교 단위에서 진행한 일회성 감사 행사로 교육행정 정책 변화와 무관합니다.",
+      "confidence": 1.0,
       "evidenceIds": [
-        "ulsan-74f23d7e461979c8"
+        "sejong-e4e41073fa04a6ae"
+      ],
+      "source": "세종특별자치시교육청",
+      "title": "세종대성고 총학생회, 학교 곳곳에서 묵묵히 헌신하는 교육공동체에 감사의 마음 전해(세종 대성교등학교)",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "ulsan-050252d51a304358",
+      "decision": "DROP",
+      "scope": "institution",
+      "reason": "도서관에서 운영하는 학생 대상의 일회성 방학 특강 프로그램 안내입니다.",
+      "confidence": 1.0,
+      "evidenceIds": [
+        "ulsan-050252d51a304358"
       ],
       "source": "울산광역시교육청",
-      "title": "[울산유아교육진흥원] 큰나무놀이터, 모닥모닥 캠핑 놀이터 놀이기획전",
-      "date": "2026-12-15"
+      "title": "울산남부도서관, 초등생 대상 겨울방학 특강",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "ulsan-8d21eea30f6b4aaf",
+      "newsId": "ulsan-1b9b0cc81d9f3a13",
       "decision": "DROP",
-      "scope": "provincial",
-      "reason": "정기적인 대입 상담 주간 운영 및 특강 안내로, 제도적 변화가 없는 단순 시행 안내에 해당함.",
-      "confidence": 0.9,
+      "scope": "local",
+      "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
+      "confidence": 1.0,
       "evidenceIds": [
-        "ulsan-8d21eea30f6b4aaf"
+        "ulsan-1b9b0cc81d9f3a13"
       ],
       "source": "울산광역시교육청",
-      "title": "울산교육청, 2027 대입 정시 상담 주간 운영",
-      "date": "2026-12-15"
+      "title": "강북교육지원청, 학생들의 새로운 출발 함께 응원",
+      "date": "2026-12-16",
+      "guarded": true,
+      "guardType": "education_support_office"
     },
     {
-      "newsId": "ulsan-e8012f05a2417b08",
+      "newsId": "ulsan-85398c470aabf181",
       "decision": "DROP",
-      "scope": "provincial",
-      "reason": "학교 단위의 학부모 관계망 성과나눔회 및 체험 활동으로 일회성 행사 성격이 강함.",
-      "confidence": 0.95,
+      "scope": "local",
+      "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
+      "confidence": 1.0,
       "evidenceIds": [
-        "ulsan-e8012f05a2417b08"
+        "ulsan-85398c470aabf181"
       ],
       "source": "울산광역시교육청",
-      "title": "울산교육청, 서로나눔학교 학부모 소통과 협력 강화",
-      "date": "2026-12-15"
+      "title": "강남교육지원청, 학교운영위원회 교육자치 유공자 감사장 전달",
+      "date": "2026-12-16",
+      "guarded": true,
+      "guardType": "education_support_office"
     },
     {
-      "newsId": "ulsan-7b73d9a8b6f5a15b",
+      "newsId": "ulsan-e383141a2cf66a81",
       "decision": "DROP",
-      "scope": "provincial",
-      "reason": "외부 기관의 기부금을 전달하는 일회성 행사로 교육 정책의 변화와 무관함.",
-      "confidence": 0.95,
+      "scope": "institution",
+      "reason": "기존에 운영 중인 해외 현장학습 사업의 성과보고회 및 설명회로 새로운 정책 변화가 아닙니다.",
+      "confidence": 0.9,
       "evidenceIds": [
-        "ulsan-7b73d9a8b6f5a15b"
+        "ulsan-e383141a2cf66a81"
       ],
       "source": "울산광역시교육청",
-      "title": "[울산교육청] 금속노조 현대중공업지부, 노옥희재단에 학생 지원금 1,000만 원 전달",
-      "date": "2026-12-15"
+      "title": "[울산교육청] 호주 현장실습 생생한 경험 나눈다",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "ulsan-168524f1c2b223c9",
-      "decision": "DROP",
+      "newsId": "ulsan-683ce74fc0d2f1c6",
+      "decision": "KEEP",
       "scope": "provincial",
-      "reason": "기관장의 대외적인 캠페인 참여 및 학교 모금 활동 안내로 정책적 변화가 없음.",
-      "confidence": 0.95,
+      "reason": "교육청 차원에서 AI 및 질문 중심 수업 사례집을 제작하여 관내 학교에 보급하는 수업 개선 정책입니다.",
+      "confidence": 0.9,
       "evidenceIds": [
-        "ulsan-168524f1c2b223c9"
+        "ulsan-683ce74fc0d2f1c6"
       ],
       "source": "울산광역시교육청",
-      "title": "[울산교육청] 조용식 울산교육감, ‘사랑의 열매 참여 잇기’ 동참",
-      "date": "2026-12-15"
+      "title": "인공지능 시대 질문하는 학교 수업, 울산교육청 수업 사례집 2편 제작",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "ulsan-63977cef4c310a92",
-      "decision": "KEEP",
+      "newsId": "ulsan-853db4bf99133212",
+      "decision": "DROP",
       "scope": "provincial",
-      "reason": "교육청의 차년도 교육 정책 방향과 5대 역점 과제를 발표하는 공식적인 교육 계획 수립 자료임.",
+      "reason": "직업교육 유공자 표창 수여는 일회성 행사 및 포상 소식에 해당하여 교육행정 정책 변화로 보기 어렵습니다.",
       "confidence": 0.95,
       "evidenceIds": [
-        "ulsan-63977cef4c310a92"
+        "ulsan-853db4bf99133212"
       ],
       "source": "울산광역시교육청",
-      "title": "[울산교육청] ‘오늘이 행복한 울산교육’ 다 함께 성장하며 내일을 연다",
-      "date": "2026-12-15"
+      "title": "울산교육청, 직업교육 발전 이끈 기업·공공기관에 표창",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "ulsan-7a491f793b9e1779",
+      "newsId": "ulsan-2f437aacf455201b",
       "decision": "KEEP",
       "scope": "provincial",
-      "reason": "공공기관 종합청렴도 평가 결과 및 반부패·청렴 정책의 성과를 다루는 교육행정의 주요 지표임.",
-      "confidence": 0.9,
+      "reason": "지방교육재정교부금법 시행령 개정에 따른 교육청의 공식 입장과 재정 운용 변화에 대한 대응을 다루고 있어 정책적 중요도가 높습니다.",
+      "confidence": 0.95,
       "evidenceIds": [
-        "ulsan-7a491f793b9e1779"
+        "ulsan-2f437aacf455201b"
       ],
       "source": "울산광역시교육청",
-      "title": "울산교육청, 2년 연속 종합청렴도 2등급 달성",
-      "date": "2026-12-15"
+      "title": "[지방교육재정교부금법 시행령 개정에 대한 입장문] 보편적 교육복지의 후퇴를 우려한다",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "daejeon-d7f3f1dfd44cd0f0",
+      "newsId": "daejeon-fb213cb7ae9ec841",
       "decision": "DROP",
       "scope": "institution",
-      "reason": "특수학교 학생회의 재능기부 및 성금 기탁 소식으로 학교 단위의 일회성 행사임.",
+      "reason": "개별 학교 단위에서 수행한 외부 공모 사업 및 프로그램 운영 성과 공유회로 일반적인 학교 활동에 해당합니다.",
       "confidence": 0.95,
       "evidenceIds": [
-        "daejeon-d7f3f1dfd44cd0f0"
+        "daejeon-fb213cb7ae9ec841"
       ],
       "source": "대전광역시교육청",
-      "title": "‘안마사랑방’으로 모은 따뜻한 손길, 동구청에 이웃돕기 성금 407만 원 기탁(대전맹학교)",
-      "date": "2026-12-15"
+      "title": "학교-가정-지역사회와 손잡고 경계선 지능 아동 맞춤형 성장 지원(대전서부초등학교)",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "daejeon-f4d47f5b3223e79c",
+      "newsId": "daejeon-57f26c75ec030d62",
       "decision": "DROP",
       "scope": "institution",
-      "reason": "개별 학교의 수상 소식 및 학교 단위의 교육 활동 사례로 정책적 파급력이 낮음.",
+      "reason": "직속기관인 교육연수원에서 주관한 교원 대상 연수 프로그램의 결과 보고 및 출판기념회로 일회성 행사입니다.",
       "confidence": 0.95,
       "evidenceIds": [
-        "daejeon-f4d47f5b3223e79c"
+        "daejeon-57f26c75ec030d62"
       ],
       "source": "대전광역시교육청",
-      "title": "대전대성여고, 2026 국가기술자격 취득 최우수학교 선정(대전대성여자고등학교)",
-      "date": "2026-12-15"
+      "title": "33명의 교사 작가, 교실 속 배움과 성찰을 책으로 엮다(대전교육연수원)",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "daejeon-23184c8bdd1f26cc",
+      "newsId": "daejeon-44e2a112bde040aa",
       "decision": "DROP",
       "scope": "local",
       "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
       "confidence": 1.0,
       "evidenceIds": [
-        "daejeon-23184c8bdd1f26cc"
+        "daejeon-44e2a112bde040aa"
       ],
       "source": "대전광역시교육청",
-      "title": "겨울방학 학습 공백 줄이고 배움의 자신감 키운다(대전서부교육지원청)",
-      "date": "2026-12-15",
+      "title": "시가 노래가 되듯 독서 수업도 문화예술을 만나다(대전동부교육지원청)",
+      "date": "2026-12-16",
       "guarded": true,
       "guardType": "education_support_office"
     },
     {
-      "newsId": "daejeon-84e260e36a094263",
+      "newsId": "daejeon-3145e4729fb1f7a6",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "학생과 교사를 대상으로 하는 일회성 역사 캠프 및 체험 활동으로 정책적 변화를 포함하지 않습니다.",
+      "confidence": 0.95,
+      "evidenceIds": [
+        "daejeon-3145e4729fb1f7a6"
+      ],
+      "source": "대전광역시교육청",
+      "title": "대전시교육청, 역사·통일·지역을 잇는 사제동행‘평화 탐방’ 운영(미래생활교육과)",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "daejeon-ed2f256c1cdd2d79",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "학생 대상의 일회성 토론 행사 개최 소식으로 정책적 변화나 제도적 파급력이 부족함.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "daejeon-ed2f256c1cdd2d79"
+      ],
+      "source": "대전광역시교육청",
+      "title": "대전시교육청, ‘소통·공감 대토론회’ 성료(미래생활교육과)",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "daejeon-58743de101ce7aee",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "마을교육공동체 사업의 성과를 공유하는 일회성 행사로 정책적 변화를 담고 있지 않음.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "daejeon-58743de101ce7aee"
+      ],
+      "source": "대전광역시교육청",
+      "title": "학교와 마을이 함께 만든 배움, 그 결실을 나누다!(혁신정책과)",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "daejeon-040f8ad703464b29",
+      "decision": "KEEP",
+      "scope": "provincial",
+      "reason": "교육발전특구 사업의 일환으로 지역 산업 맞춤형 인재 양성 및 취업 연계 정책의 구체적인 실행 사례임.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "daejeon-040f8ad703464b29"
+      ],
+      "source": "대전광역시교육청",
+      "title": "대전시교육청, 2026년 대전희망인재 70명 선정(과학직업정보과)",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "daejeon-3c5405a6876a0b75",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "교육공무직원 대상의 유공자 표창 수여 소식으로 인사 및 포상 관련 단순 행사임.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "daejeon-3c5405a6876a0b75"
+      ],
+      "source": "대전광역시교육청",
+      "title": "대전시교육청, 교육공무직원 대전교육발전 유공자 표창(행정과)",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "daejeon-1ff4227552256f09",
+      "decision": "KEEP",
+      "scope": "provincial",
+      "reason": "지방교육재정 운용 성과평가 결과 및 특별교부금 확보를 통한 재정 운용 방향을 다루고 있어 교육행정 판단에 참고할 가치가 있음.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "daejeon-1ff4227552256f09"
+      ],
+      "source": "대전광역시교육청",
+      "title": "대전시교육청, 지방교육재정 운용 성과평가‘최우수 교육청’(기획예산과)",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "daejeon-b5229135e714dadd",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "교육감의 개별 학교 방문 및 현장 점검 활동으로 일회성 행보에 해당함.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "daejeon-b5229135e714dadd"
+      ],
+      "source": "대전광역시교육청",
+      "title": "학교안전 기반 시설 현장 점검 및 개선 방안 모색(교육복지안전과)",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "jngj_s1n1-52f0daeef65869cc",
       "decision": "DROP",
       "scope": "institution",
-      "reason": "직속기관 주관의 교육연구 성과공유회 및 시상식으로 일회성 행사에 해당함.",
+      "reason": "학생들의 해외 연수 활동 및 영상 공개는 일회성 체험 활동에 해당하여 정책적 파급력이 낮습니다.",
       "confidence": 0.95,
       "evidenceIds": [
-        "daejeon-84e260e36a094263"
+        "jngj_s1n1-52f0daeef65869cc"
       ],
-      "source": "대전광역시교육청",
-      "title": "교육 현장의 연구 성과 공유로 미래교육 실천과 학교 교육력 제고(대전교육과학연구원)",
-      "date": "2026-12-15"
+      "source": "전남광주통합특별시교육청",
+      "title": "전남광주교육청, 학생들이 만든 글로컬 美연수 영상 공개",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "daejeon-64342c5836b62e44",
-      "decision": "DROP",
-      "scope": "provincial",
-      "reason": "기존에 운영 중인 다문화교육 사업의 사례 나눔 및 컨설팅 행사로 일회성 프로그램 운영에 해당함.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "daejeon-64342c5836b62e44"
-      ],
-      "source": "대전광역시교육청",
-      "title": "대전시교육청, 다문화교육 한국어학급·선도학교 운영 사례 나눔 및 그룹컨설팅 실시(중등교육과)",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "daejeon-f6143c9995d2e925",
-      "decision": "DROP",
-      "scope": "provincial",
-      "reason": "학생상담자원봉사자 대상의 정기 총회 및 보수교육으로 내부 활동 및 일회성 행사에 해당함.",
-      "confidence": 0.95,
-      "evidenceIds": [
-        "daejeon-f6143c9995d2e925"
-      ],
-      "source": "대전광역시교육청",
-      "title": "대전시교육청, 제40회 학생상담자원봉사제 총회 개최(미래생활교육과)",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "daejeon-bb9d2bb567d4a372",
-      "decision": "DROP",
-      "scope": "provincial",
-      "reason": "교원 대상 연구대회 입상 결과 발표로, 정책 변화가 아닌 단순 수상 실적 홍보 자료임.",
-      "confidence": 0.95,
-      "evidenceIds": [
-        "daejeon-bb9d2bb567d4a372"
-      ],
-      "source": "대전광역시교육청",
-      "title": "대전시교육청, 전국대회 11팀 입상, 디지털교육 선도 역량 입증(과학직업정보과, 대전교육정보원)",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "daejeon-0ba2f89218ee94a1",
-      "decision": "KEEP",
-      "scope": "provincial",
-      "reason": "초등학교 신입생 보호자를 위한 도움자료를 전면 개편하고 다국어 번역본을 제공하는 등 교육 지원 체계의 변화를 담고 있습니다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "daejeon-0ba2f89218ee94a1"
-      ],
-      "source": "대전광역시교육청",
-      "title": "대전시교육청, ‘처음 만나는 학교’로 입학 걱정은 덜고 설렘은 더하고(초등교육과)",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "daejeon-b9bb46f8a78d6eef",
-      "decision": "KEEP",
-      "scope": "provincial",
-      "reason": "무상급식 단가 인상 및 고3 석식 지원 등 교육 복지 예산과 정책의 실질적인 확대 변화를 포함하고 있습니다.",
-      "confidence": 0.95,
-      "evidenceIds": [
-        "daejeon-b9bb46f8a78d6eef"
-      ],
-      "source": "대전광역시교육청",
-      "title": "2027학년도 대전 학생 밥상이 달라진다! 무상급식 단가 인상에 고3 석식까지(체육예술건강과)",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "jngj_s1n1-fe059b0cf3c469f5",
+      "newsId": "jngj_s1n1-89f92f8c69f8aa4f",
       "decision": "DROP",
       "scope": "institution",
-      "reason": "특정 학교(광일고)를 대상으로 하는 학교복합시설 조성 사업으로, 개별 학교 단위의 사업에 해당합니다.",
+      "reason": "재정업무담당자 대상의 역량 강화 연수는 특정 직무 대상의 내부 교육 및 사례 공유 활동으로 정책 변화에 해당하지 않습니다.",
       "confidence": 0.9,
       "evidenceIds": [
-        "jngj_s1n1-fe059b0cf3c469f5"
+        "jngj_s1n1-89f92f8c69f8aa4f"
       ],
       "source": "전남광주통합특별시교육청",
-      "title": "전남광주특별시교육청, 광일고 학교복합시설 조성사업 추진",
-      "date": "2026-12-15"
+      "title": "폐교, ‘관리’에서 ‘활용’으로...현장에서 해법찾은 재정업무담당자 연수",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "jngj_s1n1-54daf05d630de46b",
-      "decision": "KEEP",
-      "scope": "provincial",
-      "reason": "지역 대학과의 협력을 통한 지역인재전형 확대 및 대입 전형 제도 개선을 논의하는 정책적 사안입니다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "jngj_s1n1-54daf05d630de46b"
-      ],
-      "source": "전남광주통합특별시교육청",
-      "title": "전남광주특별시교육청-전남대, 지역책임 대입전형 도입 논의",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "jngj_s1n1-10c3b6214ed9f0a0",
+      "newsId": "daegu-bb07a9d0520ddb81",
       "decision": "DROP",
       "scope": "institution",
-      "reason": "특정 학교에서 실시하는 일회성 캠페인 및 홍보 활동에 해당합니다.",
+      "reason": "도서관의 표창 수상은 일회성 행사 및 수상 소식으로 교육행정 정책과 무관합니다.",
       "confidence": 0.95,
       "evidenceIds": [
-        "jngj_s1n1-10c3b6214ed9f0a0"
-      ],
-      "source": "전남광주통합특별시교육청",
-      "title": "전남광주특별시교육청, 전남고서 등굣길 흡연예방 캠페인",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "jngj_s1n1-79d642a208184cc1",
-      "decision": "DROP",
-      "scope": "provincial",
-      "reason": "업무 담당자를 대상으로 하는 내부 연찬회 및 소통 행사로, 정책 변화가 아닌 일반적인 내부 활동입니다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "jngj_s1n1-79d642a208184cc1"
-      ],
-      "source": "전남광주통합특별시교육청",
-      "title": "전남광주특별시교육청, 교육복지 담당자 연찬회 ‘성료’",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "jngj_s1n1-c1505f13359e0283",
-      "decision": "DROP",
-      "scope": "provincial",
-      "reason": "일회성 성금 전달 및 기부 행사로 교육 정책의 변화나 제도적 파급력이 없는 단순 행사 소식입니다.",
-      "confidence": 0.95,
-      "evidenceIds": [
-        "jngj_s1n1-c1505f13359e0283"
-      ],
-      "source": "전남광주통합특별시교육청",
-      "title": "전남광주특별시교육청, 2026년 크리스마스 씰 성금 전달",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "jngj_s1n1-f289e1a7a6ee4d6c",
-      "decision": "DROP",
-      "scope": "provincial",
-      "reason": "교육감의 개별 학교 방문 및 간담회는 일회성 현장 소통 활동으로 정책적 변화를 포함하지 않습니다.",
-      "confidence": 0.95,
-      "evidenceIds": [
-        "jngj_s1n1-f289e1a7a6ee4d6c"
-      ],
-      "source": "전남광주통합특별시교육청",
-      "title": "김대중 전남광주특별시교육감, 광주 1호 빛고을혁신학교 현장 방문",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "jngj_s1n1-19c9709a40c8cd2a",
-      "decision": "KEEP",
-      "scope": "provincial",
-      "reason": "교육활동 보호를 위한 데이터 기반의 통합 관리 시스템 구축은 교육청 차원의 정책적 대응 체계 강화에 해당합니다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "jngj_s1n1-19c9709a40c8cd2a"
-      ],
-      "source": "전남광주통합특별시교육청",
-      "title": "김대중 교육감, 교육활동 침해 사례 실시간으로 살핀다",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "jngj_s1n1-eda4f141bfa71081",
-      "decision": "KEEP",
-      "scope": "provincial",
-      "reason": "직업계고 현장실습 안전관리 및 AI 위기징후 모니터링 체계는 학생 안전을 위한 공통 적용 사업으로 정책적 중요도가 높습니다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "jngj_s1n1-eda4f141bfa71081"
-      ],
-      "source": "전남광주통합특별시교육청",
-      "title": "전남광주특별시교육청, 직업계고 현장실습 안전관리 점검",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "jngj_s1n1-3ebe8ba09675ef0e",
-      "decision": "DROP",
-      "scope": "provincial",
-      "reason": "종합청렴도 평가 결과 발표는 기관의 성과 홍보 성격이 강하며, 새로운 정책적 변화를 담고 있지 않습니다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "jngj_s1n1-3ebe8ba09675ef0e"
-      ],
-      "source": "전남광주통합특별시교육청",
-      "title": "전남광주특별시교육청, 2026년 종합청렴도 평가 3등급 달성",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "jngj_s1n1-559091934fcf42ab",
-      "decision": "DROP",
-      "scope": "provincial",
-      "reason": "교육공동체 의견 수렴회는 정책 수립을 위한 과정적 행사이며, 확정된 정책이나 제도 변화를 알리는 자료가 아닙니다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "jngj_s1n1-559091934fcf42ab"
-      ],
-      "source": "전남광주통합특별시교육청",
-      "title": "전남광주특별시교육청, 지역교육 발전 위한 교육공동체 의견 수렴",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "jngj_s1n1-829b0d9c843ab603",
-      "decision": "DROP",
-      "scope": "provincial",
-      "reason": "일회성 강연 및 행사 개최 소식으로 정책적 변화나 제도적 파급력이 부족함.",
-      "confidence": 0.95,
-      "evidenceIds": [
-        "jngj_s1n1-829b0d9c843ab603"
-      ],
-      "source": "전남광주통합특별시교육청",
-      "title": "전남광주특별시교육청, 학생 정치참여 소통 강연 개최",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "jngj_s1n1-dfeeccf7f0002d0e",
-      "decision": "KEEP",
-      "scope": "provincial",
-      "reason": "국민신문고 민원 처리체계 개편 및 직속기관 직접 처리 전환이라는 행정 제도 변화를 포함하고 있음.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "jngj_s1n1-dfeeccf7f0002d0e"
-      ],
-      "source": "전남광주통합특별시교육청",
-      "title": "전남광주특별시교육청, 국민신문고 민원 응대 역량 강화 연수",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "daegu-237ea17a65396087",
-      "decision": "DROP",
-      "scope": "provincial",
-      "reason": "방학 중 공공도서관에서 운영하는 일회성 늘봄 프로그램 안내로 정책적 변화가 아닌 일반 사업 운영임.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "daegu-237ea17a65396087"
+        "daegu-bb07a9d0520ddb81"
       ],
       "source": "대구광역시교육청",
-      "title": "대구시교육청, 10개 공공도서관 늘봄프로그램 운영",
-      "date": "2026-12-15"
+      "title": "대구동부도서관, 동구자원봉사자대회 활동처 부문 대구광역시장 표창 수상",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "daegu-51252b9d56011be0",
+      "newsId": "daegu-6c6945fdd8b549a0",
       "decision": "DROP",
       "scope": "local",
       "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
       "confidence": 1.0,
       "evidenceIds": [
-        "daegu-51252b9d56011be0"
+        "daegu-6c6945fdd8b549a0"
       ],
       "source": "대구광역시교육청",
-      "title": "대구달성교육지원청, 2027 달성교육의 방향 수립을 위한 「교육장과의 대화」 개최",
-      "date": "2026-12-15",
+      "title": "대구서부교육지원청, ‘2026년 학생맞춤통합지원 나눔과 소통의 사례발표회’ 개최",
+      "date": "2026-12-16",
       "guarded": true,
       "guardType": "education_support_office"
     },
     {
-      "newsId": "daegu-d5204b18270c819e",
+      "newsId": "daegu-4941551447bd69c5",
       "decision": "DROP",
       "scope": "local",
       "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
       "confidence": 1.0,
       "evidenceIds": [
-        "daegu-d5204b18270c819e"
+        "daegu-4941551447bd69c5"
       ],
       "source": "대구광역시교육청",
-      "title": "대구남부교육지원청, 겨울방학 돌봄취약계층 학생 지원을 위한 지역사회 안전망 강화",
-      "date": "2026-12-15",
+      "title": "대구동부교육지원청, 연말 지역 아동복지시설에 온정 전해",
+      "date": "2026-12-16",
       "guarded": true,
       "guardType": "education_support_office"
     },
     {
-      "newsId": "daegu-8ec3d175442cc281",
+      "newsId": "daegu-252f6e53cc7325f2",
+      "decision": "DROP",
+      "scope": "institution",
+      "reason": "외부 장학재단의 장학금 전달식은 일회성 행사 및 기부 활동으로 정책적 변화를 포함하지 않습니다.",
+      "confidence": 0.95,
+      "evidenceIds": [
+        "daegu-252f6e53cc7325f2"
+      ],
+      "source": "대구광역시교육청",
+      "title": "대구시교육청, 라이온스 대구장학회 장학금 전달식 개최",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "daegu-fede7e92e943a287",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "결핵퇴치 성금 전달 및 모금 독려는 일회성 행사 및 캠페인 성격의 활동으로 교육 정책적 변화로 보기 어렵습니다.",
+      "confidence": 0.95,
+      "evidenceIds": [
+        "daegu-fede7e92e943a287"
+      ],
+      "source": "대구광역시교육청",
+      "title": "대구시교육청, 결핵퇴치를 위한 따뜻한 나눔 동참",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "daegu-7a89a6c90fec94ab",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "유치원 추가모집은 정기적인 행정 절차 안내이며, 제도적 변화가 아닌 단순 시행 안내에 해당합니다.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "daegu-7a89a6c90fec94ab"
+      ],
+      "source": "대구광역시교육청",
+      "title": "대구시교육청, 2027학년도 유치원 유아 추가모집 실시",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "daegu-dd7b66cb80e3f832",
       "decision": "KEEP",
       "scope": "provincial",
-      "reason": "한국형 바칼로레아(KB)라는 교육과정 및 평가 체제 혁신 정책의 추진 방향을 논의하는 공론화 과정임.",
+      "reason": "AI 시대에 대응하여 교사의 수업 역량 강화를 위한 교수학습 자료를 개발하고 관내 학교에 보급하는 교육과정 지원 정책입니다.",
       "confidence": 0.9,
       "evidenceIds": [
-        "daegu-8ec3d175442cc281"
+        "daegu-dd7b66cb80e3f832"
       ],
       "source": "대구광역시교육청",
-      "title": "대구시교육청, ‘한국형 바칼로레아(KB) 실현을 위한 교육공감 토론회’ 개최",
-      "date": "2026-12-15"
+      "title": "대구시교육청, 교사 성찰과 학생 탐구 돕는 질문자료집 개발·보급",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "daegu-275870e68ca0bb10",
-      "decision": "DROP",
-      "scope": "institution",
-      "reason": "일부 학교를 대상으로 진행하는 일회성 체험 프로그램 운영 소식으로 정책적 파급력이 낮음.",
-      "confidence": 0.95,
-      "evidenceIds": [
-        "daegu-275870e68ca0bb10"
-      ],
-      "source": "대구광역시교육청",
-      "title": "대구시교육청, 고3 대상 ‘찾아가는 성년예비학교’ 운영",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "daegu-15acc63a9c754404",
-      "decision": "DROP",
-      "scope": "institution",
-      "reason": "교육청 주관의 일회성 문화 행사로 교육 정책의 변화나 제도적 개선을 포함하지 않음.",
-      "confidence": 0.95,
-      "evidenceIds": [
-        "daegu-15acc63a9c754404"
-      ],
-      "source": "대구광역시교육청",
-      "title": "대구시교육청, 교육가족과 함께 여는 따뜻한 연말 음악회 개최",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "daegu-39262330e9e89e0d",
-      "decision": "DROP",
-      "scope": "institution",
-      "reason": "교육상 시상 및 수상자 발표는 일회성 행사 및 결과 안내에 해당함.",
-      "confidence": 0.95,
-      "evidenceIds": [
-        "daegu-39262330e9e89e0d"
-      ],
-      "source": "대구광역시교육청",
-      "title": "대구시교육청, ‘제40회 대구교육상’ 시상",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "busan-b2aa8f54f5ab01c3",
+      "newsId": "busan-5027736e820c8e83",
       "decision": "DROP",
       "scope": "local",
       "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
       "confidence": 1.0,
       "evidenceIds": [
-        "busan-b2aa8f54f5ab01c3"
+        "busan-5027736e820c8e83"
       ],
       "source": "부산광역시교육청",
-      "title": "부산남부교육지원청, 학교폭력대책심의위원 역량강화 워크숍",
-      "date": "2026-12-15",
+      "title": "부산남부교육지원청, 학생맞춤통합지원 유공 민간기관 표창",
+      "date": "2026-12-16",
       "guarded": true,
       "guardType": "education_support_office"
     },
     {
-      "newsId": "busan-30cf61e00ac35b4b",
-      "decision": "DROP",
-      "scope": "institution",
-      "reason": "직속기관인 도서관에서 운영하는 학생 대상 방학 특강 프로그램 안내임.",
-      "confidence": 0.95,
-      "evidenceIds": [
-        "busan-30cf61e00ac35b4b"
-      ],
-      "source": "부산광역시교육청",
-      "title": "부산서동도서관, 겨울방학특강‘똑똑한 경제탐험대’운영",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "busan-5a6d4ef7875676a4",
+      "newsId": "busan-0a88df0db136f91f",
       "decision": "DROP",
       "scope": "local",
       "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
       "confidence": 1.0,
       "evidenceIds": [
-        "busan-5a6d4ef7875676a4"
+        "busan-0a88df0db136f91f"
       ],
       "source": "부산광역시교육청",
-      "title": "부산서부교육지원청, 지역학생맞춤통합지원위원회 개최",
-      "date": "2026-12-15",
+      "title": "부산남부교육지원청, 동구 교육혁신 위한 학교장 협의회 개최",
+      "date": "2026-12-16",
       "guarded": true,
       "guardType": "education_support_office"
     },
     {
-      "newsId": "busan-addb282b30848445",
+      "newsId": "busan-faf46780ca4c6e62",
       "decision": "DROP",
-      "scope": "provincial",
-      "reason": "외부 기관의 장학금 전달식은 일회성 행사 및 기부 소식으로 교육 정책의 변화와 무관합니다.",
-      "confidence": 0.95,
+      "scope": "local",
+      "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
+      "confidence": 1.0,
       "evidenceIds": [
-        "busan-addb282b30848445"
+        "busan-faf46780ca4c6e62"
       ],
       "source": "부산광역시교육청",
-      "title": "부산교육청, 한국주택금융공사로부터 장학금 5천만원 전달받아",
-      "date": "2026-12-15"
+      "title": "부산서부교육지원청, 중대산업재해 대응 훈련 실시",
+      "date": "2026-12-16",
+      "guarded": true,
+      "guardType": "education_support_office"
     },
     {
-      "newsId": "busan-41ebc85a2375c8d8",
+      "newsId": "busan-449436f1d0130d04",
       "decision": "DROP",
-      "scope": "institution",
-      "reason": "직속기관에서 운영하는 방학 중 일회성 교육 프로그램 안내입니다.",
-      "confidence": 0.95,
+      "scope": "local",
+      "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
+      "confidence": 1.0,
       "evidenceIds": [
-        "busan-41ebc85a2375c8d8"
+        "busan-449436f1d0130d04"
       ],
       "source": "부산광역시교육청",
-      "title": "부산교육역사관, 겨울방학 교육프로그램 운영",
-      "date": "2026-12-15"
+      "title": "부산남부교육지원청, 학생맞춤통합지원 위원회·민관협의체 개최",
+      "date": "2026-12-16",
+      "guarded": true,
+      "guardType": "education_support_office"
     },
     {
-      "newsId": "busan-f30d777148270746",
+      "newsId": "busan-a76ced5fc2d44c8d",
       "decision": "DROP",
       "scope": "provincial",
-      "reason": "학부모 대상의 일회성 정책 공감 특강 행사로 정책의 제도적 변화를 담고 있지 않습니다.",
+      "reason": "고교학점제 박람회는 일회성 행사 및 홍보성 성격이 강하여 정책 변화로 보기 어렵습니다.",
       "confidence": 0.9,
       "evidenceIds": [
-        "busan-f30d777148270746"
+        "busan-a76ced5fc2d44c8d"
       ],
       "source": "부산광역시교육청",
-      "title": "부산교육청,“AI가 써주는 시대, 진짜 경쟁력은‘읽고 질문하는 힘’”",
-      "date": "2026-12-15"
+      "title": "부산교육청,‘2026 부산 고교학점제 박람회’대성황",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "busan-2caa2a2c4a497a47",
+      "newsId": "busan-0a90650f1ae68724",
       "decision": "DROP",
       "scope": "provincial",
-      "reason": "외부 기관의 평가 결과 발표는 교육행정의 성과 홍보일 뿐 제도적 변화를 포함하지 않습니다.",
+      "reason": "공간재구조화사업 관련 나눔의 장은 우수사례 공유 및 표창을 위한 일회성 행사입니다.",
       "confidence": 0.9,
       "evidenceIds": [
-        "busan-2caa2a2c4a497a47"
+        "busan-0a90650f1ae68724"
       ],
       "source": "부산광역시교육청",
-      "title": "부산교육청, 권익위 종합 청렴도 평가‘사상 첫 1등급’달성",
-      "date": "2026-12-15"
+      "title": "부산교육청, 공간재구조화사업‘교육공동체 나눔의 장’개최",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "busan-c24b00ac8cfd6523",
-      "decision": "DROP",
-      "scope": "provincial",
-      "reason": "교육대상 수상자 선정은 일회성 포상 행사로 교육 정책 변화와 무관합니다.",
-      "confidence": 0.95,
-      "evidenceIds": [
-        "busan-c24b00ac8cfd6523"
-      ],
-      "source": "부산광역시교육청",
-      "title": "부산교육청,‘제39회 부산교육대상’수상자 5명 선정",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "gyeonggi-35a00ebae4465003",
+      "newsId": "busan-d3e6d06223ff7b91",
       "decision": "KEEP",
       "scope": "provincial",
-      "reason": "BTL 학교의 재정학교 전환을 위한 가이드라인 수립 및 인계·인수 절차 정립은 교육행정 체계의 변화를 포함합니다.",
+      "reason": "AI 교육 선도학교 및 중점학교 운영 확대, 디지털튜터 지원 등 구체적인 교육 정책 추진 계획을 담고 있습니다.",
+      "confidence": 0.95,
+      "evidenceIds": [
+        "busan-d3e6d06223ff7b91"
+      ],
+      "source": "부산광역시교육청",
+      "title": "모든 학생이 AI를 배우는 학교, 부산교육청이 앞장선다",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "busan-fde982ca315dbc45",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "홍보 캐릭터 이모티콘 배포는 단순 홍보성 이벤트로 교육행정 변화와 무관합니다.",
+      "confidence": 0.95,
+      "evidenceIds": [
+        "busan-fde982ca315dbc45"
+      ],
+      "source": "부산광역시교육청",
+      "title": "부산교육청, 홍보캐릭터‘부션’카카오톡 이모티콘 무료 배포",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "busan-0da9beeff5f5d54e",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "수업혁신사례연구대회 수상 결과 발표는 단순 실적 홍보에 해당합니다.",
       "confidence": 0.9,
       "evidenceIds": [
-        "gyeonggi-35a00ebae4465003"
+        "busan-0da9beeff5f5d54e"
       ],
-      "source": "경기도교육청",
-      "title": "경기도교육청, BTL학교 인계·인수 시범운영 완료",
-      "date": "2026-12-15"
+      "source": "부산광역시교육청",
+      "title": "부산교육청, 전국 초등 수업혁신사례연구대회 1·2등급 최다",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "gyeonggi-59e7938830bbcb0f",
+      "newsId": "busan-9aec9853da8a58e9",
       "decision": "DROP",
-      "scope": "institution",
-      "reason": "특정 직속기관의 기념 행사 및 제막식 소식으로 교육행정 전반에 적용되는 정책 변화가 아니기 때문입니다.",
+      "scope": "provincial",
+      "reason": "교육청 주관의 일회성 교육 축제 및 체험 행사로 정책적 변화를 담고 있지 않음.",
       "confidence": 0.95,
       "evidenceIds": [
-        "gyeonggi-59e7938830bbcb0f"
+        "busan-9aec9853da8a58e9"
       ],
-      "source": "경기도교육청",
-      "title": "기억을 지켜온 12년, 세계가 인정한 기록의 가치",
-      "date": "2026-12-15"
+      "source": "부산광역시교육청",
+      "title": "부산교육청, 함께 즐기는 교육축제‘2026 부산교육한마당’개최",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "gyeonggi-292d86d601e02c9a",
+      "newsId": "gyeonggi-91b81dcfaac0578e",
       "decision": "DROP",
-      "scope": "local",
-      "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
-      "confidence": 1.0,
+      "scope": "provincial",
+      "reason": "학생맞춤통합지원 관련 콘퍼런스는 정책 성과 공유 및 현장 소통을 위한 일회성 행사임.",
+      "confidence": 0.9,
       "evidenceIds": [
-        "gyeonggi-292d86d601e02c9a"
+        "gyeonggi-91b81dcfaac0578e"
       ],
       "source": "경기도교육청",
-      "title": "동두천양주교육지원청, 차세대 글로벌 리더 공유학교 제주 현지 프로그램 운영",
-      "date": "2026-12-15",
-      "guarded": true,
-      "guardType": "education_support_office"
+      "title": "경기도교육청, ‘2026년 학생맞춤통합지원 콘퍼런스’ 개최",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "gyeonggi-57b04fcbbd000bd5",
+      "newsId": "gyeonggi-7ba8cc15d2d86b07",
       "decision": "DROP",
-      "scope": "local",
-      "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
-      "confidence": 1.0,
-      "evidenceIds": [
-        "gyeonggi-57b04fcbbd000bd5"
-      ],
-      "source": "경기도교육청",
-      "title": "동두천양주교육지원청, 현장 중심 급여 연수로 교육공무직원 급여 업무 역량 제고",
-      "date": "2026-12-15",
-      "guarded": true,
-      "guardType": "education_support_office"
-    },
-    {
-      "newsId": "gyeonggi-3a09f3379d56e2c8",
-      "decision": "DROP",
-      "scope": "institution",
-      "reason": "개별 학교에서 운영하는 일회성 독서 프로그램 및 체험 행사로 교육행정 전반에 파급력이 없습니다.",
+      "scope": "provincial",
+      "reason": "수능 이후 고등학생을 대상으로 운영하는 일회성 건강체험 프로그램임.",
       "confidence": 0.95,
       "evidenceIds": [
-        "gyeonggi-3a09f3379d56e2c8"
+        "gyeonggi-7ba8cc15d2d86b07"
       ],
       "source": "경기도교육청",
-      "title": "‘따뜻한 연말 선물!’ 양평 다문초, '맞춤형 그림책 독후활동'",
-      "date": "2026-12-15"
+      "title": "경기도교육청 학생건강증진센터, 수능 이후 특별 건강체험 프로그램 운영",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "gyeonggi-e86c2ec71066dda1",
-      "decision": "DROP",
-      "scope": "local",
-      "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
-      "confidence": 1.0,
-      "evidenceIds": [
-        "gyeonggi-e86c2ec71066dda1"
-      ],
-      "source": "경기도교육청",
-      "title": "“예산 흐름으로 읽는 세입 실무” 수원교육지원청, 행정실무사 역량강화 연수 실시",
-      "date": "2026-12-15",
-      "guarded": true,
-      "guardType": "education_support_office"
-    },
-    {
-      "newsId": "gyeonggi-7d628decfc9bb37f",
-      "decision": "DROP",
-      "scope": "local",
-      "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
-      "confidence": 1.0,
-      "evidenceIds": [
-        "gyeonggi-7d628decfc9bb37f"
-      ],
-      "source": "경기도교육청",
-      "title": "포천교육지원청, EBS 자기주도학습센터 학생 간담회 개최",
-      "date": "2026-12-15",
-      "guarded": true,
-      "guardType": "education_support_office"
-    },
-    {
-      "newsId": "gyeonggi-96f9cdb1e299dac4",
-      "decision": "DROP",
-      "scope": "local",
-      "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
-      "confidence": 1.0,
-      "evidenceIds": [
-        "gyeonggi-96f9cdb1e299dac4"
-      ],
-      "source": "경기도교육청",
-      "title": "포천교육지원청, 2026 폰프리 스쿨 성장나눔 정책 포럼 성료",
-      "date": "2026-12-15",
-      "guarded": true,
-      "guardType": "education_support_office"
-    },
-    {
-      "newsId": "gyeonggi-5de072e282ce4472",
-      "decision": "DROP",
-      "scope": "institution",
-      "reason": "개별 학교에서 운영하는 일회성 스포츠 행사 및 학생 자치 활동 소식입니다.",
-      "confidence": 0.95,
-      "evidenceIds": [
-        "gyeonggi-5de072e282ce4472"
-      ],
-      "source": "경기도교육청",
-      "title": "학생자치회 공약이 분홍빛 킨볼로… 아인초 아이들이 띄운 ‘RAS 스포츠’",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "seoul-018d515f55ea4cb1",
+      "newsId": "gyeonggi-238487f7c2a14bb8",
       "decision": "KEEP",
       "scope": "provincial",
-      "reason": "학생 위기 대응을 위한 생명지킴이 교육 체계를 학교 관리자에서 학부모까지 확장하는 교육청 차원의 학생 지원 정책입니다.",
+      "reason": "교육청 조직개편 및 행정기구 설치 조례 개정에 따른 대규모 조직 체계 변화를 다루고 있음.",
+      "confidence": 0.98,
+      "evidenceIds": [
+        "gyeonggi-238487f7c2a14bb8"
+      ],
+      "source": "경기도교육청",
+      "title": "‘경기교육 대전환, 크게 제대로!’ 경기도교육청, 내년 3월 조직개편 본격화",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "gyeonggi-7fca07099b5a43c7",
+      "decision": "DROP",
+      "scope": "provincial",
+      "reason": "청렴조직문화 우수사례 경진대회는 내부 행사 및 포상 성격의 일회성 이벤트임.",
       "confidence": 0.9,
       "evidenceIds": [
-        "seoul-018d515f55ea4cb1"
+        "gyeonggi-7fca07099b5a43c7"
+      ],
+      "source": "경기도교육청",
+      "title": "‘경기교육 청렴을 잇다, 조직문화를 바꾸다’ 경기도교육청, 2026년 청렴조직문화 우수사례 경진대회",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "seoul-f57fd9fcb96ad4c9",
+      "decision": "DROP",
+      "scope": "local",
+      "reason": "교육지원청 단위에서 작성한 자료는 교육동향 선별 범위에서 제외했습니다.",
+      "confidence": 1.0,
+      "evidenceIds": [
+        "seoul-f57fd9fcb96ad4c9"
       ],
       "source": "서울특별시교육청",
-      "title": "아이의“괜찮아”, 그 너머를 읽다... 서울시교육청, 학부모를 생명지킴이로",
-      "date": "2026-12-15"
+      "title": "서울동부교육지원청, 중·고교 학생 대표와 「AI 시대의 교육과 수능의 미래」를 논하다",
+      "date": "2026-12-16",
+      "guarded": true,
+      "guardType": "education_support_office"
     },
     {
-      "newsId": "seoul-2e667c8fc89202a3",
+      "newsId": "seoul-3def6f1171f9f5eb",
       "decision": "KEEP",
       "scope": "provincial",
-      "reason": "모든 공립 초등학교 돌봄교실을 대상으로 하는 안전 대책이자 예산 지원 정책입니다.",
+      "reason": "외국인 아동의 초등학교 취학 지원을 위한 다국어 안내 및 입학 절차 개선 등 교육행정 체계 변화를 담고 있어 정책적 가치가 높음.",
       "confidence": 0.95,
       "evidenceIds": [
-        "seoul-2e667c8fc89202a3"
+        "seoul-3def6f1171f9f5eb"
       ],
       "source": "서울특별시교육청",
-      "title": "서울시교육청, 모든 공립초 돌봄교실에 ‘경찰 연계 비상벨’설치 지원한다",
-      "date": "2026-12-15"
+      "title": "서울시교육청·서울시, 초등학교 입학 정보 32개 언어로 안내한다",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "seoul-4c7c5c2e73a9dfb1",
+      "newsId": "jeonbuk-38dad8952e22493b",
       "decision": "DROP",
-      "scope": "provincial",
-      "reason": "교육청 주관의 일회성 방과후 활동 성과 공유 및 체험 행사입니다.",
+      "scope": "institution",
+      "reason": "외부 기관과의 업무협약(MOU) 체결 및 일반적인 교육 프로그램 운영 계획으로, 정책적 제도 변화보다는 일회성 협력 사업에 해당함.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "jeonbuk-38dad8952e22493b"
+      ],
+      "source": "전북특별자치도교육청",
+      "title": "“학교세무사와 함께 학생 실용 금융교육 강화”",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "jeonbuk-9ec4c5aab263565f",
+      "decision": "DROP",
+      "scope": "institution",
+      "reason": "단순한 민원행정 서비스 만족도 조사 결과 및 기관별 평가 순위를 알리는 자료로, 교육 정책의 변화나 제도 개선과는 거리가 멂.",
       "confidence": 0.95,
       "evidenceIds": [
-        "seoul-4c7c5c2e73a9dfb1"
-      ],
-      "source": "서울특별시교육청",
-      "title": "서울시교육청, 15일 「함께 웃고, 함께 크는 초등 방과후 붐! 페스티벌」개최",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "seoul-9c77f49f7148f383",
-      "decision": "DROP",
-      "scope": "institution",
-      "reason": "직속기관에서 개최하는 연구 결과 공유 심포지엄으로, 정책 시행 자체가 아닌 연구 발표 행사입니다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "seoul-9c77f49f7148f383"
-      ],
-      "source": "서울특별시교육청",
-      "title": "서울시교육청교육연구정보원, 2026 서울교육정책연구 심포지엄 개최",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "jeonbuk-19fa21682b3971e6",
-      "decision": "DROP",
-      "scope": "institution",
-      "reason": "특정 사업의 성과공유회 및 사례 발표는 일회성 행사로 분류되어 제외합니다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "jeonbuk-19fa21682b3971e6"
+        "jeonbuk-9ec4c5aab263565f"
       ],
       "source": "전북특별자치도교육청",
-      "title": "학교 현장 탄소중립 실천 경험 나눈다",
-      "date": "2026-12-15"
+      "title": "전북교육청, 전화응대 친절도 93.80점… 1.31점 상승",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "jeonbuk-d5e2ec35371e4a33",
+      "newsId": "jeonbuk-e56ea85a36245539",
       "decision": "DROP",
       "scope": "institution",
-      "reason": "수능 성적 분석 및 정시 지원 전략 안내는 교육청의 일반적인 정보 제공 활동으로 정책 변화와 무관합니다.",
+      "reason": "정책 제안 공모 및 발표회 개최라는 일회성 행사 소식으로, 실제 정책의 제도적 변화나 확산과는 무관함.",
       "confidence": 0.9,
       "evidenceIds": [
-        "jeonbuk-d5e2ec35371e4a33"
+        "jeonbuk-e56ea85a36245539"
       ],
       "source": "전북특별자치도교육청",
-      "title": "“국어·영어 변별력 약화, 수학·탐구 영향력 커져”",
-      "date": "2026-12-15"
+      "title": "도민의 목소리가 전북교육 정책이 되다",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "jeonbuk-3569dd85bc55fece",
+      "newsId": "jeonbuk-67a97fb7f4992ac0",
       "decision": "KEEP",
       "scope": "provincial",
-      "reason": "공공기관 종합청렴도 평가 결과 및 반부패 추진 정책의 성과는 교육행정 전반의 제도적 역량을 보여주는 지표입니다.",
-      "confidence": 0.9,
+      "reason": "교권침해 피해 교원 보호를 위한 구상권 행사라는 구체적인 제도적 절차와 정책적 대응 방안을 명시하고 있음.",
+      "confidence": 0.95,
       "evidenceIds": [
-        "jeonbuk-3569dd85bc55fece"
+        "jeonbuk-67a97fb7f4992ac0"
       ],
       "source": "전북특별자치도교육청",
-      "title": "종합청렴도 2년 연속 2등급… 청렴 상위권 안착",
-      "date": "2026-12-15"
+      "title": "교권침해 보호조치 비용 구상권 행사 추진",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "jeonbuk-9587d75695a8e22b",
+      "newsId": "jeonbuk-0962314e1f5e3f47",
       "decision": "DROP",
       "scope": "institution",
-      "reason": "학교협동조합 성과공유회는 특정 사업의 운영 사례를 공유하는 일회성 행사입니다.",
+      "reason": "유보통합 관련 사업의 운영 성과를 공유하는 사례 나눔 행사로, 정책의 제도적 변화보다는 일회성 성과 보고 및 연수 성격이 강함.",
       "confidence": 0.9,
       "evidenceIds": [
-        "jeonbuk-9587d75695a8e22b"
+        "jeonbuk-0962314e1f5e3f47"
       ],
       "source": "전북특별자치도교육청",
-      "title": "전북교육청, 학교협동조합 한 해 성과 공유",
-      "date": "2026-12-15"
+      "title": "유보통합 실행기반 강화 사업 성과 공유",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "jeonbuk-a24f8cc145812279",
+      "newsId": "moe-a1007c3c8f4d8927",
+      "decision": "KEEP",
+      "scope": "national",
+      "reason": "교육부 차원에서 전국 단위의 학생 참여 정책 체계를 구축하고 운영하는 정책적 변화를 담고 있습니다.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "moe-a1007c3c8f4d8927"
+      ],
+      "source": "교육부",
+      "title": "학생의 목소리로 교육정책을 함께 만들어 간다",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "moe-c87ac3e1fee4c363",
+      "decision": "KEEP",
+      "scope": "national",
+      "reason": "교육 전반에 적용되는 AI 윤리원칙 개정안으로, 교육 정책의 방향성을 제시하는 중요한 변화입니다.",
+      "confidence": 0.95,
+      "evidenceIds": [
+        "moe-c87ac3e1fee4c363"
+      ],
+      "source": "교육부",
+      "title": "‘교육분야 인공지능 윤리원칙’ 개정안 시안 발표",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "moe-8ef37f3a2ceb4037",
       "decision": "DROP",
       "scope": "institution",
-      "reason": "국제교류 콘퍼런스는 일회성 행사 및 네트워킹 성격이 강하여 정책 변화로 보기 어렵습니다.",
-      "confidence": 0.9,
+      "reason": "특정 사업에 대한 공고 및 추진 계획으로, 일반적인 사업 운영 안내에 해당하여 정책적 변화로 보기 어렵습니다.",
+      "confidence": 0.85,
       "evidenceIds": [
-        "jeonbuk-a24f8cc145812279"
-      ],
-      "source": "전북특별자치도교육청",
-      "title": "전북과 세계를 잇는 교육… 함께 배우고 성장한다",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "jeonbuk-32670172203d7b61",
-      "decision": "KEEP",
-      "scope": "provincial",
-      "reason": "작은학교 및 지역 상생 교육정책의 성과를 점검하고 향후 정책 방향을 논의하는 포럼은 교육청의 주요 정책 기조와 직결됩니다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "jeonbuk-32670172203d7b61"
-      ],
-      "source": "전북특별자치도교육청",
-      "title": "작은학교 생존을 넘어 지역의 지속가능성을 묻다",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "moe-5f37ebe9e1ff73c1",
-      "decision": "KEEP",
-      "scope": "national",
-      "reason": "지방교육재정교부금법 시행령 및 시행규칙 개정을 통해 교부금 산정 및 배분 기준 등 교육재정 정책의 변화를 다루고 있어 교육행정 담당자에게 필수적인 정보임.",
-      "confidence": 1.0,
-      "evidenceIds": [
-        "moe-5f37ebe9e1ff73c1"
+        "moe-8ef37f3a2ceb4037"
       ],
       "source": "교육부",
-      "title": "「지방교육재정교부금법 시행령 및 시행규칙」 일부개정령 공포",
-      "date": "2026-12-15"
+      "title": "2027년 대학 인공지능(AI) 기본교육과정 개발 지원사업 공고 안내",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "moe-cf58ea3c9526b75d",
+      "newsId": "moe-c0008f132f08632a",
       "decision": "DROP",
-      "scope": "national",
-      "reason": "다문화교육 관련 우수사례 공유 및 시상식을 목적으로 하는 일회성 행사 소식으로 정책적 변화나 제도적 개선 사항이 포함되어 있지 않음.",
+      "scope": "institution",
+      "reason": "진로교육 성과공유회라는 일회성 행사 안내 자료로, 정책적 파급력이 있는 제도 변화가 포함되어 있지 않습니다.",
       "confidence": 0.9,
       "evidenceIds": [
-        "moe-cf58ea3c9526b75d"
+        "moe-c0008f132f08632a"
       ],
       "source": "교육부",
-      "title": "다양성을 존중하고 함께 성장하는 학교, 다문화교육의 성과를 나누다",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "moe-14c7117f4455ddca",
-      "decision": "DROP",
-      "scope": "national",
-      "reason": "학술연구지원사업의 우수성과 선정 및 시상식 개최 소식으로, 교육행정의 제도적 변화나 정책적 파급력이 없는 단순 행사임.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "moe-14c7117f4455ddca"
-      ],
-      "source": "교육부",
-      "title": "삼국유사 최초 영문 주석 완역부터 뇌 기억 원리 규명까지, 2026년 교육부 학술연구지원사업 우수성과 50선 선정",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "moe-1cecd319500917af",
-      "decision": "DROP",
-      "scope": "national",
-      "reason": "디지털새싹 문제해결 경진대회라는 일회성 학생 대상 행사 소식으로, 교육 정책의 변화나 제도적 확대와는 거리가 먼 단순 행사임.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "moe-1cecd319500917af"
-      ],
-      "source": "교육부",
-      "title": "인공지능(AI) 기술로 세상을 이롭게, 디지털새싹 문제해결 경진대회 성황리에 마쳐",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "moe-f52dbe5c13965b63",
-      "decision": "DROP",
-      "scope": "national",
-      "reason": "정부 초청 외국인 장학생 대상의 송년 행사 소식으로, 교육행정 판단에 참고할 만한 정책적 변화가 없는 일회성 행사임.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "moe-f52dbe5c13965b63"
-      ],
-      "source": "교육부",
-      "title": "2026 정부 초청 외국인 장학생 송년의 밤 개최",
-      "date": "2026-12-15"
+      "title": "모두를 위한 진로교육, 미래를 여는 희망",
+      "date": "2026-12-16"
     }
   ],
   "classifications": [
     {
-      "newsId": "jeju-e96628c5643430af",
+      "newsId": "jeju-ab78ce5e5c8faec1",
+      "category": "정책·행정",
+      "changeLevel": "routine_operation",
+      "importance": 2,
+      "importanceReason": "공공데이터 품질 평가에 따른 우수기관 선정 및 기존 데이터 개방 사업의 연장선상에 있는 활동임.",
+      "keywords": [
+        "공공데이터",
+        "품질진단",
+        "오픈API",
+        "행정안전부"
+      ],
+      "summary": "제주특별자치도교육청이 행정안전부 주관 2026년 공공데이터 품질진단·평가에서 우수기관으로 선정되어 장관상을 수상했다.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "jeju-ab78ce5e5c8faec1"
+      ],
+      "importanceModelScore": 2,
+      "importanceAdjusted": false,
+      "source": "제주특별자치도교육청",
+      "title": "제주교육, ‘공공데이터 품질’로 행정안전부 장관상 수상",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "gyeongnam-a9e603006c2ff31a",
+      "category": "학생지원·복지",
+      "changeLevel": "routine_operation",
+      "importance": 2,
+      "importanceReason": "기존 아침간편식 지원사업의 일환으로 메뉴 개발을 위한 일회성 경진대회를 개최하는 행사임.",
+      "keywords": [
+        "아침간편식",
+        "경진대회",
+        "학생지원",
+        "농특산물"
+      ],
+      "summary": "경상남도교육청이 학생 아침간편식 지원사업의 실효성을 높이기 위해 학생과 소상공인이 참여하는 아침간편식 경진대회를 개최했다.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "gyeongnam-a9e603006c2ff31a"
+      ],
+      "importanceModelScore": 2,
+      "importanceAdjusted": false,
+      "source": "경상남도교육청",
+      "title": "경남교육청, 경남 농특산물로 만든 아침간편식 메뉴 겨룬다",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "gyeongnam-09873a8453e136ca",
+      "category": "정책·행정",
+      "changeLevel": "project_change",
+      "importance": 3,
+      "importanceReason": "민원 챗봇 도입 및 민원 처리 시간 권장 등 실질적인 민원 서비스 운영 방식의 개선을 추진함.",
+      "keywords": [
+        "민원서비스",
+        "챗봇",
+        "민원분석시스템",
+        "행정개선"
+      ],
+      "summary": "경상남도교육청이 24시간 민원 챗봇 도입, 민원 처리 시간 권장, 민원분석시스템 보급 등 민원 행정 서비스 개선을 추진했다.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "gyeongnam-09873a8453e136ca"
+      ],
+      "importanceModelScore": 3,
+      "importanceAdjusted": false,
+      "source": "경상남도교육청",
+      "title": "경남교육청, 24시간 민원 챗봇으로 더 편리해진 민원 행정",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "gyeongbuk-9c35e73d0dfe95f2",
+      "category": "정책·행정",
+      "changeLevel": "routine_operation",
+      "importance": 2,
+      "importanceReason": "교육 정책 방향을 논의하는 정기적인 위원회 개최 및 업무 계획 공유 활동임.",
+      "keywords": [
+        "미래교육위원회",
+        "업무계획",
+        "직업교육",
+        "정책협의"
+      ],
+      "summary": "경상북도교육청이 제4기 제4차 미래교육위원회를 열어 2027년 주요 업무 계획과 직업교육 글로벌 확산 전략을 논의했다.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "gyeongbuk-9c35e73d0dfe95f2"
+      ],
+      "importanceModelScore": 2,
+      "importanceAdjusted": false,
+      "source": "경상북도교육청",
+      "title": "[기획예산관]경북교육청, 제4기 제4차 경상북도미래교육위원회 개최",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "gyeongbuk-d62db508c6a49902",
       "category": "교육과정·수업",
       "changeLevel": "project_change",
       "importance": 3,
-      "importanceReason": "기존에 개별 운영되던 3개 교육 프로그램을 통합하여 체계적인 협력 수업 지원 체계를 구축하였다.",
+      "importanceReason": "교육부 주관 선도학교 운영 성과 평가 및 인증을 통해 교실 수업 혁신 사업을 지속적으로 확대·운영함.",
       "keywords": [
-        "협력수업",
-        "교육활동가",
-        "민주시민교육",
-        "제주역사",
-        "제주어"
+        "질문하는학교",
+        "수업혁신",
+        "선도학교",
+        "교실문화"
       ],
-      "summary": "제주도교육청은 지역 교육활동가 '오늘지기'를 위촉하고 2027년부터 민주시민·역사·제주어 교육 프로그램을 통합하여 300학급에 찾아가는 협력 수업을 지원한다.",
+      "summary": "경상북도교육청이 교육부의 '질문하는 학교' 선도학교 성과평가에서 대상 학교 전원이 적격 판정을 받았으며, 구미원당초가 인증 선도학교로 선정되었다.",
       "confidence": 0.9,
       "evidenceIds": [
-        "jeju-e96628c5643430af"
+        "gyeongbuk-d62db508c6a49902"
       ],
       "importanceModelScore": 3,
       "importanceAdjusted": false,
-      "source": "제주특별자치도교육청",
-      "title": "교실로 간 제주의 가치, 교사·활동가 협력 수업으로 꽃피운다",
-      "date": "2026-12-15"
+      "source": "경상북도교육청",
+      "title": "[유초등교육과]경북교육청, 질문으로 시작한 배움 전국에 우뚝서다",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "gyeongnam-c68a84e0f3ccde0f",
+      "newsId": "chungnam-281b31389daf1973",
       "category": "정책·행정",
       "changeLevel": "routine_operation",
       "importance": 2,
-      "importanceReason": "유치원 지원금의 올바른 사용을 위한 기존 제도의 홍보 및 안내 활동이다.",
+      "importanceReason": "기존 환경교육 사업의 성과를 점검하고 향후 계획을 논의하는 정기 자문위원회 회의임.",
       "keywords": [
-        "유치원지원금",
-        "공공재정환수제도",
-        "유아학비",
-        "방과후과정비"
+        "환경교육",
+        "자문위원회",
+        "생태전환",
+        "교육과정"
       ],
-      "summary": "경남교육청은 유치원 지원금의 투명한 집행을 위해 12월 말까지 유아학비 및 방과후과정비 사용 기준과 공공재정환수제도를 홍보한다.",
+      "summary": "충청남도교육청이 학교 환경교육의 현장 안착을 위해 2026년 제2차 학교 환경교육 자문위원회를 개최하여 주요 성과를 점검했다.",
       "confidence": 0.9,
       "evidenceIds": [
-        "gyeongnam-c68a84e0f3ccde0f"
+        "chungnam-281b31389daf1973"
       ],
       "importanceModelScore": 2,
       "importanceAdjusted": false,
-      "source": "경상남도교육청",
-      "title": "경남교육청, 유치원 지원금 올바른 사용과 투명한 집행 위한 홍보 나서",
-      "date": "2026-12-15"
+      "source": "충청남도교육청",
+      "title": "충남교육청, ‘2026 제2차 학교 환경교육 자문위원회’ 성황리 개최",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "gyeongnam-419c6294cb47857f",
-      "category": "학생지원·복지",
-      "changeLevel": "project_change",
-      "importance": 3,
-      "importanceReason": "교육지원청별로 상이하던 학생 지원 이력 관리 방식을 통합 프로그램 개발을 통해 체계화하였다.",
-      "keywords": [
-        "학생맞춤통합지원",
-        "기록관리",
-        "사례관리",
-        "교육지원청"
-      ],
-      "summary": "경남교육청은 학생맞춤통합지원 대상 학생의 이력을 체계적으로 관리하기 위해 자체 개발한 기록관리 프로그램을 2027년 1월부터 도내 교육지원청에 도입한다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "gyeongnam-419c6294cb47857f"
-      ],
-      "importanceModelScore": 3,
-      "importanceAdjusted": false,
-      "source": "경상남도교육청",
-      "title": "경남교육청, 학생 맞춤형 지원 이력 꼼꼼히 챙긴다",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "chungbuk-b74bc712f8b24608",
-      "category": "정책·행정",
+      "newsId": "chungnam-dd28ca0786e7e4c5",
+      "category": "안전·시설",
       "changeLevel": "routine_operation",
       "importance": 2,
-      "importanceReason": "업무 효율화를 위한 실무 매뉴얼 제작 및 보급으로 통상적인 행정 지원 활동에 해당한다.",
+      "importanceReason": "학교 안전 실태 점검 및 대응팀 구성은 기존 안전 관리 체계의 연례적·통상적 강화 활동에 해당한다.",
       "keywords": [
-        "물품관리",
-        "실무매뉴얼",
-        "행정업무",
-        "물품ON"
+        "학교안전",
+        "안전점검",
+        "위기대응",
+        "CCTV",
+        "보안체계"
       ],
-      "summary": "충북교육청은 물품 담당자의 업무 부담을 줄이고 효율적인 관리를 돕기 위해 물품관리 실무매뉴얼 '물품 ON'을 제작하여 보급했다.",
+      "summary": "충남교육청은 학교 내 위기 상황 대응을 위해 학교안전대응팀을 구성하고 도내 전체 학교의 안전 실태를 종합 점검한다.",
       "confidence": 0.9,
       "evidenceIds": [
-        "chungbuk-b74bc712f8b24608"
+        "chungnam-dd28ca0786e7e4c5"
       ],
       "importanceModelScore": 2,
       "importanceAdjusted": false,
-      "source": "충청북도교육청",
-      "title": "충북교육청, 물품관리 실무매뉴얼‘물품 ON’제작‧보급",
-      "date": "2026-12-15"
+      "source": "충청남도교육청",
+      "title": "충남교육청, 학교안전대응팀 구성으로 학교 안전 위기 대응체계 구축",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "gangwon-9a376b490a28cd5b",
+      "newsId": "gangwon-d9b69d3a31284d17",
       "category": "정책·행정",
       "changeLevel": "routine_operation",
       "importance": 2,
-      "importanceReason": "기관의 청렴도 평가 결과 발표 및 기존 정책 추진에 따른 성과 보고이다.",
+      "importanceReason": "직속기관 및 교육지원청의 업무 추진실적 평가회는 연례적인 내부 행정 절차이다.",
       "keywords": [
-        "종합청렴도",
-        "청렴체감도",
-        "반부패",
-        "교육감직접보고제"
+        "업무평가",
+        "확대간부회의",
+        "교육정책",
+        "성과공유"
       ],
-      "summary": "강원교육청은 2026년 공공기관 종합청렴도 평가에서 청렴체감도 2등급을 달성하며 전년 대비 종합청렴도가 1단계 상승했다고 밝혔다.",
-      "confidence": 0.9,
+      "summary": "강원특별자치도교육청은 2026년 주요업무 추진실적 평가회 및 제4차 확대간부회의를 개최하여 성과를 공유하고 차년도 사업을 설계한다.",
+      "confidence": 0.95,
       "evidenceIds": [
-        "gangwon-9a376b490a28cd5b"
+        "gangwon-d9b69d3a31284d17"
       ],
       "importanceModelScore": 2,
       "importanceAdjusted": false,
       "source": "강원특별자치도교육청",
-      "title": "강원특별자치도교육청, 2026년도 종합청렴도 대폭 반등 청렴체감도‘2등급’쾌거",
-      "date": "2026-12-15"
+      "title": "2026년 직속기관·교육지원청 주요업무 추진실적 평가회 및 제4차 확대간부회의 개최",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "ulsan-63977cef4c310a92",
-      "category": "정책·행정",
-      "changeLevel": "routine_operation",
-      "importance": 2,
-      "importanceReason": "연례적인 교육계획 설명회 개최 및 차년도 정책 방향 공유 행사이다.",
-      "keywords": [
-        "울산교육계획",
-        "교육정책",
-        "외솔교육",
-        "교육공동체"
-      ],
-      "summary": "울산교육청은 15일 설명회를 열고 '오늘이 행복한 울산교육'을 비전으로 하는 2027년도 주요 교육 정책 방향과 5대 역점 과제를 발표했다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "ulsan-63977cef4c310a92"
-      ],
-      "importanceModelScore": 2,
-      "importanceAdjusted": false,
-      "source": "울산광역시교육청",
-      "title": "[울산교육청] ‘오늘이 행복한 울산교육’ 다 함께 성장하며 내일을 연다",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "ulsan-7a491f793b9e1779",
-      "category": "정책·행정",
-      "changeLevel": "routine_operation",
-      "importance": 2,
-      "importanceReason": "기존 반부패·청렴 정책의 성과를 평가받은 연례적인 결과 보고이다.",
-      "keywords": [
-        "종합청렴도",
-        "반부패",
-        "청렴행정"
-      ],
-      "summary": "울산광역시교육청이 국민권익위원회 주관 2026년도 공공기관 종합청렴도 평가에서 2년 연속 2등급을 달성했다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "ulsan-7a491f793b9e1779"
-      ],
-      "importanceModelScore": 2,
-      "importanceAdjusted": false,
-      "source": "울산광역시교육청",
-      "title": "울산교육청, 2년 연속 종합청렴도 2등급 달성",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "daejeon-0ba2f89218ee94a1",
-      "category": "학생지원·복지",
-      "changeLevel": "routine_operation",
-      "importance": 2,
-      "importanceReason": "신입생 보호자를 위한 도움자료를 개편하여 배부하는 통상적인 교육 지원 사업이다.",
-      "keywords": [
-        "초등학교 입학",
-        "보호자 도움자료",
-        "학교 적응"
-      ],
-      "summary": "대전시교육청이 초등학교 신입생 보호자를 위한 도움자료 '처음 만나는 학교'를 전면 개편하여 배부한다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "daejeon-0ba2f89218ee94a1"
-      ],
-      "importanceModelScore": 2,
-      "importanceAdjusted": false,
-      "source": "대전광역시교육청",
-      "title": "대전시교육청, ‘처음 만나는 학교’로 입학 걱정은 덜고 설렘은 더하고(초등교육과)",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "daejeon-b9bb46f8a78d6eef",
-      "category": "학생지원·복지",
-      "changeLevel": "project_change",
-      "importance": 3,
-      "importanceReason": "무상급식 단가 인상 및 고3 석식비 지원 신설 등 실질적인 복지 혜택이 확대되었다.",
-      "keywords": [
-        "무상급식",
-        "급식비 인상",
-        "고3 석식 지원"
-      ],
-      "summary": "대전시교육청이 2027학년도부터 무상급식 단가를 인상하고 고등학교 3학년 석식비 지원 사업을 새롭게 추진한다.",
-      "confidence": 0.95,
-      "evidenceIds": [
-        "daejeon-b9bb46f8a78d6eef"
-      ],
-      "importanceModelScore": 3,
-      "importanceAdjusted": false,
-      "source": "대전광역시교육청",
-      "title": "2027학년도 대전 학생 밥상이 달라진다! 무상급식 단가 인상에 고3 석식까지(체육예술건강과)",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "jngj_s1n1-54daf05d630de46b",
-      "category": "진로·직업교육",
-      "changeLevel": "project_change",
-      "importance": 3,
-      "importanceReason": "지역 대학과 연계한 대입 전형 개선 및 지역인재 육성 방안을 구체적으로 논의하는 단계이다.",
-      "keywords": [
-        "지역책임 대입전형",
-        "지역인재전형",
-        "대입 연계"
-      ],
-      "summary": "전남광주특별시교육청이 전남대학교와 간담회를 열고 지역인재전형 확대 및 대입 전형 연계 방안을 논의했다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "jngj_s1n1-54daf05d630de46b"
-      ],
-      "importanceModelScore": 3,
-      "importanceAdjusted": false,
-      "source": "전남광주통합특별시교육청",
-      "title": "전남광주특별시교육청-전남대, 지역책임 대입전형 도입 논의",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "jngj_s1n1-19c9709a40c8cd2a",
-      "category": "교원·인사",
-      "changeLevel": "project_change",
-      "importance": 3,
-      "importanceReason": "데이터 기반의 교육활동 보호 시스템을 구축하여 실시간 대응 체계를 강화하였다.",
-      "keywords": [
-        "교육활동 보호",
-        "스마트 상황판",
-        "교권 보호"
-      ],
-      "summary": "전남광주특별시교육청이 교육활동 침해 사안에 신속히 대응하기 위해 교육감실에 스마트 상황판을 설치했다.",
-      "confidence": 0.95,
-      "evidenceIds": [
-        "jngj_s1n1-19c9709a40c8cd2a"
-      ],
-      "importanceModelScore": 3,
-      "importanceAdjusted": false,
-      "source": "전남광주통합특별시교육청",
-      "title": "김대중 교육감, 교육활동 침해 사례 실시간으로 살핀다",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "jngj_s1n1-eda4f141bfa71081",
-      "category": "안전·시설",
-      "changeLevel": "routine_operation",
-      "importance": 2,
-      "importanceReason": "직업계고 현장실습 운영 상황 및 안전관리 실태를 점검하는 통상적인 현장 지도 활동이다.",
-      "keywords": [
-        "현장실습",
-        "안전관리",
-        "직업계고"
-      ],
-      "summary": "전남광주특별시교육청이 직업계고 학생들의 안전한 현장실습 환경 조성을 위해 산업체 현장 점검을 실시했다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "jngj_s1n1-eda4f141bfa71081"
-      ],
-      "importanceModelScore": 2,
-      "importanceAdjusted": false,
-      "source": "전남광주통합특별시교육청",
-      "title": "전남광주특별시교육청, 직업계고 현장실습 안전관리 점검",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "jngj_s1n1-dfeeccf7f0002d0e",
-      "category": "정책·행정",
-      "changeLevel": "routine_operation",
-      "importance": 2,
-      "importanceReason": "민원 처리체계 개편에 따른 실무자 대상의 통상적인 역량 강화 연수이다.",
-      "keywords": [
-        "국민신문고",
-        "민원응대",
-        "역량강화",
-        "연수"
-      ],
-      "summary": "전남광주통합특별시교육청이 내년 1월 국민신문고 민원 처리체계 개편을 앞두고 민원 담당자 대상 역량 강화 연수를 실시했다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "jngj_s1n1-dfeeccf7f0002d0e"
-      ],
-      "importanceModelScore": 2,
-      "importanceAdjusted": false,
-      "source": "전남광주통합특별시교육청",
-      "title": "전남광주특별시교육청, 국민신문고 민원 응대 역량 강화 연수",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "daegu-8ec3d175442cc281",
+      "newsId": "ulsan-683ce74fc0d2f1c6",
       "category": "교육과정·수업",
-      "changeLevel": "project_change",
-      "importance": 3,
-      "importanceReason": "기존 IB 운영 경험을 바탕으로 한국형 바칼로레아(KB) 모델을 구체화하기 위한 현장 의견 수렴 및 정책 연구 과정이다.",
-      "keywords": [
-        "한국형바칼로레아",
-        "KB",
-        "교육공감토론회",
-        "공교육혁신"
-      ],
-      "summary": "대구시교육청이 한국형 바칼로레아(KB) 실현을 위해 교육공동체 270여 명이 참여하는 교육공감 토론회를 개최했다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "daegu-8ec3d175442cc281"
-      ],
-      "importanceModelScore": 3,
-      "importanceAdjusted": false,
-      "source": "대구광역시교육청",
-      "title": "대구시교육청, ‘한국형 바칼로레아(KB) 실현을 위한 교육공감 토론회’ 개최",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "gyeonggi-35a00ebae4465003",
-      "category": "안전·시설",
       "changeLevel": "routine_operation",
       "importance": 2,
-      "importanceReason": "BTL 사업 계약 만료에 따른 통상적인 시설 인계·인수 절차를 시범 운영한 사례이다.",
+      "importanceReason": "교사의 수업 사례집 제작 및 보급은 기존 수업 개선 지원 사업의 일환으로 통상적인 교육 활동이다.",
       "keywords": [
-        "BTL",
-        "관리운영권",
-        "인계인수",
-        "재정학교"
+        "수업사례집",
+        "질문하는학교",
+        "AI활용수업",
+        "교실수업개선"
       ],
-      "summary": "경기도교육청이 BTL 학교의 안정적인 재정학교 전환을 위해 나산초 등 선도학교를 대상으로 인계·인수 절차 시범운영을 완료했다.",
+      "summary": "울산교육청은 교사들의 질문 및 AI 활용 수업 사례를 담은 자료집을 개발하여 지역 내 중고등학교에 보급했다.",
       "confidence": 0.9,
       "evidenceIds": [
-        "gyeonggi-35a00ebae4465003"
+        "ulsan-683ce74fc0d2f1c6"
       ],
       "importanceModelScore": 2,
       "importanceAdjusted": false,
-      "source": "경기도교육청",
-      "title": "경기도교육청, BTL학교 인계·인수 시범운영 완료",
-      "date": "2026-12-15"
+      "source": "울산광역시교육청",
+      "title": "인공지능 시대 질문하는 학교 수업, 울산교육청 수업 사례집 2편 제작",
+      "date": "2026-12-16"
     },
     {
-      "newsId": "seoul-018d515f55ea4cb1",
-      "category": "학생지원·복지",
-      "changeLevel": "routine_operation",
-      "importance": 2,
-      "importanceReason": "기존에 운영하던 생명지킴이 연수 프로그램의 일환으로 학부모 대상 교육을 실시하는 것이다.",
-      "keywords": [
-        "생명지킴이",
-        "학부모연수",
-        "마음건강",
-        "학생위기"
-      ],
-      "summary": "서울시교육청이 학생의 위기 신호를 조기에 포착하고 대응하기 위해 학부모 대상 생명지킴이 연수를 개최한다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "seoul-018d515f55ea4cb1"
-      ],
-      "importanceModelScore": 2,
-      "importanceAdjusted": false,
-      "source": "서울특별시교육청",
-      "title": "아이의“괜찮아”, 그 너머를 읽다... 서울시교육청, 학부모를 생명지킴이로",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "seoul-2e667c8fc89202a3",
-      "category": "안전·시설",
-      "changeLevel": "project_change",
-      "importance": 3,
-      "importanceReason": "기존 비상벨 체계를 경찰서 직통 112 연계 방식으로 개선하여 돌봄교실 안전망을 실질적으로 강화하는 조치이다.",
-      "keywords": [
-        "돌봄교실",
-        "비상벨",
-        "경찰연계",
-        "안전강화"
-      ],
-      "summary": "서울시교육청이 모든 공립 초등학교 돌봄교실에 경찰서와 직접 연결되는 비상벨 설치비를 지원한다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "seoul-2e667c8fc89202a3"
-      ],
-      "importanceModelScore": 3,
-      "importanceAdjusted": false,
-      "source": "서울특별시교육청",
-      "title": "서울시교육청, 모든 공립초 돌봄교실에 ‘경찰 연계 비상벨’설치 지원한다",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "jeonbuk-3569dd85bc55fece",
-      "category": "정책·행정",
-      "changeLevel": "routine_operation",
-      "importance": 2,
-      "importanceReason": "기관의 연례적인 청렴도 평가 결과 발표 및 성과 공유이다.",
-      "keywords": [
-        "종합청렴도",
-        "반부패",
-        "청렴노력도",
-        "전북교육청"
-      ],
-      "summary": "전북특별자치도교육청이 국민권익위원회 주관 2026년도 공공기관 종합청렴도 평가에서 2년 연속 2등급을 달성했다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "jeonbuk-3569dd85bc55fece"
-      ],
-      "importanceModelScore": 2,
-      "importanceAdjusted": false,
-      "source": "전북특별자치도교육청",
-      "title": "종합청렴도 2년 연속 2등급… 청렴 상위권 안착",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "jeonbuk-32670172203d7b61",
-      "category": "지역협력·행사",
-      "changeLevel": "routine_operation",
-      "importance": 2,
-      "importanceReason": "기존 정책의 성과를 점검하고 향후 방향을 논의하기 위해 개최된 포럼으로 통상적인 정책 검토 활동에 해당한다.",
-      "keywords": [
-        "작은학교",
-        "지역소멸",
-        "마을교육공동체",
-        "교육정책포럼"
-      ],
-      "summary": "전북특별자치도교육청은 학령인구 감소와 지역소멸 위기에 대응하여 작은학교와 지역사회의 상생 방안을 모색하는 교육정책 포럼을 개최했다.",
-      "confidence": 0.9,
-      "evidenceIds": [
-        "jeonbuk-32670172203d7b61"
-      ],
-      "importanceModelScore": 2,
-      "importanceAdjusted": false,
-      "source": "전북특별자치도교육청",
-      "title": "작은학교 생존을 넘어 지역의 지속가능성을 묻다",
-      "date": "2026-12-15"
-    },
-    {
-      "newsId": "moe-5f37ebe9e1ff73c1",
+      "newsId": "ulsan-2f437aacf455201b",
       "category": "정책·행정",
       "changeLevel": "system_change",
       "importance": 5,
-      "importanceReason": "지방교육재정교부금법령 개정을 통해 전국 교육청의 보통교부금 산정 및 배분 기준을 직접적으로 변경하는 제도적 변화이다.",
+      "importanceReason": "교육부의 지방교육재정교부금법 시행령 개정은 전국 교육청의 재정 운용 방식과 복지 정책에 직접적인 영향을 미치는 제도적 변화이다.",
       "keywords": [
         "지방교육재정교부금",
-        "보통교부금",
-        "교육재정",
-        "법령개정"
+        "교육복지",
+        "재정감액",
+        "교육자치"
       ],
-      "summary": "교육부는 지방교육재정의 효율성과 책무성을 강화하기 위해 보통교부금 산정 및 배분 기준을 정비한 지방교육재정교부금법 시행령 및 시행규칙을 개정·공포했다.",
+      "summary": "울산교육청은 현금성 교육복지 지출이 많은 교육청의 교부금을 감액하는 교육부의 지방교육재정교부금법 시행령 개정에 대해 우려를 표명했다.",
       "confidence": 0.95,
       "evidenceIds": [
-        "moe-5f37ebe9e1ff73c1"
+        "ulsan-2f437aacf455201b"
       ],
       "importanceModelScore": 5,
       "importanceAdjusted": false,
+      "source": "울산광역시교육청",
+      "title": "[지방교육재정교부금법 시행령 개정에 대한 입장문] 보편적 교육복지의 후퇴를 우려한다",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "daejeon-040f8ad703464b29",
+      "category": "진로·직업교육",
+      "changeLevel": "project_change",
+      "importance": 3,
+      "importanceReason": "지자체와 협력하여 지역 정주 인재를 양성하는 사업으로, 직업교육 혁신지구 사업으로의 연계 등 사업 방식의 구체화가 이루어지고 있다.",
+      "keywords": [
+        "대전희망인재",
+        "직업계고",
+        "지역정주",
+        "교육발전특구"
+      ],
+      "summary": "대전시교육청은 직업계고 학생 70명을 대전희망인재로 선정하고 지역 기업 취업 및 정주를 지원하는 사업을 추진한다.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "daejeon-040f8ad703464b29"
+      ],
+      "importanceModelScore": 3,
+      "importanceAdjusted": false,
+      "source": "대전광역시교육청",
+      "title": "대전시교육청, 2026년 대전희망인재 70명 선정(과학직업정보과)",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "daejeon-1ff4227552256f09",
+      "category": "정책·행정",
+      "changeLevel": "routine_operation",
+      "importance": 2,
+      "importanceReason": "지방교육재정 분석 평가 결과에 따른 우수 교육청 선정 및 인센티브 확보는 매년 실시되는 통상적인 재정 관리 절차이다.",
+      "keywords": [
+        "지방교육재정",
+        "성과평가",
+        "특별교부금",
+        "재정운용"
+      ],
+      "summary": "대전시교육청은 교육부의 2026년 지방교육재정 분석 평가에서 최우수 교육청으로 선정되어 특별교부금 20억 원을 확보했다.",
+      "confidence": 0.95,
+      "evidenceIds": [
+        "daejeon-1ff4227552256f09"
+      ],
+      "importanceModelScore": 2,
+      "importanceAdjusted": false,
+      "source": "대전광역시교육청",
+      "title": "대전시교육청, 지방교육재정 운용 성과평가‘최우수 교육청’(기획예산과)",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "daegu-dd7b66cb80e3f832",
+      "category": "교육과정·수업",
+      "changeLevel": "routine_operation",
+      "importance": 2,
+      "importanceReason": "교사의 수업 역량 강화를 위한 보조 자료집 개발 및 보급은 통상적인 교육 지원 사업에 해당한다.",
+      "keywords": [
+        "질문자료집",
+        "수업혁신",
+        "AI시대",
+        "교사성장"
+      ],
+      "summary": "대구시교육청이 AI 시대 교사의 질문 역량 강화와 학생의 탐구 활동을 돕기 위한 수업 질문 자료집 2종을 개발하여 초등학교에 보급한다.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "daegu-dd7b66cb80e3f832"
+      ],
+      "importanceModelScore": 2,
+      "importanceAdjusted": false,
+      "source": "대구광역시교육청",
+      "title": "대구시교육청, 교사 성찰과 학생 탐구 돕는 질문자료집 개발·보급",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "busan-d3e6d06223ff7b91",
+      "category": "디지털·AI",
+      "changeLevel": "project_change",
+      "importance": 3,
+      "importanceReason": "AI 교육 선도학교 및 중점학교 운영을 확대하여 학교 현장의 AI 보편교육 체계를 강화하는 사업이다.",
+      "keywords": [
+        "AI교육",
+        "디지털소양",
+        "선도학교",
+        "디지털튜터"
+      ],
+      "summary": "부산광역시교육청이 내년부터 AI 교육 선도학교와 중점학교를 운영하고 디지털 튜터를 지원하는 등 모든 학생을 위한 AI 보편교육을 추진한다.",
+      "confidence": 0.95,
+      "evidenceIds": [
+        "busan-d3e6d06223ff7b91"
+      ],
+      "importanceModelScore": 3,
+      "importanceAdjusted": false,
+      "source": "부산광역시교육청",
+      "title": "모든 학생이 AI를 배우는 학교, 부산교육청이 앞장선다",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "gyeonggi-238487f7c2a14bb8",
+      "category": "정책·행정",
+      "changeLevel": "policy_change",
+      "importance": 4,
+      "importanceReason": "조례 개정에 따른 대규모 조직개편으로 교육청의 행정 체계와 지원 방식이 근본적으로 변화한다.",
+      "keywords": [
+        "조직개편",
+        "경기교육",
+        "교권보호국",
+        "책임행정"
+      ],
+      "summary": "경기도교육청이 기능 중심에서 지역 중심의 현장 밀착형 지원체계로 전환하기 위해 2027년 3월 자 조직개편을 단행한다.",
+      "confidence": 0.95,
+      "evidenceIds": [
+        "gyeonggi-238487f7c2a14bb8"
+      ],
+      "importanceModelScore": 4,
+      "importanceAdjusted": false,
+      "source": "경기도교육청",
+      "title": "‘경기교육 대전환, 크게 제대로!’ 경기도교육청, 내년 3월 조직개편 본격화",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "seoul-3def6f1171f9f5eb",
+      "category": "학생지원·복지",
+      "changeLevel": "project_change",
+      "importance": 3,
+      "importanceReason": "외국인 아동의 취학 사각지대를 해소하기 위해 교육청과 지자체가 협력 체계를 구축한 의미 있는 개선 사례이다.",
+      "keywords": [
+        "취학안내",
+        "외국인아동",
+        "다국어지원",
+        "교육복지"
+      ],
+      "summary": "서울시교육청과 서울시가 협력하여 서울 거주 외국인 아동에게 32개 언어로 초등학교 입학 정보를 제공하고 취학을 지원한다.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "seoul-3def6f1171f9f5eb"
+      ],
+      "importanceModelScore": 3,
+      "importanceAdjusted": false,
+      "source": "서울특별시교육청",
+      "title": "서울시교육청·서울시, 초등학교 입학 정보 32개 언어로 안내한다",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "jeonbuk-67a97fb7f4992ac0",
+      "category": "교원·인사",
+      "changeLevel": "policy_change",
+      "importance": 4,
+      "importanceReason": "교육활동 침해에 대한 구상권 행사를 공식화하여 교권 보호의 실질적 책임을 강화하는 제도적 변화이다.",
+      "keywords": [
+        "교권보호",
+        "구상권",
+        "교육활동침해",
+        "피해교원지원"
+      ],
+      "summary": "전북특별자치도교육청이 교육활동 침해 피해 교원의 보호조치 비용을 교육청이 선부담한 뒤 가해 학생 측에 구상권을 행사하는 제도를 본격 추진한다.",
+      "confidence": 0.95,
+      "evidenceIds": [
+        "jeonbuk-67a97fb7f4992ac0"
+      ],
+      "importanceModelScore": 4,
+      "importanceAdjusted": false,
+      "source": "전북특별자치도교육청",
+      "title": "교권침해 보호조치 비용 구상권 행사 추진",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "moe-a1007c3c8f4d8927",
+      "category": "정책·행정",
+      "changeLevel": "project_change",
+      "importance": 3,
+      "importanceReason": "전국 단위의 상설 학생자치 공론장을 마련하여 학생의 정책 참여 체계를 공식화한 사업이다.",
+      "keywords": [
+        "학생참여",
+        "교육정책",
+        "학생자치",
+        "토론회"
+      ],
+      "summary": "교육부가 학생이 교육정책을 직접 제안하고 논의하는 전국 단위의 상설 학생자치 공론장인 '전국학생참여토론회'를 개최한다.",
+      "confidence": 0.9,
+      "evidenceIds": [
+        "moe-a1007c3c8f4d8927"
+      ],
+      "importanceModelScore": 3,
+      "importanceAdjusted": false,
       "source": "교육부",
-      "title": "「지방교육재정교부금법 시행령 및 시행규칙」 일부개정령 공포",
-      "date": "2026-12-15"
+      "title": "학생의 목소리로 교육정책을 함께 만들어 간다",
+      "date": "2026-12-16"
+    },
+    {
+      "newsId": "moe-c87ac3e1fee4c363",
+      "category": "디지털·AI",
+      "changeLevel": "policy_change",
+      "importance": 4,
+      "importanceReason": "교육 분야의 인공지능 활용에 대한 국가적 윤리 기준을 개정하여 교육 현장의 AI 도입 방향성을 제시하는 정책적 변화이다.",
+      "keywords": [
+        "인공지능",
+        "AI윤리원칙",
+        "디지털교육",
+        "교육정책"
+      ],
+      "summary": "교육부는 인공지능 기술의 교육적 활용 확대에 대응하여 교육의 본질과 가치를 보전하기 위한 '교육분야 인공지능 윤리원칙' 개정안 시안을 발표하였다.",
+      "confidence": 0.95,
+      "evidenceIds": [
+        "moe-c87ac3e1fee4c363"
+      ],
+      "importanceModelScore": 4,
+      "importanceAdjusted": false,
+      "source": "교육부",
+      "title": "‘교육분야 인공지능 윤리원칙’ 개정안 시안 발표",
+      "date": "2026-12-16"
     }
   ],
   "validation": {
@@ -3095,19 +2907,19 @@
     {
       "step": "filter_relevance",
       "status": "success",
-      "startedAt": "2026-12-15T21:07:00+00:00",
-      "durationMs": 40936
+      "startedAt": "2026-12-16T21:07:08+00:00",
+      "durationMs": 36228
     },
     {
       "step": "classify",
       "status": "success",
-      "startedAt": "2026-12-15T21:07:41+00:00",
-      "durationMs": 19630
+      "startedAt": "2026-12-16T21:07:44+00:00",
+      "durationMs": 13961
     },
     {
       "step": "validate_selection",
       "status": "success",
-      "startedAt": "2026-12-15T21:08:01+00:00",
+      "startedAt": "2026-12-16T21:07:58+00:00",
       "durationMs": 0
     }
   ]
