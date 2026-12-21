@@ -1,6 +1,6 @@
 {
   "factModel": "google/gemini-3.1-flash-lite",
-  "analysisModel": "google/gemini-3.5-flash",
+  "analysisModel": "google/gemini-3.8-flash",
   "verifierModel": "google/gemini-3.1-flash-lite",
   "batchSize": 4,
   "maxBodyChars": 6000,
@@ -34,6 +34,14 @@
     "google/gemini-3.5-flash": {
       "input": 1.5,
       "output": 9.0
+    },
+    "gemini-3.8-flash": {
+      "input": 0.825,
+      "output": 4.125
+    },
+    "google/gemini-3.8-flash": {
+      "input": 0.825,
+      "output": 4.125
     }
   },
   "provider": "openrouter"
