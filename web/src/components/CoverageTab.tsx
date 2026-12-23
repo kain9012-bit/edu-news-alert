@@ -37,10 +37,11 @@ function ReleaseRow({ item }: { item: CoverageItem }) {
   const covered = item.articleCount > 0;
   return (
     <li className="border-b border-slate-100 last:border-0">
+      <div className="flex items-start">
       <button
         type="button"
         onClick={() => covered && setOpen((v) => !v)}
-        className={`w-full text-left px-4 py-3 flex items-start gap-3 ${
+        className={`min-w-0 flex-1 text-left pl-4 pr-2 py-3 flex items-start gap-3 ${
           covered ? "hover:bg-slate-50 cursor-pointer" : "cursor-default"
         }`}
         aria-expanded={open}
@@ -71,6 +72,19 @@ function ReleaseRow({ item }: { item: CoverageItem }) {
           {covered ? `게재 ${item.articleCount}` : "확인 안 됨"}
         </span>
       </button>
+      {item.url && (
+        <a
+          href={item.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          title="보도자료 원문 보기"
+          aria-label="보도자료 원문 보기"
+          className="shrink-0 mt-2.5 mr-3 p-1 rounded text-slate-400 hover:text-blue-700 hover:bg-blue-50"
+        >
+          <ExternalLink className="w-4 h-4" />
+        </a>
+      )}
+      </div>
 
       {open && covered && (
         <ul className="mb-3 ml-11 mr-4 pl-4 border-l-2 border-slate-100 space-y-1.5">
