@@ -3,6 +3,7 @@ import { ExternalLink, Search } from "lucide-react";
 import type { NewsItem } from "../types";
 import { dateLabel, fetchNews, fetchNewsIndex, fetchReportIndex, fetchSelectedIds } from "../lib/data";
 import { DateRange } from "./DateRange";
+import { PageHead, StatStrip } from "./PageHead";
 
 interface Row {
   id: string;
@@ -168,29 +169,19 @@ export function ArchiveTab() {
 
   return (
     <div>
-      <div className="mb-4">
-        <h1 className="text-2xl font-bold text-slate-900">전국 보도자료</h1>
-        <p className="text-slate-500 text-sm mt-1">
-          교육부와 전국 시도교육청 본청 보도자료 전체 수집분입니다. 교육동향으로 선정된 자료는 <b className="text-green-700">선정</b>으로 표시됩니다.
-        </p>
-      </div>
+      <PageHead section="전국 보도자료" title="전국 보도자료">
+        교육부와 전국 시도교육청 본청 보도자료 전체 수집분입니다. 교육동향으로 선정된 자료는 <b className="text-green-700">선정</b>으로 표시됩니다.
+      </PageHead>
 
-      <div className="grid grid-cols-3 gap-2 sm:gap-3 mb-5">
-        <div className="bg-slate-50 rounded-lg p-3">
-          <p className="text-xs text-slate-500">수집 기간</p>
-          <p className="text-lg sm:text-xl font-bold text-slate-900">{dates.length}일</p>
-        </div>
-        <div className="bg-slate-50 rounded-lg p-3">
-          <p className="text-xs text-slate-500">전체 수집</p>
-          <p className="text-lg sm:text-xl font-bold text-slate-900">{rows.length}건</p>
-        </div>
-        <div className="bg-slate-50 rounded-lg p-3">
-          <p className="text-xs text-slate-500">교육동향 선정</p>
-          <p className="text-lg sm:text-xl font-bold text-blue-700">{selectedCount}건</p>
-        </div>
-      </div>
+      <StatStrip
+        items={[
+          { label: "수집 기간", value: `${dates.length}일` },
+          { label: "전체 수집", value: `${rows.length.toLocaleString("ko-KR")}건` },
+          { label: "교육동향 선정", value: `${selectedCount.toLocaleString("ko-KR")}건`, accent: true },
+        ]}
+      />
 
-      <div className="bg-white border border-slate-200 rounded-xl p-3 sm:p-4 flex flex-wrap items-end gap-3 mb-5">
+      <div className="bg-head border border-line rounded-lg p-3 sm:p-4 flex flex-wrap items-end gap-3 mb-6">
         <DateRange
           from={range.from}
           to={range.to}
@@ -216,7 +207,7 @@ export function ArchiveTab() {
               onChange={(e) => setQ(e.target.value)}
               type="search"
               placeholder="예: 인공지능, 기초학력"
-              className="w-full h-10 border border-slate-200 rounded-lg pl-9 pr-3 text-sm"
+              className="w-full h-10 border border-slate-200 rounded-lg pl-9 pr-3 text-sm bg-white"
             />
           </span>
         </label>
@@ -235,10 +226,10 @@ export function ArchiveTab() {
           {shownGroups.map((g) => {
             return (
               <section key={g.date}>
-                <h2 className="text-sm font-bold text-blue-700 border-b-2 border-blue-100 pb-1.5 mb-2">
+                <h2 className="text-sm font-bold text-blue-700 border-b-2 border-rule pb-1.5 mb-2">
                   {dateLabel(g.date)} · {g.total}건, 선정 {g.sel}건
                 </h2>
-                <ul className="bg-white border border-slate-200 rounded-xl overflow-hidden divide-y divide-slate-50">
+                <ul className="bg-white border border-line rounded-lg overflow-hidden divide-y divide-slate-50">
                   {g.items.map((it) => {
                     const isSel = selected.has(it.id);
                     return (
@@ -250,7 +241,7 @@ export function ArchiveTab() {
                           {it.source}
                         </span>
                         <span
-                          className={`order-2 ml-auto sm:order-3 sm:ml-0 shrink-0 text-xs font-bold px-2 py-0.5 rounded-full ${
+                          className={`order-2 ml-auto sm:order-3 sm:ml-0 shrink-0 text-xs font-bold px-1.5 py-0.5 rounded ${
                             isSel ? "bg-green-50 text-green-700" : "bg-slate-100 text-slate-400"
                           }`}
                         >

@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { ChevronDown, ChevronRight, ExternalLink } from "lucide-react";
 import type { ReportIndexEntry } from "../types";
 import { DATA_BASE, fetchReportIndex, weekday } from "../lib/data";
+import { PageHead } from "./PageHead";
 
 // 지난 호가 계속 쌓여 목록이 끝없이 길어지므로,
 // 맨 위에 가장 최근 호를 크게 두고 그 아래는 달별로 접어 둔다(가장 최근 달만 펼침).
@@ -61,29 +62,31 @@ export function ReportsTab() {
 
   return (
     <div>
-      <div className="mb-5">
-        <h1 className="text-2xl font-bold text-slate-900">오늘의 교육동향 · 지난 호</h1>
-        <p className="text-slate-500 text-sm mt-1">
-          날짜를 선택하면 그날 발행된 보고서가 새 탭으로 열립니다. 총 {index.length}회 발행.
-        </p>
-      </div>
+      <PageHead section="지난 호" title="오늘의 교육동향">
+        날짜를 선택하면 그날 발행된 보고서가 새 탭으로 열립니다. 지금까지 {index.length}회 발행했습니다.
+      </PageHead>
 
       <a
         href={reportUrl(latest.date)}
         target="_blank"
         rel="noopener noreferrer"
-        className="block mb-6 rounded-xl border-2 border-blue-200 bg-blue-50/60 px-5 py-5 hover:bg-blue-50 hover:border-blue-300 transition-colors"
+        className="group block mb-8 rounded-lg bg-navy-800 text-white px-5 sm:px-8 py-6 hover:bg-navy-700 transition-colors"
       >
-        <span className="block text-xs font-bold text-blue-700 mb-1">가장 최근 호</span>
-        <span className="flex flex-wrap items-center gap-x-4 gap-y-1">
-          <span className="text-blue-800 font-bold text-xl sm:text-2xl whitespace-nowrap">
-            {latest.date}
-            <span className="text-slate-400 text-base font-semibold"> ({weekday(latest.date)})</span>
+        <span className="block text-sm text-white/70">가장 최근 호</span>
+        <span className="mt-1 flex flex-wrap items-end gap-x-5 gap-y-2">
+          <span className="font-display text-2xl sm:text-3xl whitespace-nowrap">
+            {Number(latest.date.slice(5, 7))}월 <span className="text-point">{Number(latest.date.slice(8, 10))}일</span>
+            <span className="text-white/60 text-lg"> ({weekday(latest.date)})</span>
           </span>
-          <span className="flex-1">
-            <Counts r={latest} />
+          <span className="text-sm text-white/80 pb-1">
+            교육동향 <b className="text-white">{latest.trendCount}</b>건
+            {latest.ownOfficeCount ? (
+              <>
+                {" · "}전북 <b className="text-white">{latest.ownOfficeCount}</b>건
+              </>
+            ) : null}
           </span>
-          <span className="inline-flex items-center gap-1 text-sm font-bold text-blue-700 whitespace-nowrap">
+          <span className="sm:ml-auto inline-flex items-center gap-1.5 rounded bg-point text-navy-900 px-3 py-1.5 text-sm font-bold whitespace-nowrap">
             보고서 보기 <ExternalLink className="w-4 h-4" />
           </span>
         </span>
@@ -94,12 +97,12 @@ export function ReportsTab() {
           const isOpen = open.has(key);
           const [y, m] = key.split("-");
           return (
-            <section key={key} className="bg-white rounded-xl border border-slate-200 overflow-hidden">
+            <section key={key} className="bg-white border-t-2 border-navy-800 border-x border-b border-x-line border-b-line">
               <button
                 type="button"
                 onClick={() => toggle(key)}
                 aria-expanded={isOpen}
-                className="w-full flex items-center gap-2 px-4 sm:px-5 py-3 text-left hover:bg-slate-50 transition-colors"
+                className="w-full flex items-center gap-2 px-4 sm:px-5 py-3 text-left bg-head hover:bg-blue-100/60 transition-colors"
               >
                 {isOpen ? (
                   <ChevronDown className="w-4 h-4 text-slate-400" />
@@ -112,7 +115,7 @@ export function ReportsTab() {
                 <span className="text-sm text-slate-400">· {rows.length}회</span>
               </button>
               {isOpen && (
-                <ul className="border-t border-slate-100 divide-y divide-slate-100">
+                <ul className="border-t border-line divide-y divide-line">
                   {rows.map((r) => (
                     <li key={r.date}>
                       <a

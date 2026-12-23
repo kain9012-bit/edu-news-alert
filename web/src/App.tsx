@@ -29,14 +29,14 @@ export default function App() {
   }, [activeTab]);
 
   return (
-    <div className="min-h-screen bg-white text-slate-800 font-sans antialiased flex flex-col selection:bg-blue-600 selection:text-white">
+    <div className="min-h-screen bg-white text-[#383c50] font-sans antialiased flex flex-col selection:bg-navy-800 selection:text-white">
       <a href="#container" className="krds-skip">
         본문 바로가기
       </a>
 
       <Header activeTab={activeTab} setActiveTab={setActiveTab} />
 
-      <main id="container" className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+      <main id="container" className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-12">
         {activeTab === "reports" ? (
           <ReportsTab />
         ) : activeTab === "archive" ? (
@@ -46,8 +46,9 @@ export default function App() {
         )}
       </main>
 
-      <footer className="border-t border-slate-200 bg-slate-50">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 text-xs text-slate-500 leading-relaxed">
+      <footer className="bg-navy-900">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-7 text-xs text-white/60 leading-relaxed">
+          <p className="mb-2 text-sm font-semibold text-white/90">오늘의 교육동향 · 전북특별자치도교육청 정책기획과 빅데이터팀</p>
           <p>이 문서는 공개 보도자료를 AI로 요약·분석한 내부 검토 자료입니다. 적용 검토안은 확정된 정책이나 업무 지시가 아닙니다.</p>
           <p className="mt-1">보도자료 제목과 원문 링크의 저작권은 각 기관에 있습니다.</p>
         </div>
@@ -57,7 +58,7 @@ export default function App() {
         type="button"
         onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
         aria-label="맨 위로"
-        className="fixed bottom-5 right-5 w-11 h-11 rounded-full bg-slate-900 text-white flex items-center justify-center shadow-lg hover:bg-slate-700 transition-colors"
+        className="fixed bottom-5 right-5 w-11 h-11 rounded-full bg-navy-800 text-white flex items-center justify-center shadow-md hover:bg-navy-700 transition-colors"
       >
         <ArrowUp className="w-5 h-5" />
       </button>

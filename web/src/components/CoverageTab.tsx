@@ -3,6 +3,7 @@ import { ChevronDown, ChevronRight, ExternalLink, FileText, Search } from "lucid
 import type { Coverage, CoverageItem } from "../types";
 import { fetchCoverage } from "../lib/data";
 import { DateRange } from "./DateRange";
+import { PageHead, StatStrip } from "./PageHead";
 
 // 도교육청 본청 부서가 아닌 곳(학교·교육지원청·직속기관 등)은 부서별 집계에서 '기타'로 묶는다.
 const NON_OFFICE_DEPT = /(학교|유치원|교육지원청|도서관|교육원|연구원|연구정보원|수련원|교육문화관|과학관)$/;
@@ -21,82 +22,61 @@ function deptGroup(name?: string | null): string {
 // 도넛 그래프 반지름 46 기준 원둘레.
 const DONUT_CIRC = 2 * Math.PI * 46;
 
-function Stat({ label, value, accent }: { label: string; value: string; accent?: boolean }) {
-  return (
-    <div className="bg-slate-50 rounded-lg p-3">
-      <p className="text-xs text-slate-500 break-keep">{label}</p>
-      <p className={`text-lg sm:text-xl font-bold ${accent ? "text-blue-700" : "text-slate-900"}`}>
-        {value}
-      </p>
-    </div>
-  );
-}
-
 function ReleaseRow({ item }: { item: CoverageItem }) {
   const [open, setOpen] = useState(false);
   const covered = item.articleCount > 0;
   return (
-    <li className="border-b border-slate-100 last:border-0">
-      <div className="flex items-start">
-      <button
-        type="button"
-        onClick={() => covered && setOpen((v) => !v)}
-        className={`min-w-0 flex-1 text-left pl-4 pr-2 py-3 flex items-start gap-3 ${
-          covered ? "hover:bg-slate-50 cursor-pointer" : "cursor-default"
-        }`}
-        aria-expanded={open}
-      >
+    <li className="border-b border-line last:border-0">
+      <div className={`flex items-start gap-2 sm:gap-3 pl-3 sm:pl-4 pr-3 sm:pr-4 py-3 ${covered ? "hover:bg-slate-50" : ""}`}>
         <span className="shrink-0 mt-0.5 w-4 text-slate-400">
           {covered ? (
             open ? <ChevronDown className="w-4 h-4" /> : <ChevronRight className="w-4 h-4" />
           ) : null}
         </span>
-
-        <span className="min-w-0 flex-1">
-          <span className="block text-slate-800 break-keep">{item.title}</span>
-          <span className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-500">
+        <div className="min-w-0 flex-1">
+          {/* 제목은 한 줄을 다 쓰고, 날짜·부서·게재 수·게시글 버튼은 제목 아래 한 줄에 둔다. */}
+          <button
+            type="button"
+            onClick={() => covered && setOpen((v) => !v)}
+            className={`block w-full text-left text-slate-800 break-keep ${covered ? "cursor-pointer" : "cursor-default"}`}
+            aria-expanded={open}
+          >
+            {item.title}
+          </button>
+          <div className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1.5 text-xs text-slate-500">
             <span className="whitespace-nowrap">{item.date}</span>
             {item.department && (
               <span className="px-1.5 py-0.5 rounded bg-blue-50 text-blue-700 font-bold whitespace-nowrap">
                 {item.department}
               </span>
             )}
-            {/* 모바일에선 제목 폭을 넓히려고 게재 표시를 아래 줄로 내린다. */}
-            <span
-              className={`sm:hidden font-bold px-2 py-0.5 rounded-full whitespace-nowrap ${
-                covered ? "bg-green-50 text-green-700" : "bg-slate-100 text-slate-400"
+            <button
+              type="button"
+              onClick={() => covered && setOpen((v) => !v)}
+              className={`font-bold px-1.5 py-0.5 rounded whitespace-nowrap ${
+                covered ? "bg-green-50 text-green-700 cursor-pointer" : "bg-slate-100 text-slate-400 cursor-default"
               }`}
             >
               {covered ? `게재 ${item.articleCount}` : "확인 안 됨"}
-            </span>
-          </span>
-        </span>
-
-        <span
-          className={`hidden sm:inline shrink-0 text-xs font-bold px-2 py-0.5 rounded-full whitespace-nowrap ${
-            covered ? "bg-green-50 text-green-700" : "bg-slate-100 text-slate-400"
-          }`}
-        >
-          {covered ? `게재 ${item.articleCount}` : "확인 안 됨"}
-        </span>
-      </button>
-      {item.url && (
-        <a
-          href={item.url}
-          target="_blank"
-          rel="noopener noreferrer"
-          title="교육청 누리집의 보도자료 게시글로 이동"
-          className="shrink-0 mt-2.5 mr-3 inline-flex items-center gap-1 px-2 py-0.5 rounded-md border border-blue-200 bg-white text-xs font-bold text-blue-700 whitespace-nowrap hover:bg-blue-50 hover:border-blue-300"
-        >
-          <FileText className="w-3.5 h-3.5" aria-hidden />
-          <span className="hidden sm:inline">게시글 바로가기</span>
-          <span className="sm:hidden">게시글</span>
-        </a>
-      )}
+            </button>
+            {item.url && (
+              <a
+                href={item.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                title="교육청 누리집의 보도자료 게시글로 이동"
+                className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded border border-blue-200 bg-white font-bold text-blue-700 whitespace-nowrap hover:bg-blue-50 hover:border-blue-300"
+              >
+                <FileText className="w-3.5 h-3.5" aria-hidden />
+                게시글 바로가기
+              </a>
+            )}
+          </div>
+        </div>
       </div>
 
       {open && covered && (
-        <ul className="mb-3 ml-11 mr-4 pl-4 border-l-2 border-slate-100 space-y-1.5">
+        <ul className="mb-3 ml-8 sm:ml-11 mr-3 sm:mr-4 pl-3 sm:pl-4 border-l-2 border-line space-y-2 sm:space-y-1.5">
           {item.articles.map((a, i) => (
             <li key={`${a.url}-${i}`} className="text-sm flex flex-wrap items-baseline gap-x-2">
               <span className="font-bold text-slate-500 whitespace-nowrap">{a.publisher}</span>
@@ -127,6 +107,7 @@ export function CoverageTab() {
   const [range, setRange] = useState({ from: "", to: "" });
   const [dept, setDept] = useState("all");
   const [uncoveredOnly, setUncoveredOnly] = useState(false);
+  const [filtersOpen, setFiltersOpen] = useState(false);
   const [statsOpen, setStatsOpen] = useState(false);
 
   useEffect(() => {
@@ -228,12 +209,16 @@ export function CoverageTab() {
     return out;
   }, [filtered]);
   const dailyMax = Math.max(1, ...dailyStats.map((d) => d.count));
+  // 기간이 길면 월요일 눈금이 빽빽해 글자가 겹친다(특히 모바일). 두 달이 넘으면 매월 1일만 표시하고 점은 생략한다.
+  const dense = dailyStats.length > 60;
+  const isTick = (d: { key: string; monday: boolean }) => (dense ? d.key.endsWith("-01") : d.monday);
+  const tickLabel = (d: { key: string; label: string }) => (dense ? `${Number(d.key.slice(5, 7))}월` : d.label);
 
   // 부서별 보도자료 수 도넛. 부서를 빼거나 묶지 않고 모두 보여 주고,
   // 본청 밖(학교·교육지원청 등) '기타'와 '미확인'만 맨 뒤에 둔다.
   const donutData = useMemo(() => {
     const palette = [
-      "#256ef4", "#0b50d0", "#4c87f6", "#228738", "#9e6a00",
+      "#2259c8", "#0b50d0", "#4c87f6", "#228738", "#9e6a00",
       "#d95f5f", "#7a5fd9", "#2a9d8f", "#b1518e", "#e07b39",
       "#3f8f5f", "#c2a100", "#5a6fd6", "#c4466b", "#1f7a8c",
       "#8c5a3c", "#6b8e23", "#a05ec4", "#d17a9e", "#4a6378",
@@ -272,23 +257,38 @@ export function CoverageTab() {
     articles: filtered.reduce((sum, it) => sum + it.articleCount, 0),
   };
   const rate = shown.releases ? Math.round((shown.covered / shown.releases) * 100) : 0;
+  const activeFilters =
+    (range.from || range.to ? 1 : 0) + (dept !== "all" ? 1 : 0) + (uncoveredOnly ? 1 : 0);
 
   return (
     <div>
-      <div className="mb-4">
-        <h1 className="text-2xl font-bold text-slate-900">전북 언론 게재현황</h1>
-        <p className="text-slate-500 text-sm mt-1 break-keep">
-          전북교육청 보도자료를 어느 언론사가 기사로 다뤘는지 모아봅니다. 제목을 누르면 기사 목록이 열립니다.
-        </p>
-      </div>
+      <PageHead section="전북 언론 게재현황" title="전북 언론 게재현황">
+        전북교육청 보도자료를 어느 언론사가 기사로 다뤘는지 모아봅니다. 제목을 누르면 기사 목록이 열립니다.
+      </PageHead>
 
-      <div className="grid grid-cols-3 gap-2 sm:gap-3 mb-5">
-        <Stat label="보도자료" value={`${shown.releases}건`} />
-        <Stat label="게재율" value={`${rate}%`} accent />
-        <Stat label="게재 기사" value={`${shown.articles}건`} />
-      </div>
+      <StatStrip
+        items={[
+          { label: "보도자료", value: `${shown.releases.toLocaleString("ko-KR")}건` },
+          { label: "게재율", value: `${rate}%`, accent: true },
+          { label: "게재 기사", value: `${shown.articles.toLocaleString("ko-KR")}건` },
+        ]}
+      />
 
-      <div className="bg-white border border-slate-200 rounded-xl p-3 sm:p-4 flex flex-wrap items-end gap-3 mb-5">
+      <div className="bg-head border border-line rounded-lg p-3 sm:p-4 flex flex-wrap items-end gap-3 mb-6">
+        {/* 모바일: 검색창만 먼저 보이고, 기간·부서·체크는 '조건' 버튼으로 펼친다. PC는 한 줄에 모두 보인다. */}
+        <button
+          type="button"
+          onClick={() => setFiltersOpen((v) => !v)}
+          aria-expanded={filtersOpen}
+          className="sm:hidden order-2 w-full flex items-center justify-between h-10 px-3 rounded-lg border border-line bg-white text-sm text-slate-700"
+        >
+          <span>
+            기간·부서 조건
+            {activeFilters ? <b className="ml-1.5 text-blue-600">{activeFilters}개 적용</b> : null}
+          </span>
+          {filtersOpen ? <ChevronDown className="w-4 h-4 text-slate-400" /> : <ChevronRight className="w-4 h-4 text-slate-400" />}
+        </button>
+        <div className={`${filtersOpen ? "flex" : "hidden"} order-3 w-full flex-col gap-3 sm:contents`}>
         <DateRange from={range.from} to={range.to} min={bounds.min} max={bounds.max} onChange={setRange} />
         <label className="flex flex-col gap-1 flex-1 min-w-0 sm:flex-none">
           <span className="text-xs font-bold text-slate-500">부서</span>
@@ -303,20 +303,7 @@ export function CoverageTab() {
             ))}
           </select>
         </label>
-        <label className="flex flex-col gap-1 w-full sm:w-auto sm:flex-1 sm:min-w-[180px]">
-          <span className="text-xs font-bold text-slate-500">검색</span>
-          <span className="relative">
-            <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
-            <input
-              value={q}
-              onChange={(e) => setQ(e.target.value)}
-              type="search"
-              placeholder="보도자료 제목, 기사 제목, 언론사"
-              className="w-full h-10 border border-slate-200 rounded-lg pl-9 pr-3 text-sm"
-            />
-          </span>
-        </label>
-        <label className="inline-flex items-center gap-2 h-10 text-sm text-slate-700 whitespace-nowrap w-full sm:w-auto">
+        <label className="inline-flex items-center gap-2 h-10 text-sm text-slate-700 whitespace-nowrap w-full sm:w-auto sm:order-last">
           <input
             type="checkbox"
             checked={uncoveredOnly}
@@ -325,6 +312,20 @@ export function CoverageTab() {
           />
           확인 안 된 자료만
         </label>
+        </div>
+        <label className="order-1 sm:order-none flex flex-col gap-1 w-full sm:w-auto sm:flex-1 sm:min-w-[180px]">
+          <span className="text-xs font-bold text-slate-500">검색</span>
+          <span className="relative">
+            <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
+            <input
+              value={q}
+              onChange={(e) => setQ(e.target.value)}
+              type="search"
+              placeholder="보도자료 제목, 기사 제목, 언론사"
+              className="w-full h-10 border border-slate-200 rounded-lg pl-9 pr-3 text-sm bg-white"
+            />
+          </span>
+        </label>
       </div>
 
       <div className="mb-5">
@@ -332,7 +333,7 @@ export function CoverageTab() {
           type="button"
           onClick={() => setStatsOpen((v) => !v)}
           aria-expanded={statsOpen}
-          className="w-full flex items-center gap-2 px-4 py-3 bg-white border border-slate-200 rounded-xl text-left hover:bg-slate-50 transition-colors"
+          className="w-full flex items-center gap-2 px-4 py-3 bg-white border border-line rounded-lg text-left hover:bg-slate-50 transition-colors"
         >
           {statsOpen ? (
             <ChevronDown className="w-4 h-4 text-slate-400 shrink-0" />
@@ -347,8 +348,8 @@ export function CoverageTab() {
         {statsOpen && (
           <div className="mt-3">
             <div className="grid gap-4 sm:grid-cols-2">
-        <section className="bg-white border border-slate-200 rounded-xl p-4 flex flex-col">
-          <h2 className="text-sm font-bold text-blue-700 border-b-2 border-blue-100 pb-1.5 mb-3">
+        <section className="bg-white border border-line rounded-lg p-4 flex flex-col">
+          <h2 className="text-sm font-bold text-blue-700 border-b-2 border-rule pb-1.5 mb-3">
             일별 보도자료 수 추이
           </h2>
           {dailyStats.length ? (
@@ -362,7 +363,7 @@ export function CoverageTab() {
                   aria-hidden
                 >
                   {dailyStats.map((d, i) =>
-                    d.monday ? (
+                    isTick(d) ? (
                       <line
                         key={`g-${d.key}`}
                         x1={(i / Math.max(1, dailyStats.length - 1)) * 100}
@@ -373,7 +374,7 @@ export function CoverageTab() {
                     ) : null
                   )}
                   <polygon
-                    fill="#256ef4" opacity="0.08" stroke="none"
+                    fill="#2259c8" opacity="0.08" stroke="none"
                     points={`0,100 ${dailyStats
                       .map((d, i) =>
                         `${(i / Math.max(1, dailyStats.length - 1)) * 100},${100 - (d.count / dailyMax) * 92}`
@@ -381,7 +382,7 @@ export function CoverageTab() {
                       .join(" ")} 100,100`}
                   />
                   <polyline
-                    fill="none" stroke="#256ef4" strokeWidth="2"
+                    fill="none" stroke="#2259c8" strokeWidth="2"
                     strokeLinejoin="round" strokeLinecap="round" vectorEffect="non-scaling-stroke"
                     points={dailyStats
                       .map((d, i) =>
@@ -393,7 +394,7 @@ export function CoverageTab() {
                 </svg>
                 {/* 점(HTML이라 비율 왜곡 없음) + 날짜·건수 툴팁 */}
                 {dailyStats.map((d, i) =>
-                  d.count ? (
+                  d.count && !dense ? (
                     <span
                       key={`p-${d.key}`}
                       title={`${d.key} · ${d.count}건`}
@@ -424,13 +425,13 @@ export function CoverageTab() {
               {/* 날짜 라벨(월요일) */}
               <div className="relative h-4 w-full mt-1 shrink-0">
                 {dailyStats.map((d, i) =>
-                  d.monday ? (
+                  isTick(d) ? (
                     <span
                       key={`l-${d.key}`}
                       className="absolute -translate-x-1/2 text-[10px] text-slate-400 whitespace-nowrap"
                       style={{ left: `${(i / Math.max(1, dailyStats.length - 1)) * 100}%` }}
                     >
-                      {d.label}
+                      {tickLabel(d)}
                     </span>
                   ) : null
                 )}
@@ -440,12 +441,12 @@ export function CoverageTab() {
             <p className="text-sm text-slate-400 py-8 text-center">표시할 자료가 없습니다.</p>
           )}
           <p className="mt-3 text-xs text-slate-400 break-keep">
-            날짜별 배포 건수이며, 세로 눈금은 월요일입니다. 점에 마우스를 올리면 날짜와 건수가 표시됩니다.
+            날짜별 배포 건수입니다. 세로 눈금은 월요일(기간이 두 달을 넘으면 매월 1일)이며, 점에 마우스를 올리면 날짜와 건수가 표시됩니다.
           </p>
         </section>
 
-        <section className="bg-white border border-slate-200 rounded-xl p-4">
-          <h2 className="text-sm font-bold text-blue-700 border-b-2 border-blue-100 pb-1.5 mb-3">
+        <section className="bg-white border border-line rounded-lg p-4">
+          <h2 className="text-sm font-bold text-blue-700 border-b-2 border-rule pb-1.5 mb-3">
             부서별 보도자료 비중
           </h2>
           {donutData.total ? (
@@ -470,9 +471,9 @@ export function CoverageTab() {
                   보도자료
                 </text>
               </svg>
-              <ul className="flex-1 min-w-[150px] space-y-1">
+              <ul className="flex-1 min-w-[150px] grid grid-cols-2 sm:grid-cols-1 gap-x-4 gap-y-1">
                 {donutData.slices.map((sl) => (
-                  <li key={sl.name} className="flex items-center gap-2 text-sm">
+                  <li key={sl.name} className="flex items-center gap-1.5 sm:gap-2 text-xs sm:text-sm">
                     <span className="w-2.5 h-2.5 rounded-sm shrink-0" style={{ background: sl.color }} aria-hidden />
                     <span className="flex-1 min-w-0 truncate text-slate-700">{sl.name}</span>
                     <span className="font-bold text-slate-900 tabular-nums">{sl.count}건</span>
@@ -491,7 +492,7 @@ export function CoverageTab() {
           </div>
         )}
       </div>
-      <ul className="bg-white border border-slate-200 rounded-xl overflow-hidden mb-6">
+      <ul className="bg-white border border-line rounded-lg overflow-hidden mb-6">
         {filtered.length ? (
           filtered.map((it) => <ReleaseRow key={it.newsId} item={it} />)
         ) : (
