@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { ExternalLink, Search } from "lucide-react";
 import type { NewsItem } from "../types";
 import { dateLabel, fetchNews, fetchNewsIndex, fetchReportIndex, fetchSelectedIds } from "../lib/data";
@@ -37,6 +37,9 @@ const sourceRank = (sid: string) => {
   const i = SOURCE_ORDER.indexOf(sid);
   return i < 0 ? SOURCE_ORDER.length : i;
 };
+
+// 한 번에 그리는 보도자료 줄 수.
+const PAGE_ROWS = 200;
 
 export function ArchiveTab() {
   const [rows, setRows] = useState<Row[]>([]);
@@ -127,6 +130,40 @@ export function ArchiveTab() {
       }));
   }, [filtered]);
 
+  // 8천 건이 넘는 목록을 한 번에 그리면 탭이 한참 멈춘다.
+  // 처음엔 일부만 그리고, 아래로 내려가면 이어서 더 그린다.
+  const [limit, setLimit] = useState(PAGE_ROWS);
+  useEffect(() => setLimit(PAGE_ROWS), [q, org, range, selOnly]);
+  const shownGroups = useMemo(() => {
+    const out: { date: string; items: Row[]; total: number; sel: number }[] = [];
+    let left = limit;
+    for (const g of grouped) {
+      if (left <= 0) break;
+      out.push({
+        date: g.date,
+        items: g.items.slice(0, left),
+        total: g.items.length,
+        sel: g.items.filter((x) => selected.has(x.id)).length,
+      });
+      left -= g.items.length;
+    }
+    return out;
+  }, [grouped, limit, selected]);
+  const hasMore = limit < filtered.length;
+  const sentinel = useRef<HTMLDivElement | null>(null);
+  useEffect(() => {
+    const el = sentinel.current;
+    if (!el || !hasMore) return;
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) setLimit((n) => n + PAGE_ROWS);
+      },
+      { rootMargin: "800px" }
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, [hasMore, shownGroups]);
+
   const selectedCount = rows.filter((r) => selected.has(r.id)).length;
 
   return (
@@ -195,12 +232,11 @@ export function ArchiveTab() {
         <p className="text-slate-500 py-16 text-center">조건에 맞는 보도자료가 없습니다.</p>
       ) : (
         <div className="space-y-6">
-          {grouped.map((g) => {
-            const sel = g.items.filter((x) => selected.has(x.id)).length;
+          {shownGroups.map((g) => {
             return (
               <section key={g.date}>
                 <h2 className="text-sm font-bold text-blue-700 border-b-2 border-blue-100 pb-1.5 mb-2">
-                  {dateLabel(g.date)} · {g.items.length}건, 선정 {sel}건
+                  {dateLabel(g.date)} · {g.total}건, 선정 {g.sel}건
                 </h2>
                 <ul className="bg-white border border-slate-200 rounded-xl overflow-hidden divide-y divide-slate-50">
                   {g.items.map((it) => {
@@ -237,6 +273,17 @@ export function ArchiveTab() {
               </section>
             );
           })}
+          {hasMore && (
+            <div ref={sentinel} className="py-6 text-center">
+              <button
+                type="button"
+                onClick={() => setLimit((n) => n + PAGE_ROWS)}
+                className="px-4 py-2 rounded-lg border border-slate-200 bg-white text-sm text-slate-600 hover:bg-slate-50"
+              >
+                더 보기 ({filtered.length - limit}건 남음)
+              </button>
+            </div>
+          )}
         </div>
       )}
     </div>
