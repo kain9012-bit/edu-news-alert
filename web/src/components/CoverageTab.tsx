@@ -6,6 +6,13 @@ import { DateRange } from "./DateRange";
 
 // 도교육청 본청 부서가 아닌 곳(학교·교육지원청·직속기관 등)은 부서별 집계에서 '기타'로 묶는다.
 const NON_OFFICE_DEPT = /(학교|유치원|교육지원청|도서관|교육원|연구원|연구정보원|수련원|교육문화관|과학관)$/;
+// 부서 필터 순서: 도교육청 누리집 부서안내의 정식 순서(직속 → 정책국 → 교육국 → 행정국).
+const DEPT_ORDER = [
+  "대변인", "감사관", "전북교육인권센터",
+  "정책기획과", "미래교육과", "학교안전과", "예산과", "교육협력과",
+  "중등교육과", "유초등특수교육과", "교원인사과", "문예체건강과", "창의인재교육과", "민주시민교육과",
+  "총무과", "행정과", "재무과", "노사협력과", "시설과",
+];
 function deptGroup(name?: string | null): string {
   if (!name) return "미확인";
   return NON_OFFICE_DEPT.test(name) ? "기타" : name;
@@ -111,8 +118,13 @@ export function CoverageTab() {
   const depts = useMemo(() => {
     const names = new Set<string>();
     for (const it of items) if (it.department) names.add(deptGroup(it.department));
-    // '기타'는 맨 뒤로.
-    return [...names].sort((a, b) => (a === "기타" ? 1 : b === "기타" ? -1 : a < b ? -1 : 1));
+    // 도교육청 정식 순서(누리집 부서안내) → 그 밖의 부서(가나다) → '기타' 맨 뒤.
+    const rank = (n: string) => {
+      if (n === "기타") return 1e4;
+      const i = DEPT_ORDER.indexOf(n);
+      return i >= 0 ? i : 1e3;
+    };
+    return [...names].sort((a, b) => rank(a) - rank(b) || (a < b ? -1 : a > b ? 1 : 0));
   }, [items]);
 
   // 날짜 입력의 선택 가능 범위는 실제 자료가 있는 구간으로 제한한다.
