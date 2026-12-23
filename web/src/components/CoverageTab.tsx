@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { ChevronDown, ChevronRight, ExternalLink, Search } from "lucide-react";
+import { ChevronDown, ChevronRight, ExternalLink, FileText, Search } from "lucide-react";
 import type { Coverage, CoverageItem } from "../types";
 import { fetchCoverage } from "../lib/data";
 import { DateRange } from "./DateRange";
@@ -77,11 +77,11 @@ function ReleaseRow({ item }: { item: CoverageItem }) {
           href={item.url}
           target="_blank"
           rel="noopener noreferrer"
-          title="보도자료 원문 보기"
-          aria-label="보도자료 원문 보기"
-          className="shrink-0 mt-2.5 mr-3 p-1 rounded text-slate-400 hover:text-blue-700 hover:bg-blue-50"
+          title="교육청 누리집의 보도자료 게시글로 이동"
+          className="shrink-0 mt-2.5 mr-3 inline-flex items-center gap-1 px-2 py-0.5 rounded-md border border-blue-200 bg-white text-xs font-bold text-blue-700 whitespace-nowrap hover:bg-blue-50 hover:border-blue-300"
         >
-          <ExternalLink className="w-4 h-4" />
+          <FileText className="w-3.5 h-3.5" aria-hidden />
+          게시글 바로가기
         </a>
       )}
       </div>
@@ -220,21 +220,28 @@ export function CoverageTab() {
   }, [filtered]);
   const dailyMax = Math.max(1, ...dailyStats.map((d) => d.count));
 
-  // 부서별 보도자료 수 도넛(상위 9개 + 기타).
+  // 부서별 보도자료 수 도넛. 부서를 빼거나 묶지 않고 모두 보여 주고,
+  // 본청 밖(학교·교육지원청 등) '기타'와 '미확인'만 맨 뒤에 둔다.
   const donutData = useMemo(() => {
     const palette = [
       "#256ef4", "#0b50d0", "#4c87f6", "#228738", "#9e6a00",
-      "#d95f5f", "#7a5fd9", "#2a9d8f", "#b1518e", "#8a949e",
+      "#d95f5f", "#7a5fd9", "#2a9d8f", "#b1518e", "#e07b39",
+      "#3f8f5f", "#c2a100", "#5a6fd6", "#c4466b", "#1f7a8c",
+      "#8c5a3c", "#6b8e23", "#a05ec4", "#d17a9e", "#4a6378",
     ];
-    const top = deptStats.slice(0, 9);
-    const restCount = deptStats.slice(9).reduce((s, d) => s + d.releaseCount, 0);
-    const rows = [...top.map((d) => ({ name: d.name, count: d.releaseCount }))];
-    if (restCount > 0) rows.push({ name: "기타", count: restCount });
+    const tail = (n: string) => (n === "기타" ? 2 : n === "미확인" ? 3 : 0);
+    const rows = [...deptStats]
+      .sort((a, b) => tail(a.name) - tail(b.name))
+      .map((d) => ({
+        name: d.name === "기타" ? "기타(학교·교육지원청 등)" : d.name,
+        count: d.releaseCount,
+      }));
     const total = rows.reduce((s, r) => s + r.count, 0);
     let offset = 0;
     const slices = rows.map((r, i) => {
       const length = total ? (r.count / total) * DONUT_CIRC : 0;
-      const slice = { ...r, color: palette[i % palette.length], length, offset };
+      const color = r.name.startsWith("기타") || r.name === "미확인" ? "#8a949e" : palette[i % palette.length];
+      const slice = { ...r, color, length, offset };
       offset += length;
       return slice;
     });
