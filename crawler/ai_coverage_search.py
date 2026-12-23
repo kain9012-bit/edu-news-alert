@@ -2,13 +2,14 @@
 
 구글 뉴스 RSS는 색인 범위가 좁아 실제 게재된 기사를 상당수 놓친다. 이 스크립트는
 Gemini의 구글 검색 연동(grounding)으로 웹 전체를 훑어 기사를 더 찾아낸다.
+결제 등록된 Gemini 키를 직접 호출한다(gemini_direct.py — 3.8-flash, 안 되면 3.1-flash-lite).
 
 중요한 원칙: **모든 보도자료에 똑같이 적용한다.** 못 찾은 자료에만 쓰면 그 자료에만
 다른 매체가 붙어 부서별·자료별 비교가 어긋나기 때문이다. 자료마다 정확히 한 번씩
 검색하고 그 사실을 기록해, 다음 실행에서는 건너뛴다.
 
-비용: 구글 검색 연동은 월 5,000건까지 무료다. 새 보도자료가 하루 3건 안팎이라
-월 70건 수준이며, 과거분을 채울 때도 한 번 실행당 호출 수를 강제로 제한한다.
+비용: 구글 검색 연동은 월 5,000회까지 무료(유료 키)이고 모델 사용료만 소액 든다.
+'검색함' 표시가 남으므로 밀린 자료를 한 번 돈 뒤에는 새 보도자료만 검색한다.
 
 지어낸 주소를 막기 위해 모델의 답변 문장이 아니라 검색 근거로 제시된 출처만 쓰고,
 실제로 열리는 주소인지 확인한 뒤 저장한다. 기사 본문은 저장하지 않는다.
@@ -29,6 +30,7 @@ from typing import Any
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from gemini_direct import generate  # noqa: E402
 from collect_coverage import (  # noqa: E402
     days_apart,
     has_other_region,
@@ -39,7 +41,6 @@ from collect_coverage import (  # noqa: E402
     tokenize,
 )
 
-API_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 USER_AGENT = "Mozilla/5.0 (compatible; jbe-edu-trends/1.0) coverage-search"
 FETCH_INTERVAL = 0.8
 CALL_INTERVAL = 1.5
@@ -50,7 +51,6 @@ UNDATED_MIN_SCORE = 0.4
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="AI 검색으로 언론 게재 기사 보완 수집")
     parser.add_argument("--coverage", default="public/coverage.json", help="게재현황 JSON")
-    parser.add_argument("--model", default="gemini-3.1-flash-lite", help="사용할 모델")
     parser.add_argument(
         "--max-calls", type=int, default=25, help="한 번 실행에서 허용할 최대 검색 호출 수"
     )
@@ -61,7 +61,7 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
-def search_sources(api_key: str, model: str, title: str, subtitle: str, release_date: str):
+def search_sources(api_key: str, title: str, subtitle: str, release_date: str):
     """구글 검색을 붙여 질의하고, 근거로 제시된 출처(제목·링크)를 돌려준다."""
     hint = f"\n부제: {subtitle}" if subtitle else ""
     prompt = (
@@ -70,26 +70,9 @@ def search_sources(api_key: str, model: str, title: str, subtitle: str, release_
         f"제목: {title}{hint}\n배포일: {release_date}\n\n"
         "같은 사안을 다룬 기사만 찾고, 언론사명과 기사 제목을 나열해 주세요."
     )
-    payload = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "tools": [{"google_search": {}}],
-        "generationConfig": {"temperature": 0.0, "maxOutputTokens": 1024},
-    }
-    try:
-        response = requests.post(
-            API_URL.format(model=model),
-            headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
-            json=payload,
-            timeout=90,
-        )
-    except requests.RequestException as exc:
-        print(f"   호출 실패: {exc}", file=sys.stderr)
+    data = generate(api_key, prompt, google_search=True, max_output_tokens=2048, timeout=120)
+    if data is None:
         return [], False
-    if not response.ok:
-        print(f"   호출 실패({response.status_code}): {response.text[:180]}", file=sys.stderr)
-        return [], False
-
-    data = response.json()
     sources: list[dict[str, str]] = []
     for candidate in data.get("candidates", []) or []:
         meta = candidate.get("groundingMetadata") or {}
@@ -183,8 +166,10 @@ def main() -> int:
         tokens = tokenize(title)
         subtitle_tokens = tokenize(subtitle)
         existing = {a["url"] for a in entry.get("articles", []) or []}
+        # AI 확인에서 다른 사안으로 뺀 기사는 다시 붙이지 않는다(verify_coverage.py).
+        existing |= {a.get("url") for a in entry.get("rejected", []) or []}
 
-        sources, ok = search_sources(api_key, args.model, title, subtitle, release_date)
+        sources, ok = search_sources(api_key, title, subtitle, release_date)
         if not ok:
             break  # 호출이 실패하면 한도 문제일 수 있으므로 즉시 중단한다.
         entry["aiSearched"] = True

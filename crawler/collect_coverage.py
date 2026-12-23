@@ -10,6 +10,7 @@ news.json에 저장된 전북교육청 보도자료 제목을 질의어로 구�
 from __future__ import annotations
 
 import argparse
+import os
 import json
 import re
 import sys
@@ -692,11 +693,21 @@ def assign_articles(entries: list[dict[str, Any]], args: argparse.Namespace) -> 
         entry["articles"] = kept[: args.limit_per_item]
 
 
+# 도교육청 본청 부서가 아닌 곳(학교·교육지원청·직속기관 등)은 부서별 집계에서 '기타'로 묶는다.
+NON_OFFICE_DEPT = re.compile(r"(학교|유치원|교육지원청|도서관|교육원|연구원|연구정보원|수련원|교육문화관|과학관)$")
+
+
+def department_group(name: str | None) -> str:
+    if not name:
+        return "미확인"
+    return "기타" if NON_OFFICE_DEPT.search(name) else name
+
+
 def summarize_departments(entries: Iterable[dict[str, Any]]) -> list[dict[str, Any]]:
     """부서별로 보도자료 수·보도된 건수·기사 수를 집계한다."""
     stats: dict[str, dict[str, int]] = {}
     for entry in entries:
-        name = entry.get("department") or "미확인"
+        name = department_group(entry.get("department"))
         row = stats.setdefault(name, {"releaseCount": 0, "coveredCount": 0, "articleCount": 0})
         row["releaseCount"] += 1
         count = int(entry.get("articleCount") or 0)
@@ -735,12 +746,36 @@ def load_known_meta(out_path: Path) -> dict[str, dict[str, Any]]:
     return known
 
 
+class BoardSession(requests.Session):
+    """전북교육청 게시판·첨부는 서울 중계를 거쳐 받는다(검색 RSS는 그대로 직접).
+
+    깃허브 수집 서버는 해외에 있어 2026-12부터 jbe.go.kr 직접 접속이 막혔다.
+    부서 목록을 못 읽어 12월 보도자료 62건의 담당부서가 '미확인'으로 남았다.
+    보도자료 수집(collect.py)과 같은 중계(BOARD_PROXY_URL)를 쓰고, 중계가 말썽이면 직접 받는다.
+    """
+
+    PROXY_HOSTS = ("jbe.go.kr",)
+
+    def get(self, url, **kwargs):  # type: ignore[override]
+        base = os.environ.get("BOARD_PROXY_URL", "").strip()
+        host = urllib.parse.urlsplit(str(url)).hostname or ""
+        if base and any(host == h or host.endswith("." + h) for h in self.PROXY_HOSTS):
+            proxied = f"{base.rstrip('/')}?url={urllib.parse.quote(str(url), safe='')}"
+            try:
+                response = super().get(proxied, **kwargs)
+                if response.status_code < 500:
+                    return response
+            except requests.RequestException as exc:
+                print(f"  중계 실패({type(exc).__name__}) — 직접 요청: {str(url)[:80]}", file=sys.stderr)
+        return super().get(url, **kwargs)
+
+
 def collect(args: argparse.Namespace) -> dict[str, Any]:
     releases = load_releases(Path(args.news), args.source_id, args.days, args.max_items)
     known_meta = load_known_meta(Path(args.out))
     print(f"대상 보도자료 {len(releases)}건 (첨부 기확인 {len(known_meta)}건)")
 
-    session = requests.Session()
+    session = BoardSession()
     session.headers.update({"User-Agent": USER_AGENT, "Accept": "application/rss+xml, application/xml"})
 
     # 부서는 목록 화면에서 한 번에 받아온다(첨부를 열 필요가 없다).
@@ -873,8 +908,20 @@ def merge_with_existing(fresh: dict[str, Any], out_path: Path) -> dict[str, Any]
                 if article.get("url") not in seen:
                     entry["articles"].append(article)
                     seen.add(article.get("url"))
+            # AI 검증에서 다른 사안으로 판정한 기사는 다시 붙지 않게 한다.
+            rejected = previous.get("rejected") or []
+            rejected_urls = {a.get("url") for a in rejected}
+            entry["articles"] = [a for a in entry["articles"] if a.get("url") not in rejected_urls]
             entry["articles"] = dedupe_articles(entry["articles"])
             entry["articleCount"] = len(entry["articles"])
+            # AI 검색·검증 표시를 넘겨준다. 빠뜨리면 매일 최신 자료만 다시 검색해
+            # 오래된 자료까지 내려가지 못한다(2026-12-23 확인: 530건 중 26건만 표시).
+            if previous.get("aiSearched"):
+                entry["aiSearched"] = True
+            if rejected:
+                entry["rejected"] = rejected
+            if previous.get("verifiedUrls"):
+                entry["verifiedUrls"] = previous["verifiedUrls"]
             if not entry.get("department"):
                 entry["department"] = previous.get("department")
             if not entry.get("subtitle"):

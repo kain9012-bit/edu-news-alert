@@ -4,6 +4,13 @@ import type { Coverage, CoverageItem } from "../types";
 import { fetchCoverage } from "../lib/data";
 import { DateRange } from "./DateRange";
 
+// 도교육청 본청 부서가 아닌 곳(학교·교육지원청·직속기관 등)은 부서별 집계에서 '기타'로 묶는다.
+const NON_OFFICE_DEPT = /(학교|유치원|교육지원청|도서관|교육원|연구원|연구정보원|수련원|교육문화관|과학관)$/;
+function deptGroup(name?: string | null): string {
+  if (!name) return "미확인";
+  return NON_OFFICE_DEPT.test(name) ? "기타" : name;
+}
+
 // 도넛 그래프 반지름 46 기준 원둘레.
 const DONUT_CIRC = 2 * Math.PI * 46;
 
@@ -103,8 +110,9 @@ export function CoverageTab() {
 
   const depts = useMemo(() => {
     const names = new Set<string>();
-    for (const it of items) if (it.department) names.add(it.department);
-    return [...names].sort();
+    for (const it of items) if (it.department) names.add(deptGroup(it.department));
+    // '기타'는 맨 뒤로.
+    return [...names].sort((a, b) => (a === "기타" ? 1 : b === "기타" ? -1 : a < b ? -1 : 1));
   }, [items]);
 
   // 날짜 입력의 선택 가능 범위는 실제 자료가 있는 구간으로 제한한다.
@@ -118,7 +126,7 @@ export function CoverageTab() {
     return items.filter((it) => {
       if (range.from && it.date < range.from) return false;
       if (range.to && it.date > range.to) return false;
-      if (dept !== "all" && (it.department || "") !== dept) return false;
+      if (dept !== "all" && deptGroup(it.department) !== dept) return false;
       if (uncoveredOnly && it.articleCount > 0) return false;
       if (!query) return true;
       if (it.title.toLowerCase().includes(query)) return true;
@@ -142,7 +150,7 @@ export function CoverageTab() {
   const deptStats = useMemo(() => {
     const rows = new Map<string, { releaseCount: number; coveredCount: number; articleCount: number }>();
     for (const it of filtered) {
-      const name = it.department || "미확인";
+      const name = deptGroup(it.department);
       const row = rows.get(name) || { releaseCount: 0, coveredCount: 0, articleCount: 0 };
       row.releaseCount += 1;
       row.articleCount += it.articleCount;

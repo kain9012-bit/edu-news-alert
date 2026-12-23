@@ -133,13 +133,16 @@ jobs:
       - name: Collect press coverage of our releases
         if: steps.bizday.outputs.run == 'true' && (steps.done.outputs.briefing != 'true')
         continue-on-error: true
+        env:
+          # 전북교육청 게시판(부서 목록·첨부)은 해외에서 막혀 서울 중계를 거친다.
+          BOARD_PROXY_URL: "https://jbe-edu-trends.vercel.app/api/fetch-board"
         run: |
           timeout 900 python crawler/collect_coverage.py \
             --days 45 --max-items 62 --out public/coverage.json
 
-      # 구글 뉴스 RSS가 놓친 기사를 Gemini 구글 검색 연동으로 보완한다.
+      # 구글 뉴스 RSS가 놓친 기사를 Gemini 구글 검색 연동으로 보완한다(유료 키 직접 호출).
       # 모든 보도자료에 동일하게 적용하고(비교 왜곡 방지), 자료당 한 번만 검색한다.
-      # 검색 연동은 월 5,000회까지 무료이며 사용량은 그 2% 수준이다.
+      # 검색 연동은 월 5,000회까지 무료이고, 밀린 자료를 돈 뒤에는 새 보도자료만 검색한다.
       - name: Supplement coverage with AI web search
         if: steps.bizday.outputs.run == 'true' && (steps.done.outputs.briefing != 'true')
         continue-on-error: true
@@ -148,6 +151,17 @@ jobs:
         run: |
           timeout 900 python crawler/ai_coverage_search.py \
             --coverage public/coverage.json --max-calls 25
+
+      # 낱말 일치로 붙은 기사 중 다른 사안(시·군·도의회·다른 기관 소식 등)을 AI가 걸러낸다.
+      # 확실히 다른 것만 빼고, 뺀 기사는 rejected에 남겨 되돌릴 수 있게 한다.
+      - name: Verify coverage matches with AI
+        if: steps.bizday.outputs.run == 'true' && (steps.done.outputs.briefing != 'true')
+        continue-on-error: true
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          timeout 1500 python crawler/verify_coverage.py \
+            --coverage public/coverage.json --max-calls 80
 
       - name: Commit coverage data
         if: steps.bizday.outputs.run == 'true'
