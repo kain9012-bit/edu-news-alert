@@ -1,9 +1,11 @@
 import { useEffect, useMemo, useState } from "react";
-import { ChevronDown, ChevronRight, ExternalLink, FileText, Search } from "lucide-react";
+import { ChevronDown, ChevronRight, ExternalLink, FileText } from "lucide-react";
 import type { Coverage, CoverageItem } from "../types";
 import { fetchCoverage } from "../lib/data";
 import { DateRange } from "./DateRange";
 import { PageHead, StatStrip } from "./PageHead";
+import { KeywordSearch } from "./KeywordSearch";
+import { matchKeywords, splitKeywords, type KeywordMode } from "../lib/keywords";
 
 // 도교육청 본청 부서가 아닌 곳(학교·교육지원청·직속기관 등)은 부서별 집계에서 '기타'로 묶는다.
 const NON_OFFICE_DEPT = /(학교|유치원|교육지원청|도서관|교육원|연구원|연구정보원|수련원|교육문화관|과학관)$/;
@@ -109,6 +111,7 @@ export function CoverageTab() {
   const [data, setData] = useState<Coverage | null>(null);
   const [loading, setLoading] = useState(true);
   const [q, setQ] = useState("");
+  const [mode, setMode] = useState<KeywordMode>("or");
   const [range, setRange] = useState({ from: "", to: "" });
   const [dept, setDept] = useState("all");
   const [uncoveredOnly, setUncoveredOnly] = useState(false);
@@ -143,20 +146,20 @@ export function CoverageTab() {
   }, [items]);
 
   const filtered = useMemo(() => {
-    const query = q.trim().toLowerCase();
+    const keywords = splitKeywords(q);
     return items.filter((it) => {
       if (range.from && it.date < range.from) return false;
       if (range.to && it.date > range.to) return false;
       if (dept !== "all" && deptGroup(it.department) !== dept) return false;
       if (uncoveredOnly && it.articleCount > 0) return false;
-      if (!query) return true;
-      if (it.title.toLowerCase().includes(query)) return true;
-      return it.articles.some(
-        (a) =>
-          a.title.toLowerCase().includes(query) || a.publisher.toLowerCase().includes(query)
+      // 보도자료 제목·기사 제목·언론사 어디에든 키워드가 있으면 맞은 것으로 본다.
+      return matchKeywords(
+        [it.title, ...it.articles.map((a) => a.title), ...it.articles.map((a) => a.publisher)],
+        keywords,
+        mode
       );
     });
-  }, [items, q, dept, uncoveredOnly, range]);
+  }, [items, q, mode, dept, uncoveredOnly, range]);
 
   // 아래 통계 패널도 지금 보고 있는 조건을 그대로 따른다.
   const publisherStats = useMemo(() => {
@@ -318,19 +321,15 @@ export function CoverageTab() {
           확인 안 된 자료만
         </label>
         </div>
-        <label className="order-1 sm:order-none flex flex-col gap-1 w-full sm:w-auto sm:flex-1 sm:min-w-[180px]">
-          <span className="text-xs font-bold text-slate-500">검색</span>
-          <span className="relative">
-            <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
-            <input
-              value={q}
-              onChange={(e) => setQ(e.target.value)}
-              type="search"
-              placeholder="보도자료 제목, 기사 제목, 언론사"
-              className="w-full h-10 border border-slate-200 rounded-lg pl-9 pr-3 text-sm bg-white"
-            />
-          </span>
-        </label>
+        <KeywordSearch
+          label="검색"
+          value={q}
+          onChange={setQ}
+          mode={mode}
+          onModeChange={setMode}
+          placeholder="보도자료 제목, 기사 제목, 언론사"
+          className="order-1 sm:order-none w-full sm:w-auto sm:flex-1 sm:min-w-[280px]"
+        />
       </div>
 
       <div className="mb-5">

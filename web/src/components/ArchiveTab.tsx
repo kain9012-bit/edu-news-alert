@@ -1,9 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { ExternalLink, Search } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 import type { NewsItem } from "../types";
 import { dateLabel, fetchNews, fetchNewsIndex, fetchReportIndex, fetchSelectedIds } from "../lib/data";
 import { DateRange } from "./DateRange";
 import { PageHead, StatStrip } from "./PageHead";
+import { KeywordSearch } from "./KeywordSearch";
+import { matchKeywords, splitKeywords, type KeywordMode } from "../lib/keywords";
 
 interface Row {
   id: string;
@@ -47,6 +49,7 @@ export function ArchiveTab() {
   const [selected, setSelected] = useState<Set<string>>(new Set());
   const [loading, setLoading] = useState(true);
   const [q, setQ] = useState("");
+  const [mode, setMode] = useState<KeywordMode>("or");
   const [org, setOrg] = useState("all");
   const [range, setRange] = useState({ from: "", to: "" });
   const [selOnly, setSelOnly] = useState(false);
@@ -108,16 +111,16 @@ export function ArchiveTab() {
   }, [rows]);
 
   const filtered = useMemo(() => {
-    const query = q.trim().toLowerCase();
+    const keywords = splitKeywords(q);
     return rows.filter((r) => {
       if (range.from && r.date < range.from) return false;
       if (range.to && r.date > range.to) return false;
       if (org !== "all" && r.source !== org) return false;
       if (selOnly && !selected.has(r.id)) return false;
-      if (query && r.title.toLowerCase().indexOf(query) < 0) return false;
+      if (!matchKeywords([r.title], keywords, mode)) return false;
       return true;
     });
-  }, [rows, q, org, range, selOnly, selected]);
+  }, [rows, q, mode, org, range, selOnly, selected]);
 
   const grouped = useMemo(() => {
     const by: Record<string, Row[]> = {};
@@ -134,7 +137,7 @@ export function ArchiveTab() {
   // 8천 건이 넘는 목록을 한 번에 그리면 탭이 한참 멈춘다.
   // 처음엔 일부만 그리고, 아래로 내려가면 이어서 더 그린다.
   const [limit, setLimit] = useState(PAGE_ROWS);
-  useEffect(() => setLimit(PAGE_ROWS), [q, org, range, selOnly]);
+  useEffect(() => setLimit(PAGE_ROWS), [q, mode, org, range, selOnly]);
   const shownGroups = useMemo(() => {
     const out: { date: string; items: Row[]; total: number; sel: number }[] = [];
     let left = limit;
@@ -198,19 +201,15 @@ export function ArchiveTab() {
             ))}
           </select>
         </label>
-        <label className="flex flex-col gap-1 w-full sm:w-auto sm:flex-1 sm:min-w-[180px]">
-          <span className="text-xs font-bold text-slate-500">제목 검색</span>
-          <span className="relative">
-            <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
-            <input
-              value={q}
-              onChange={(e) => setQ(e.target.value)}
-              type="search"
-              placeholder="예: 인공지능, 기초학력"
-              className="w-full h-10 border border-slate-200 rounded-lg pl-9 pr-3 text-sm bg-white"
-            />
-          </span>
-        </label>
+        <KeywordSearch
+          label="제목 검색"
+          value={q}
+          onChange={setQ}
+          mode={mode}
+          onModeChange={setMode}
+          placeholder="예: 인공지능, 기초학력"
+          className="w-full sm:w-auto sm:flex-1 sm:min-w-[280px]"
+        />
         <label className="inline-flex items-center gap-2 h-10 text-sm text-slate-700 whitespace-nowrap">
           <input type="checkbox" checked={selOnly} onChange={(e) => setSelOnly(e.target.checked)} className="w-4 h-4 accent-blue-600" />
           교육동향 선정만
