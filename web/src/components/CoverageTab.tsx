@@ -61,11 +61,19 @@ function ReleaseRow({ item }: { item: CoverageItem }) {
                 {item.department}
               </span>
             )}
+            {/* 모바일에선 제목 폭을 넓히려고 게재 표시를 아래 줄로 내린다. */}
+            <span
+              className={`sm:hidden font-bold px-2 py-0.5 rounded-full whitespace-nowrap ${
+                covered ? "bg-green-50 text-green-700" : "bg-slate-100 text-slate-400"
+              }`}
+            >
+              {covered ? `게재 ${item.articleCount}` : "확인 안 됨"}
+            </span>
           </span>
         </span>
 
         <span
-          className={`shrink-0 text-xs font-bold px-2 py-0.5 rounded-full whitespace-nowrap ${
+          className={`hidden sm:inline shrink-0 text-xs font-bold px-2 py-0.5 rounded-full whitespace-nowrap ${
             covered ? "bg-green-50 text-green-700" : "bg-slate-100 text-slate-400"
           }`}
         >
@@ -81,7 +89,8 @@ function ReleaseRow({ item }: { item: CoverageItem }) {
           className="shrink-0 mt-2.5 mr-3 inline-flex items-center gap-1 px-2 py-0.5 rounded-md border border-blue-200 bg-white text-xs font-bold text-blue-700 whitespace-nowrap hover:bg-blue-50 hover:border-blue-300"
         >
           <FileText className="w-3.5 h-3.5" aria-hidden />
-          게시글 바로가기
+          <span className="hidden sm:inline">게시글 바로가기</span>
+          <span className="sm:hidden">게시글</span>
         </a>
       )}
       </div>
