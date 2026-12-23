@@ -33,27 +33,30 @@ function ReleaseRow({ item }: { item: CoverageItem }) {
             open ? <ChevronDown className="w-4 h-4" /> : <ChevronRight className="w-4 h-4" />
           ) : null}
         </span>
-        <div className="min-w-0 flex-1">
-          {/* 제목은 한 줄을 다 쓰고, 날짜·부서·게재 수·게시글 버튼은 제목 아래 한 줄에 둔다. */}
+        {/* PC: 제목 | 날짜 | 부서 | 게재 | 게시글을 한 줄에 칸 맞춰 놓는다.
+            모바일: 폭이 좁아 날짜 이하를 제목 아래 줄로 내린다. */}
+        <div className="min-w-0 flex-1 sm:flex sm:items-center sm:gap-4">
           <button
             type="button"
             onClick={() => covered && setOpen((v) => !v)}
-            className={`block w-full text-left text-slate-800 break-keep ${covered ? "cursor-pointer" : "cursor-default"}`}
+            className={`block w-full sm:w-auto sm:flex-1 sm:min-w-0 text-left text-slate-800 break-keep ${covered ? "cursor-pointer" : "cursor-default"}`}
             aria-expanded={open}
           >
             {item.title}
           </button>
-          <div className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1.5 text-xs text-slate-500">
-            <span className="whitespace-nowrap">{item.date}</span>
-            {item.department && (
-              <span className="px-1.5 py-0.5 rounded bg-blue-50 text-blue-700 font-bold whitespace-nowrap">
-                {item.department}
-              </span>
-            )}
+          <div className="mt-1.5 sm:mt-0 flex flex-wrap sm:flex-nowrap items-center gap-x-1.5 sm:gap-x-3 gap-y-1.5 text-xs text-slate-500 sm:shrink-0">
+            <span className="whitespace-nowrap sm:w-[76px] sm:text-right">{item.date}</span>
+            <span className="sm:w-[120px] sm:text-center">
+              {item.department && (
+                <span className="px-1.5 py-0.5 rounded bg-blue-50 text-blue-700 font-bold whitespace-nowrap">
+                  {item.department}
+                </span>
+              )}
+            </span>
             <button
               type="button"
               onClick={() => covered && setOpen((v) => !v)}
-              className={`font-bold px-1.5 py-0.5 rounded whitespace-nowrap ${
+              className={`font-bold px-1.5 py-0.5 rounded whitespace-nowrap sm:w-[68px] ${
                 covered ? "bg-green-50 text-green-700 cursor-pointer" : "bg-slate-100 text-slate-400 cursor-default"
               }`}
             >
@@ -68,7 +71,9 @@ function ReleaseRow({ item }: { item: CoverageItem }) {
                 className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded border border-blue-200 bg-white font-bold text-blue-700 whitespace-nowrap hover:bg-blue-50 hover:border-blue-300"
               >
                 <FileText className="w-3.5 h-3.5" aria-hidden />
-                게시글 바로가기
+                {/* 모바일은 한 줄에 들어가도록 짧게 */}
+                <span className="sm:hidden">게시글</span>
+                <span className="hidden sm:inline">게시글 바로가기</span>
               </a>
             )}
           </div>

@@ -1,20 +1,16 @@
-// 오늘의 교육동향 표지: 남색 바탕에 아침 해(오늘), 기사 줄(보도자료), 오르는 선(동향).
+// 오늘의 교육동향 표지: 겹쳐 놓은 신문(제호 띠·사진·기사 줄).
 export function Logo({ className = "w-9 h-9" }: { className?: string }) {
   return (
     <svg viewBox="0 0 64 64" className={className} aria-hidden="true">
-      <rect width="64" height="64" rx="14" fill="#023064" />
-      <circle cx="45" cy="21" r="9" fill="#fecd20" />
-      <rect x="12" y="15" width="20" height="5" rx="2.5" fill="#ffffff" />
-      <rect x="12" y="26" width="14" height="4" rx="2" fill="#9db6e0" />
-      <polyline
-        points="12,49 24,40 33,44 50,31"
-        fill="none"
-        stroke="#ffffff"
-        strokeWidth="5"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-      <circle cx="50" cy="31" r="4" fill="#fecd20" />
+      <rect x="13" y="6" width="45" height="52" rx="5" fill="#2259c8" />
+      <rect x="6" y="10" width="45" height="50" rx="5" fill="#ffffff" stroke="#023064" strokeWidth="3.5" />
+      <rect x="12" y="16" width="33" height="7" rx="1.5" fill="#023064" />
+      <rect x="12" y="28" width="15" height="13" rx="1.5" fill="#fecd20" />
+      <rect x="30" y="28" width="15" height="3" rx="1.5" fill="#023064" />
+      <rect x="30" y="33" width="15" height="3" rx="1.5" fill="#9db6e0" />
+      <rect x="30" y="38" width="11" height="3" rx="1.5" fill="#9db6e0" />
+      <rect x="12" y="46" width="33" height="3" rx="1.5" fill="#9db6e0" />
+      <rect x="12" y="51" width="24" height="3" rx="1.5" fill="#9db6e0" />
     </svg>
   );
 }
