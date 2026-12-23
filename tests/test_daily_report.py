@@ -114,30 +114,50 @@ def inputs(include_own_source: bool = False) -> tuple[dict[str, Any], dict[str, 
 
 
 class DailyReportHarnessTest(unittest.TestCase):
-    def test_routine_cluster_drops_repeated_low_importance_notices(self) -> None:
-        harness = DailyReportHarness(None, None, None, report_config())
-        items = [
-            {"newsId": "r1", "importance": 2, "title": "제주교육청, 2027학년도 공립학교 신규교사 선발 사전 예고"},
-            {"newsId": "r2", "importance": 2, "title": "경북교육청, 2027학년도 공립학교 신규교사 선발 사전 예고"},
-            {"newsId": "r3", "importance": 2, "title": "충북교육청, 2027학년도 공립학교 신규교사 선발 사전 예고"},
-            {"newsId": "r4", "importance": 2, "title": "부산교육청, 2027학년도 공립학교 신규교사 선발 예고"},
-            {"newsId": "k1", "importance": 4, "title": "경기도교육청, 교복 문화 개선 방안 발표"},
-            {"newsId": "k2", "importance": 2, "title": "대전교육청, 폭염 대응 공사현장 안전점검 추진"},
-            {"newsId": "k3", "importance": 2, "title": "인천교육청, 검단·송도 학교 중앙투자심사 승인"},
-        ]
-        drop = harness._routine_cluster_ids(items)
-        # 닮은 저중요도 자료 4건은 제외, 서로 다른 주제는 유지.
-        self.assertEqual(drop, {"r1", "r2", "r3", "r4"})
+    @staticmethod
+    def _candidates() -> list[dict[str, Any]]:
+        def c(news_id: str, source: str, title: str, importance: int) -> dict[str, Any]:
+            return {"newsId": news_id, "source": source, "title": title, "importance": importance, "body": title * 5}
 
-    def test_routine_cluster_keeps_group_with_a_high_importance_item(self) -> None:
-        harness = DailyReportHarness(None, None, None, report_config())
-        items = [
-            {"newsId": "a", "importance": 5, "title": "경북교육청, 공립학교 신규교사 선발 사전 예고 대폭 확대"},
-            {"newsId": "b", "importance": 2, "title": "부산교육청, 공립학교 신규교사 선발 사전 예고"},
-            {"newsId": "c", "importance": 2, "title": "충북교육청, 공립학교 신규교사 선발 사전 예고"},
+        return [
+            c("g1", "경남교육청", "교부금법 개정에 깊은 유감", 3),
+            c("g2", "제주교육청", "지방교육재정교부금 개편 법안 통과에 유감", 4),
+            c("g3", "대전교육청", "교부금 개편 바로 알리기", 2),
+            c("a1", "강원교육청", "AI·에듀테크 활용 가이드라인 배포", 3),
+            c("a2", "경기도교육청", "AI 시대 학생 건강 중심 학교급식 방향", 3),
         ]
-        # 묶음에 중요도 높은 자료가 있으면 통째로 남긴다.
-        self.assertEqual(harness._routine_cluster_ids(items), set())
+
+    def test_same_topic_keeps_one_representative_with_related_sources(self) -> None:
+        grouping = FakeReportLLM("fake-flash", [
+            {"groups": [{"newsIds": ["g1", "g2", "g3"], "topic": "교부금 개편 입장"}]}
+        ])
+        harness = DailyReportHarness(None, None, None, report_config(), grouping_llm=grouping)
+        omitted: list[dict[str, Any]] = []
+        kept, _ = harness._merge_same_topic(self._candidates(), omitted)
+        ids = [item["newsId"] for item in kept]
+        # 묶음은 통째로 빼지 않고 중요도가 가장 높은 제주 자료 1건을 남긴다.
+        self.assertEqual(ids, ["g2", "a1", "a2"])
+        self.assertEqual(kept[0]["relatedSources"], ["경남교육청", "대전교육청"])
+        self.assertEqual({o["newsId"] for o in omitted}, {"g1", "g3"})
+        self.assertTrue(all(o["code"] == "SAME_TOPIC" for o in omitted))
+
+    def test_same_topic_invalid_result_drops_nothing(self) -> None:
+        # 입력에 없는 id를 내거나 한 자료를 두 묶음에 넣으면 두 번 다 거부하고 아무것도 빼지 않는다.
+        bad = {"groups": [{"newsIds": ["g1", "zz"], "topic": "x"}, {"newsIds": ["g1", "g2"], "topic": "y"}]}
+        grouping = FakeReportLLM("fake-flash", [bad, bad])
+        harness = DailyReportHarness(None, None, None, report_config(), grouping_llm=grouping)
+        omitted: list[dict[str, Any]] = []
+        kept, result = harness._merge_same_topic(self._candidates(), omitted)
+        self.assertEqual(len(kept), 5)
+        self.assertEqual(omitted, [])
+        self.assertTrue(result["errors"])
+
+    def test_same_topic_skipped_without_grouping_llm(self) -> None:
+        harness = DailyReportHarness(None, None, None, report_config())
+        omitted: list[dict[str, Any]] = []
+        kept, _ = harness._merge_same_topic(self._candidates(), omitted)
+        self.assertEqual(len(kept), 5)
+        self.assertEqual(omitted, [])
 
     def test_source_short_labels_cover_ministry_and_regions(self) -> None:
         self.assertEqual(source_short_label({"sourceId": "moe"}), "교육부")

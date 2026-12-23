@@ -178,6 +178,12 @@ def render_html(report: dict[str, Any]) -> str:
             if url
             else ""
         )
+        related = [str(name) for name in item.get("relatedSources") or [] if str(name).strip()]
+        related_html = (
+            f'<p class="related-sources">같은 날 같은 내용 발표: {html.escape(", ".join(related))}</p>'
+            if related
+            else ""
+        )
         if item.get("summaryOnly"):
             analysis_html = ""
         else:
@@ -202,6 +208,7 @@ def render_html(report: dict[str, Any]) -> str:
       <span>{html.escape(str(item.get("date", "")))}</span>
       {source_link}
     </div>
+    {related_html}
   </div>
   <section class="report-section summary">
     <h3>내용 요약</h3>
@@ -298,6 +305,7 @@ article {{ position:relative; padding:52px 64px 58px; border-bottom:10px solid v
 .article-meta {{ display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin-top:14px; color:var(--muted); font-size:13px; }}
 .stars {{ color:var(--amber); letter-spacing:0; font-size:17px; }}
 .source-link {{ color:var(--teal); font-weight:700; text-underline-offset:3px; }}
+.related-sources {{ margin:6px 0 0; font-size:13px; color:#5a6b7b; }}
 .report-section {{ margin-top:34px; padding-top:22px; border-top:1px solid var(--line); }}
 .report-section h3 {{ margin:0 0 12px; font-size:16px; }}
 ul {{ margin:0; padding-left:1.35em; }}
@@ -480,6 +488,11 @@ def write_hwpx(report: dict[str, Any], path: Path) -> dict[str, Any]:
                 Heading(level=1, text=f"{index}. {item.get('title', '')}"),
                 Paragraph(text=f"{item.get('source', '')} · {item.get('category', '')} · {item.get('date', '')}", style="emphasis"),
                 Paragraph(text=f"중요도  {importance_stars(item.get('importance'))}"),
+                *(
+                    [Paragraph(text="같은 날 같은 내용 발표: " + ", ".join(map(str, item["relatedSources"])))]
+                    if item.get("relatedSources")
+                    else []
+                ),
                 Heading(level=2, text="내용 요약"),
                 Bullet(items=tuple(item.get("summaryPoints", [])), style="square"),
             ]

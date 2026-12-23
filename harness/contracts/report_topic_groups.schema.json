@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["groups"],
+  "properties": {
+    "groups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["newsIds", "topic"],
+        "properties": {
+          "newsIds": {"type": "array", "minItems": 2, "items": {"type": "string"}},
+          "topic": {"type": "string"}
+        }
+      }
+    }
+  }
+}

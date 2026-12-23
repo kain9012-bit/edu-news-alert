@@ -74,7 +74,9 @@ def main() -> int:
 
     selection = read_json(resolve_path(args.selection))
     source_payload = read_json(resolve_path(args.source))
-    report = DailyReportHarness(fact_llm, analysis_llm, verifier_llm, config).run(selection, source_payload)
+    report = DailyReportHarness(
+        fact_llm, analysis_llm, verifier_llm, config, grouping_llm=analysis_llm
+    ).run(selection, source_payload)
 
     output_dir = ensure_private_output(resolve_path(args.output))
     output_dir.mkdir(parents=True, exist_ok=True)
