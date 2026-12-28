@@ -1181,8 +1181,34 @@ def strip_title_prefix(source: dict[str, Any], title: str) -> str:
     return cleaned if len(cleaned) >= 8 else title
 
 
+def load_mirror(source: dict[str, Any]) -> dict[str, Any] | None:
+    """담당자 PC가 받아 깃허브 태그에 올려 둔 게시글 묶음을 읽는다(울산).
+
+    울산은 2026-12-22부터 GitHub·Vercel 접속을 받지 않고 일반 인터넷 회선은 받는다.
+    그래서 쪽지 발송 프로그램이 PC가 켜져 있는 동안 새 글을 받아 올린다.
+    중계 주소가 없을 때(국내 PC에서 직접 돌릴 때)는 게시판을 바로 읽으면 되므로 쓰지 않는다.
+    """
+    url = source.get("mirrorUrl")
+    if not url or not os.environ.get("BOARD_PROXY_URL", "").strip():
+        return None
+    res = SESSION.get(url, timeout=TIMEOUT_SECONDS)
+    if res.status_code == 404:
+        raise RuntimeError("PC가 올려 둔 자료가 아직 없습니다")
+    res.raise_for_status()
+    return res.json()
+
+
+def mirror_links(source: dict[str, Any], mirror: dict[str, Any]) -> list[dict[str, str]]:
+    links = []
+    for page in mirror.get("items") or []:
+        url = canonical_url(str(page.get("url") or ""), source)
+        if url.startswith(source["baseUrl"] + "/") and url_matches(url, source) and page.get("html"):
+            links.append({"url": url, "title": "", "html": page["html"], "mirrored": "1"})
+    return links
+
+
 def collect_detail(source: dict[str, Any], link: dict[str, str]) -> dict[str, Any]:
-    html = fetch_text(link["url"], source)
+    html = link.get("html") or fetch_text(link["url"], source)
     soup = BeautifulSoup(html, "lxml")
     all_text = soup.get_text(" ")
     title = extract_title(soup, link.get("title", ""), source)
@@ -1322,7 +1348,10 @@ def collect_source(
     refreshed_existing = 0
     attachment_extracted = 0
     try:
-        if source.get("rssUrl"):
+        mirror = load_mirror(source)
+        if mirror is not None:
+            links = mirror_links(source, mirror)
+        elif source.get("rssUrl"):
             links = collect_rss_links(source)
         else:
             html = fetch_text(source["listUrl"], source)
@@ -1349,7 +1378,13 @@ def collect_source(
                 kept_any = False
                 for expanded in expanded_items:
                     expanded_existing = existing_by_id.get(expanded["id"]) or existing
-                    if within_collection_window(expanded, window_start, window_end) or expanded_existing:
+                    # PC가 늦게 받은 글은 「전국 보도자료」 목록에만 채운다. 보고서는 아래 main()에서
+                    # 다른 기관과 똑같이 날짜로 가르므로, 기준 시간이 지난 글은 실리지 않는다.
+                    if (
+                        within_collection_window(expanded, window_start, window_end)
+                        or expanded_existing
+                        or link.get("mirrored")
+                    ):
                         items.append(expanded)
                         kept_any = True
                         if expanded_existing:
@@ -1361,10 +1396,17 @@ def collect_source(
             except Exception as exc:
                 detail_failures += 1
                 print(f"detail failed {source['id']} {link['url']}: {exc}")
+        # PC가 며칠 꺼져 있으면 예전 자료만 읽고 조용히 넘어가므로 실패로 알린다.
+        stale = ""
+        if mirror is not None:
+            saved_at = item_datetime(mirror.get("savedAt"))
+            if not saved_at or saved_at < window_start:
+                stale = f"PC가 자료를 올린 지 오래됐습니다(마지막 {str(mirror.get('savedAt'))[:16]})"
         return items, {
             "sourceId": source["id"],
             "source": source["name"],
-            "status": "success",
+            "status": "failed" if stale else "success",
+            **({"error": stale, "noRetry": True} if stale else {}),
             "foundLinks": len(links),
             "fetched": len(items),
             "refreshedExisting": refreshed_existing,
@@ -1452,7 +1494,10 @@ def retry_failed_sources(
     started = time.monotonic()
 
     for attempt in range(RETRY_ROUNDS):
-        pending = [r for r in runs if r["status"] != "success" or not r.get("foundLinks")]
+        pending = [
+            r for r in runs
+            if (r["status"] != "success" or not r.get("foundLinks")) and not r.get("noRetry")
+        ]
         if not pending:
             return
         if time.monotonic() - started > RETRY_BUDGET_SECONDS:
