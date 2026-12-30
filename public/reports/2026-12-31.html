@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오늘의 교육동향 2026. 12. 31. (목)</title>
+<style>
+:root { color-scheme: light; --ink:#17202a; --muted:#5d6875; --line:#d7dde3; --teal:#087f73; --teal-soft:#e9f6f3; --amber:#a96800; --amber-soft:#fff6df; --paper:#ffffff; --page:#eef1f3; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--page); color:var(--ink); font-family:"Pretendard","Noto Sans KR","Malgun Gothic",sans-serif; line-height:1.72; letter-spacing:0; }
+a { color:inherit; }
+.report { width:min(960px,100%); margin:0 auto; background:var(--paper); min-height:100vh; box-shadow:0 0 28px rgba(18,31,43,.08); }
+header { padding:52px 64px 40px; border-top:7px solid var(--teal); border-bottom:1px solid var(--line); }
+.kicker { margin:0 0 8px; color:var(--teal); font-weight:700; font-size:14px; }
+h1 { margin:0; font-family:"Nanum Myeongjo","Batang",serif; font-size:42px; line-height:1.25; letter-spacing:0; }
+.report-date { margin:16px 0 0; font-size:18px; font-weight:700; }
+.period { margin:4px 0 0; color:var(--muted); font-size:13px; overflow-wrap:anywhere; }
+.summary-strip { display:flex; gap:24px; padding:18px 64px; border-bottom:1px solid var(--line); font-size:14px; color:var(--muted); }
+.summary-strip strong { color:var(--ink); margin-left:5px; }
+nav { padding:34px 64px 44px; border-bottom:1px solid var(--line); }
+nav h2 { margin:0 0 15px; font-size:18px; }
+.toc-group + .toc-group { margin-top:24px; padding-top:20px; border-top:1px solid var(--line); }
+nav h3 { margin:0 0 10px; font-size:15px; }
+nav h3 a { text-decoration:none; }
+nav ol { columns:2; column-gap:40px; margin:0; padding:0; list-style:none; }
+nav li { break-inside:avoid; margin:0 0 10px; font-size:14px; line-height:1.45; }
+nav a { text-decoration:none; }
+nav a:hover { color:var(--teal); text-decoration:underline; }
+nav li span { color:var(--teal); font-weight:800; margin-right:5px; }
+.toc-region { color:var(--muted); font-weight:700; }
+.toc-controller { display:none; }
+@media (min-width:1700px) {
+  .toc-controller { position:fixed; z-index:40; top:24px; bottom:24px; left:calc(50% - 828px); width:324px; display:flex; flex-direction:column; overflow:hidden; background:rgba(255,255,255,.98); border:1px solid var(--line); border-radius:8px; box-shadow:0 8px 24px rgba(18,31,43,.10); }
+  .toc-controller-home { display:block; flex:0 0 auto; padding:15px 16px 13px; border-bottom:1px solid var(--line); color:var(--teal); font-size:14px; font-weight:800; text-decoration:none; }
+  .toc-controller-home:hover { background:var(--teal-soft); }
+  .toc-controller-scroll { min-height:0; overflow-y:auto; padding:12px 0 16px; scrollbar-color:#aab5bd transparent; scrollbar-width:thin; }
+  .toc-controller section + section { margin-top:15px; padding-top:13px; border-top:1px solid var(--line); }
+  .toc-controller h2 { margin:0; padding:0 14px 7px; color:var(--muted); font-size:12px; line-height:1.4; }
+  .toc-controller ol { margin:0; padding:0; list-style:none; }
+  .toc-controller li { margin:0; padding:0; }
+  .toc-controller li a { display:grid; grid-template-columns:38px minmax(0,1fr); gap:6px; align-items:start; min-height:38px; padding:7px 12px 7px 11px; border-left:3px solid transparent; color:var(--ink); font-size:12px; line-height:1.35; text-decoration:none; }
+  .toc-controller li a:hover { background:#f3f7f7; color:var(--teal); }
+  .toc-controller li a.active { border-left-color:var(--teal); background:var(--teal-soft); }
+  .controller-number { color:var(--teal); font-weight:800; white-space:nowrap; }
+  .controller-label { min-width:0; overflow:hidden; display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow-wrap:anywhere; }
+  .controller-label strong { color:var(--muted); font-weight:700; }
+}
+article { position:relative; padding:52px 64px 58px; border-bottom:10px solid var(--page); scroll-margin-top:12px; }
+.article-number { position:absolute; top:51px; left:19px; color:#9aa5af; font-size:13px; font-weight:800; }
+.eyebrow { margin:0 0 8px; color:var(--teal); font-size:13px; font-weight:800; }
+.article-head h2 { margin:0; font-size:25px; line-height:1.45; letter-spacing:0; overflow-wrap:anywhere; }
+.article-meta { display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin-top:14px; color:var(--muted); font-size:13px; }
+.stars { color:var(--amber); letter-spacing:0; font-size:17px; }
+.source-link { color:var(--teal); font-weight:700; text-underline-offset:3px; }
+.related-sources { margin:6px 0 0; font-size:13px; color:#5a6b7b; }
+.report-section { margin-top:34px; padding-top:22px; border-top:1px solid var(--line); }
+.report-section h3 { margin:0 0 12px; font-size:16px; }
+ul { margin:0; padding-left:1.35em; }
+li { margin:7px 0; padding-left:3px; }
+.application { border-top-color:#ead9b3; }
+.application h3 { color:#805200; }
+.review-note { border-top-color:#ead9b3; }
+.review-note h3 { color:#a13d00; }
+.review-note p { margin:0; color:#7a4a1e; }
+.review-badge { display:inline-block; padding:2px 9px; border-radius:11px; background:var(--amber-soft); color:#8a4b00; font-size:12px; font-weight:800; }
+.empty-note { margin:0; color:var(--muted); }
+.empty-report { padding:70px 64px; text-align:center; color:var(--muted); }
+.own-office-section { border-top:12px solid var(--page); scroll-margin-top:12px; }
+.own-office-heading { padding:42px 64px 30px; background:var(--teal-soft); border-bottom:1px solid #c8e5de; }
+.own-office-heading .kicker { margin-bottom:4px; }
+.own-office-heading h2 { margin:0; font-size:28px; line-height:1.4; }
+.own-office-heading p:last-child { margin:8px 0 0; color:var(--muted); font-size:14px; }
+.own-office-article { border-bottom:1px solid var(--line); }
+.own-empty { padding-top:48px; padding-bottom:48px; }
+footer { padding:34px 64px 50px; color:var(--muted); font-size:12px; }
+footer p { margin:4px 0; }
+@media (max-width:700px) {
+  header, nav, article, footer, .own-office-heading { padding-left:24px; padding-right:24px; }
+  h1 { font-size:34px; }
+  .summary-strip { padding-left:24px; padding-right:24px; gap:12px; flex-wrap:wrap; }
+  nav ol { columns:1; }
+  .article-number { position:static; margin-bottom:10px; }
+  .article-head h2 { font-size:21px; }
+}
+.toolbar { position:fixed; top:18px; right:18px; z-index:50; display:flex; gap:8px; }
+.toolbar button { display:inline-flex; align-items:center; gap:6px; padding:9px 14px; border:1px solid var(--teal); border-radius:8px; background:var(--teal); color:#fff; font:inherit; font-size:13px; font-weight:700; cursor:pointer; box-shadow:0 2px 8px rgba(18,31,43,.16); }
+.toolbar button.secondary, .toolbar .tool-link.secondary { background:#fff; color:var(--teal); }
+.toolbar button:hover, .toolbar .tool-link:hover { opacity:.92; }
+.toolbar button, .toolbar .tool-link { white-space:nowrap; }
+.toolbar .tool-link { display:inline-flex; align-items:center; gap:6px; padding:9px 14px; border:1px solid var(--teal); border-radius:8px; background:var(--teal); color:#fff; font:inherit; font-size:13px; font-weight:700; text-decoration:none; cursor:pointer; box-shadow:0 2px 8px rgba(18,31,43,.16); }
+@media (max-width:700px) {
+  .toolbar { top:10px; right:10px; }
+  .toolbar button, .toolbar .tool-link { padding:8px 11px; font-size:12px; }
+  .toolbar .print-tool { display:none !important; }
+}
+@media print {
+  @page { margin:0; }
+  .toolbar { display:none !important; }
+  body { background:#fff; } .report { width:100%; box-shadow:none; }
+  .toc-controller { display:none !important; }
+  header { padding-top:24mm; }
+  article { break-before:page; border-bottom:0; padding-top:18mm; padding-bottom:16mm; }
+  article:first-of-type { break-before:auto; } nav a { text-decoration:none; }
+  nav { break-after:page; page-break-after:always; }
+  nav.toc-compact { padding-top:26px; padding-bottom:30px; }
+  nav.toc-compact h2 { margin-bottom:11px; font-size:17px; }
+  nav.toc-compact .toc-group + .toc-group { margin-top:16px; padding-top:12px; }
+  nav.toc-compact h3 { margin-bottom:7px; font-size:14px; }
+  nav.toc-compact li { margin-bottom:7px; font-size:13px; line-height:1.38; }
+  nav.toc-tight { padding-top:20px; padding-bottom:24px; }
+  nav.toc-tight h2 { margin-bottom:8px; font-size:16px; }
+  nav.toc-tight .toc-group + .toc-group { margin-top:12px; padding-top:10px; }
+  nav.toc-tight h3 { margin-bottom:5px; font-size:13px; }
+  nav.toc-tight li { margin-bottom:5px; font-size:12px; line-height:1.35; }
+  .own-office-section { break-before:page; border-top:0; }
+  .own-office-section article { break-before:auto; }
+  .own-office-heading { break-after:avoid; page-break-after:avoid; }
+  .own-office-page { break-inside:avoid; page-break-inside:avoid; }
+  .own-office-page + .own-office-page { break-before:page; page-break-before:always; }
+  .own-office-article { break-inside:avoid; page-break-inside:avoid; padding-top:10mm; padding-bottom:10mm; }
+  footer { padding-bottom:18mm; }
+}
+</style>
+</head>
+<body>
+<div class="toolbar" role="toolbar" aria-label="문서 도구">
+  <a class="tool-link secondary" href="https://jbe-edu-trends.vercel.app/?tab=reports" target="_blank" rel="noopener noreferrer" title="지난 오늘의 교육동향을 날짜별로 봅니다">🗂 지난 호</a><a class="tool-link secondary" href="https://jbe-edu-trends.vercel.app/?tab=archive" target="_blank" rel="noopener noreferrer" title="교육동향으로 선정되지 않은 자료까지 수집한 전체 보도자료를 봅니다">📰 전체 보도자료</a>
+  <button type="button" class="secondary print-tool" onclick="window.print()" title="인쇄 대화상자를 엽니다">🖨 인쇄</button>
+  <button type="button" class="print-tool" onclick="window.print()" title="인쇄 대화상자에서 '대상'을 'PDF로 저장'으로 선택하세요">📄 PDF 저장</button>
+</div>
+<main class="report">
+<aside class="toc-controller" aria-label="빠른 목차"><a class="toc-controller-home" href="#report-toc">목차</a><div class="toc-controller-scroll"><section><h2>전국 교육동향</h2><ol><li><a href="#item-1" data-report-target="item-1"><span class="controller-number">1</span><span class="controller-label"><strong>(강원)</strong> 모두가 빛나는 강원교육, 교실의 변화와 아이들의 성장으로 답하겠습니다!</span></a></li><li><a href="#item-2" data-report-target="item-2"><span class="controller-number">2</span><span class="controller-label"><strong>(인천)</strong> 인천광역시교육청, 2027학년도 중등 학생평가 현장소통협의회 개최 … 논·서술형 평가 확대 방안 논의</span></a></li><li><a href="#item-3" data-report-target="item-3"><span class="controller-number">3</span><span class="controller-label"><strong>(교육부)</strong> 제3차 인문학 및 인문정신문화 진흥 기본계획 발표</span></a></li><li><a href="#item-4" data-report-target="item-4"><span class="controller-number">4</span><span class="controller-label"><strong>(경기)</strong> 경기도교육청, G마크 우수축산물 학교급식 ‘종이 없는 검수’ 전면 시행</span></a></li><li><a href="#item-5" data-report-target="item-5"><span class="controller-number">5</span><span class="controller-label"><strong>(경기)</strong> 경기도교육청, 사립교원 권익 보호 해법 찾기...현장 실태부터 법령까지 종합 분석</span></a></li><li><a href="#item-6" data-report-target="item-6"><span class="controller-number">6</span><span class="controller-label"><strong>(제주)</strong> 방학 중 초등돌봄 직영 중식 시범학교 운영</span></a></li><li><a href="#item-7" data-report-target="item-7"><span class="controller-number">7</span><span class="controller-label"><strong>(세종)</strong> 적극행정 우수부서 포상과 우수사례집 발간으로 세종교육 청렴도 높인다(감사관)</span></a></li><li><a href="#item-8" data-report-target="item-8"><span class="controller-number">8</span><span class="controller-label"><strong>(전남광주)</strong> 전남광주특별시교육청, ‘교육통합 소통창구’ 개설</span></a></li><li><a href="#item-9" data-report-target="item-9"><span class="controller-number">9</span><span class="controller-label"><strong>(경북)</strong> [미래교육정보과]경북교육청, 인공지능(AI) 시대 지능형 사이버 위협에 선제 대응</span></a></li><li><a href="#item-10" data-report-target="item-10"><span class="controller-number">10</span><span class="controller-label"><strong>(경기)</strong> 경기도교육청, 2027년 생활임금 12,990원 결정</span></a></li><li><a href="#item-11" data-report-target="item-11"><span class="controller-number">11</span><span class="controller-label"><strong>(제주)</strong> 난치병 학생 치료비·학습비 지원금 신청하세요</span></a></li><li><a href="#item-12" data-report-target="item-12"><span class="controller-number">12</span><span class="controller-label"><strong>(대전)</strong> 대전시교육청, 교육 보육을 잇는 유보통합 자료 2종 제작 보급(유아특수교육과)</span></a></li><li><a href="#item-13" data-report-target="item-13"><span class="controller-number">13</span><span class="controller-label"><strong>(대전)</strong> 대전시교육청, 교육시설 화재 예방을 위한 선제적 안전관리 강화(재정과)</span></a></li><li><a href="#item-14" data-report-target="item-14"><span class="controller-number">14</span><span class="controller-label"><strong>(울산)</strong> 울산교육청-울산시, 안정적인 교육재정 확보에 힘 모아</span></a></li><li><a href="#item-15" data-report-target="item-15"><span class="controller-number">15</span><span class="controller-label"><strong>(인천)</strong> 인천광역시교육청, ‘인천교육종단연구’ 2차 연도 조사 완료 … 학생 성장 분석 본격화</span></a></li><li><a href="#item-16" data-report-target="item-16"><span class="controller-number">16</span><span class="controller-label"><strong>(충남)</strong> 충남교육청, ‘2027 충남 온돌봄 운영 길라잡이’ 책자·인터넷 기반 응용 프로그램(Web-App) 동시 발간</span></a></li><li><a href="#item-17" data-report-target="item-17"><span class="controller-number">17</span><span class="controller-label"><strong>(충남)</strong> 충남교육청, 천안 지역 교육활동 보호의 실마리를 현장에서 찾다</span></a></li></ol></section><section><h2>전북교육청</h2><ol><li><a href="#own-item-1" data-report-target="own-item-1"><span class="controller-number">1</span><span class="controller-label">천호성 교육감 청소년적십자(RCY) 명예회장 됐다</span></a></li><li><a href="#own-item-2" data-report-target="own-item-2"><span class="controller-number">2</span><span class="controller-label">전북교육청, 학교 교육과정 속 인권교육 강화</span></a></li><li><a href="#own-item-3" data-report-target="own-item-3"><span class="controller-number">3</span><span class="controller-label">지역 체육시설 활용 동계스포츠 활성화 나선다</span></a></li><li><a href="#own-item-4" data-report-target="own-item-4"><span class="controller-number">4</span><span class="controller-label">지평선중·부안초, 전북 14·15호 IB 월드스쿨 인증</span></a></li><li><a href="#own-item-5" data-report-target="own-item-5"><span class="controller-number">5</span><span class="controller-label">전북교육청, 사립유치원 3~5세 전면 무상교육 실시</span></a></li></ol></section></div></aside>
+<header>
+  <p class="kicker">전국 교육정책 및 교육행정 동향</p>
+  <h1>오늘의 교육동향</h1>
+  <p class="report-date">2026. 12. 31. (목)</p>
+  <p class="period">분석 대상: 2026. 12. 30. 06:00 ~ 2026. 12. 31. 06:00</p>
+</header>
+<div class="summary-strip">
+  <span>전국 교육동향<strong>17건</strong></span>
+  <span>전북 보도자료<strong>5건</strong></span>
+  <span>작성<strong>google/gemini-3.8-flash</strong></span>
+  <span>검증<strong>PASS</strong></span>
+</div>
+<nav id="report-toc" class="toc-compact" aria-label="목차"><h2>목차</h2><div class="toc-group"><h3>전국 교육동향</h3><ol><li><a href="#item-1"><span>1.</span> <strong class="toc-region">(강원)</strong> 모두가 빛나는 강원교육, 교실의 변화와 아이들의 성장으로 답하겠습니다!</a></li><li><a href="#item-2"><span>2.</span> <strong class="toc-region">(인천)</strong> 인천광역시교육청, 2027학년도 중등 학생평가 현장소통협의회 개최 … 논·서술형 평가 확대 방안 논의</a></li><li><a href="#item-3"><span>3.</span> <strong class="toc-region">(교육부)</strong> 제3차 인문학 및 인문정신문화 진흥 기본계획 발표</a></li><li><a href="#item-4"><span>4.</span> <strong class="toc-region">(경기)</strong> 경기도교육청, G마크 우수축산물 학교급식 ‘종이 없는 검수’ 전면 시행</a></li><li><a href="#item-5"><span>5.</span> <strong class="toc-region">(경기)</strong> 경기도교육청, 사립교원 권익 보호 해법 찾기...현장 실태부터 법령까지 종합 분석</a></li><li><a href="#item-6"><span>6.</span> <strong class="toc-region">(제주)</strong> 방학 중 초등돌봄 직영 중식 시범학교 운영</a></li><li><a href="#item-7"><span>7.</span> <strong class="toc-region">(세종)</strong> 적극행정 우수부서 포상과 우수사례집 발간으로 세종교육 청렴도 높인다(감사관)</a></li><li><a href="#item-8"><span>8.</span> <strong class="toc-region">(전남광주)</strong> 전남광주특별시교육청, ‘교육통합 소통창구’ 개설</a></li><li><a href="#item-9"><span>9.</span> <strong class="toc-region">(경북)</strong> [미래교육정보과]경북교육청, 인공지능(AI) 시대 지능형 사이버 위협에 선제 대응</a></li><li><a href="#item-10"><span>10.</span> <strong class="toc-region">(경기)</strong> 경기도교육청, 2027년 생활임금 12,990원 결정</a></li><li><a href="#item-11"><span>11.</span> <strong class="toc-region">(제주)</strong> 난치병 학생 치료비·학습비 지원금 신청하세요</a></li><li><a href="#item-12"><span>12.</span> <strong class="toc-region">(대전)</strong> 대전시교육청, 교육 보육을 잇는 유보통합 자료 2종 제작 보급(유아특수교육과)</a></li><li><a href="#item-13"><span>13.</span> <strong class="toc-region">(대전)</strong> 대전시교육청, 교육시설 화재 예방을 위한 선제적 안전관리 강화(재정과)</a></li><li><a href="#item-14"><span>14.</span> <strong class="toc-region">(울산)</strong> 울산교육청-울산시, 안정적인 교육재정 확보에 힘 모아</a></li><li><a href="#item-15"><span>15.</span> <strong class="toc-region">(인천)</strong> 인천광역시교육청, ‘인천교육종단연구’ 2차 연도 조사 완료 … 학생 성장 분석 본격화</a></li><li><a href="#item-16"><span>16.</span> <strong class="toc-region">(충남)</strong> 충남교육청, ‘2027 충남 온돌봄 운영 길라잡이’ 책자·인터넷 기반 응용 프로그램(Web-App) 동시 발간</a></li><li><a href="#item-17"><span>17.</span> <strong class="toc-region">(충남)</strong> 충남교육청, 천안 지역 교육활동 보호의 실마리를 현장에서 찾다</a></li></ol></div><div class="toc-group"><h3><a href="#own-office">전북교육청 보도자료</a></h3><ol><li><a href="#own-item-1"><span>1.</span> 천호성 교육감 청소년적십자(RCY) 명예회장 됐다</a></li><li><a href="#own-item-2"><span>2.</span> 전북교육청, 학교 교육과정 속 인권교육 강화</a></li><li><a href="#own-item-3"><span>3.</span> 지역 체육시설 활용 동계스포츠 활성화 나선다</a></li><li><a href="#own-item-4"><span>4.</span> 지평선중·부안초, 전북 14·15호 IB 월드스쿨 인증</a></li><li><a href="#own-item-5"><span>5.</span> 전북교육청, 사립유치원 3~5세 전면 무상교육 실시</a></li></ol></div></nav>
+
+<article id="item-1">
+  <div class="article-number">01</div>
+  <div class="article-head">
+    <p class="eyebrow">강원특별자치도교육청 · 교육과정·수업</p>
+    <h2>모두가 빛나는 강원교육, 교실의 변화와 아이들의 성장으로 답하겠습니다!</h2>
+    <div class="article-meta">
+      <span class="stars" aria-label="중요도 4점">★★★★☆</span>
+      <span>2026-12-30</span>
+      <a class="source-link" href="https://gwe.go.kr/promotion/bbs/view.do?bbsSn=59055&amp;key=bTI2MTEwMjkzMzg2NjA%3D" target="_blank" rel="noopener noreferrer">원문 보도자료</a>
+    </div>
+    
+  </div>
+  <section class="report-section summary">
+    <h3>내용 요약</h3>
+    <ul><li>강원특별자치도교육청이 2027년 5대 추진 방향으로 강한 학력, 건강한 일상, 진로 기회 확대, 안전한 학교, 교육청 혁신을 제시함</li><li>강원학생역량평가 시행 및 평가지원센터 신설, 중1 학습코칭 전면 실시 등 맞춤형 학습 지원을 강화함</li><li>교육감 직속 교권보호담당관 신설 및 특수교육대상학생 치료지원비 인상 등 학교 안전망을 확충함</li><li>AI 데이터 센터 구축 및 행정 플랫폼 도입으로 교직원 업무 부담을 경감하고 수업 혁신을 추진함</li></ul>
+  </section>
+  <section class="report-section analysis"><h3>교육동향 분석</h3><ul><li>학력 진단 및 맞춤형 학습 지원 체계 구축을 통해 공교육 책임성을 강화하려는 정책적 방향을 나타냄</li><li>교육감 직속 전담 조직 신설과 특수교육 복지 확대로 학교 현장의 안전망을 체계화하는 흐름을 보여줌</li><li>AI 기반 데이터 센터 및 행정 플랫폼 도입으로 교직원 업무 경감과 디지털 전환을 연계 추진하는 모델임</li></ul></section><section class="report-section application"><h3>전북교육 적용 검토</h3><ul><li>중학교 전환기 학생 대상 맞춤형 학습코칭 및 기초학력 진단 지원 방안의 효과성을 비교해 볼 수 있음</li><li>교권 보호 전담 조직 체계 및 특수교육대상학생 맞춤형 지원비 운영 현황을 점검해 볼 수 있음</li><li>AI 기술을 활용한 교육 행정 지원 플랫폼 도입 가능성과 현장 업무 경감 효과를 검토해 볼 필요가 있음</li></ul></section>
+</article><article id="item-2">
+  <div class="article-number">02</div>
+  <div class="article-head">
+    <p class="eyebrow">인천광역시교육청 · 교육과정·수업</p>
+    <h2>인천광역시교육청, 2027학년도 중등 학생평가 현장소통협의회 개최 … 논·서술형 평가 확대 방안 논의</h2>
+    <div class="article-meta">
+      <span class="stars" aria-label="중요도 4점">★★★★☆</span>
+      <span>2026-12-30</span>
+      <a class="source-link" href="https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?nttSn=3394488&amp;bbsId=1519&amp;mi=11620" target="_blank" rel="noopener noreferrer">원문 보도자료</a>
+    </div>
+    
+  </div>
+  <section class="report-section summary">
+    <h3>내용 요약</h3>
+    <ul><li>인천광역시교육청이 2027학년도부터 중·고등학교 전 학년 논·서술형 평가 비율을 30% 이상으로 확대함</li><li>중학교 1학년은 2027년 9월부터 논·서술형 평가 비율을 60% 이상으로 상향 조정함</li><li>학교별 교과 특성에 따라 적용 과목을 자율적으로 선택하도록 운영함</li><li>평가 지원을 위해 교과별 자료 개발, 교원 연수, 학교 맞춤형 상담 등을 추진할 계획임</li></ul>
+  </section>
+  <section class="report-section analysis"><h3>교육동향 분석</h3><ul><li>사고력 신장 중심의 수업 혁신을 위해 중·고교 전반에 걸쳐 논·서술형 평가 비중을 대폭 확대하는 정책적 시도임</li><li>중학교 1학년 평가 방식을 선도적으로 개편하여 과정 중심 평가와 학생 역량 함양을 유도하는 구조임</li><li>평가 방식 변화에 따른 학교 현장 부담을 줄이기 위해 자율적 과목 선택권과 교과별 자료 개발 등 단계적 지원책을 병행함</li></ul></section><section class="report-section application"><h3>전북교육 적용 검토</h3><ul><li>중·고등학교 논·서술형 평가 비율 기준 및 과목별 반영 현황을 비교·분석해 볼 필요가 있음</li><li>중학교 초기 단계에서 논·서술형 평가 비율 상향 조정에 따른 학업 성취도 및 학습 적응도를 검토해 볼 수 있음</li><li>교원 대상 평가 문항 개발 및 채점 기준 지원 체계의 현장 지원 적절성을 확인해 볼 필요가 있음</li></ul></section>
+</article><article id="item-3">
+  <div class="article-number">03</div>
+  <div class="article-head">
+    <p class="eyebrow">교육부 · 정책·행정</p>
+    <h2>제3차 인문학 및 인문정신문화 진흥 기본계획 발표</h2>
+    <div class="article-meta">
+      <span class="stars" aria-label="중요도 4점">★★★★☆</span>
+      <span>2026-12-30</span>
+      <a class="source-link" href="https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&amp;boardSeq=108206&amp;lev=0&amp;m=020402&amp;s=moe" target="_blank" rel="noopener noreferrer">원문 보도자료</a>
+    </div>
+    
+  </div>
+  <section class="report-section summary">
+    <h3>내용 요약</h3>
+    <ul><li>교육부가 인공지능 시대 인간다움 회복을 위한 제3차 인문정신문화 진흥 기본계획을 발표함</li><li>2027년부터 2031년까지 5년간 추진되는 중장기 정책으로 인간 존엄성 기반의 사회 성찰을 목표로 함</li><li>AI 문해력 및 인문학적 성찰력을 갖춘 창의적 인재 양성을 강조함</li><li>사회적 고립 예방 및 공동체 회복을 위해 인문학적 처방과 정책적 대응을 강화함</li></ul>
+  </section>
+  <section class="report-section analysis"><h3>교육동향 분석</h3><ul><li>인공지능 대전환기에 대응하여 디지털 문해력과 함께 인간 중심의 인문학적 성찰력을 균형 있게 육성하려는 국가 차원의 중장기 비전임</li><li>단순한 지식 전달을 넘어 사회적 고립 예방과 공동체 회복을 목표로 인문 정책의 사회적 역할을 확장함</li></ul></section><section class="report-section application"><h3>전북교육 적용 검토</h3><ul><li>초·중등 교육과정 내 인공지능 윤리 및 인문학적 소양 함양 연계 프로그램 현황을 점검해 볼 수 있음</li><li>디지털 전환에 대응한 인성·공동체 가치 교육 모델과의 연계 방안을 확인해 볼 필요가 있음</li></ul></section>
+</article><article id="item-4">
+  <div class="article-number">04</div>
+  <div class="article-head">
+    <p class="eyebrow">경기도교육청 · 안전·시설</p>
+    <h2>경기도교육청, G마크 우수축산물 학교급식 ‘종이 없는 검수’ 전면 시행</h2>
+    <div class="article-meta">
+      <span class="stars" aria-label="중요도 3점">★★★☆☆</span>
+      <span>2026-12-30</span>
+      <a class="source-link" href="https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?nttSn=2387251&amp;bbsId=1922&amp;mi=10102" target="_blank" rel="noopener noreferrer">원문 보도자료</a>
+    </div>
+    
+  </div>
+  <section class="report-section summary">
+    <h3>내용 요약</h3>
+    <ul><li>경기도교육청이 2027년 1월 1일부터 G마크 우수축산물 학교급식에 종이 없는 검수 시스템을 전면 도입함</li><li>축산물원패스 시스템을 활용해 납품 정보와 검수 서류를 전산으로 처리함</li><li>종이 서류 감축을 통해 행정 업무 효율성을 높이고 탄소 배출을 줄이는 효과를 기대함</li><li>시범 운영 및 현장 의견 수렴을 거쳐 제도 안착을 준비함</li></ul>
+  </section>
+  <section class="report-section analysis"><h3>교육동향 분석</h3><ul><li>외부 공공 플랫폼인 축산물원패스를 활용해 학교급식 검수 업무를 전산화함으로써 행정 효율성을 제고함</li><li>종이 없는 행정 실현을 통해 예산 절감과 탄소 배출 저감이라는 생태적 효과를 동시에 추구하는 정책적 시도임</li></ul></section><section class="report-section application"><h3>전북교육 적용 검토</h3><ul><li>학교급식 우수축산물 납품 검수 과정의 전산화 수준 및 현장 업무 부담을 점검해 볼 수 있음</li><li>축산물원패스 등 외부 전산망 연계를 통한 검수 서류 간소화 및 시범 적용 가능성을 검토해 볼 수 있음</li></ul></section>
+</article><article id="item-5">
+  <div class="article-number">05</div>
+  <div class="article-head">
+    <p class="eyebrow">경기도교육청 · 교원·인사</p>
+    <h2>경기도교육청, 사립교원 권익 보호 해법 찾기...현장 실태부터 법령까지 종합 분석</h2>
+    <div class="article-meta">
+      <span class="stars" aria-label="중요도 3점">★★★☆☆</span>
+      <span>2026-12-30</span>
+      <a class="source-link" href="https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?nttSn=2387253&amp;bbsId=1922&amp;mi=10102" target="_blank" rel="noopener noreferrer">원문 보도자료</a>
+    </div>
+    
+  </div>
+  <section class="report-section summary">
+    <h3>내용 요약</h3>
+    <ul><li>사립학교 교원 권익 보호와 자율성 조화를 위한 인사제도 개선 방안 연구 결과 보고 협의회 개최함</li><li>학교법인의 과중한 징계 재심의 요구권 부여 및 사립교원 고충심사 청구권 보장 방안 논의함</li><li>2027년 2월 정책토론회 개최 및 상반기 대한민국교육감협의회에 사립학교법 개정 건의 예정임</li></ul>
+  </section>
+  <section class="report-section analysis"><h3>교육동향 분석</h3><ul><li>사립학교 교원의 권익 보장과 교원 인사제도의 공정성을 강화하려는 제도적 개선 방향을 보여줌</li><li>징계 재심의 요구권 및 고충심사 청구권 등 법령 개정 건의를 통해 제도적 실효성을 확보하려는 시도로 볼 수 있음</li></ul></section><section class="report-section application"><h3>전북교육 적용 검토</h3><ul><li>사립교원 권익 보호 실태 및 고충 처리 제도 운영 현황을 점검해 볼 필요가 있음</li><li>사립학교법 개정 관련 전국 시도 차원의 논의 추이를 확인하고 연계 가능성을 검토해 볼 수 있음</li></ul></section>
+</article><article id="item-6">
+  <div class="article-number">06</div>
+  <div class="article-head">
+    <p class="eyebrow">제주특별자치도교육청 · 학생지원·복지</p>
+    <h2>방학 중 초등돌봄 직영 중식 시범학교 운영</h2>
+    <div class="article-meta">
+      <span class="stars" aria-label="중요도 3점">★★★☆☆</span>
+      <span>2026-12-30</span>
+      <a class="source-link" href="https://www.jje.go.kr/pro/board/view.jje?boardId=BBS_0000215&amp;menuCd=DOM_000000203000000000&amp;paging=ok&amp;startPage=1&amp;dataSid=1492522" target="_blank" rel="noopener noreferrer">원문 보도자료</a>
+    </div>
+    
+  </div>
+  <section class="report-section summary">
+    <h3>내용 요약</h3>
+    <ul><li>겨울방학부터 도내 3개 초등학교를 대상으로 초등돌봄 직영 중식 시범 운영함</li><li>학교급식종사자 노조와의 합의를 통해 방학 중 급식 운영 체계를 마련함</li><li>시범학교에 급식보조인력 추가 투입 및 교육지원청의 행정업무 지원을 실시함</li></ul>
+  </section>
+  <section class="report-section analysis"><h3>교육동향 분석</h3><ul><li>방학 중 돌봄 학생을 위한 직영 중식 모델을 통해 돌봄 지원 범위를 확대한 정책적 의미가 있음</li><li>상시 근무 체계 도입과 인력 지원 및 행정업무 경감 지원이 운영의 핵심 조건으로 분석됨</li></ul></section><section class="report-section application"><h3>전북교육 적용 검토</h3><ul><li>방학 중 소규모 학교 돌봄 학생 대상 급식 제공 여건을 비교해 볼 수 있음</li><li>한시적 보조인력 배치 및 행정 지원 방식의 적용 타당성을 검토해 볼 필요가 있음</li></ul></section>
+</article><article id="item-7">
+  <div class="article-number">07</div>
+  <div class="article-head">
+    <p class="eyebrow">세종특별자치시교육청 · 정책·행정</p>
+    <h2>적극행정 우수부서 포상과 우수사례집 발간으로 세종교육 청렴도 높인다(감사관)</h2>
+    <div class="article-meta">
+      <span class="stars" aria-label="중요도 3점">★★★☆☆</span>
+      <span>2026-12-30</span>
+      <a class="source-link" href="https://www.sje.go.kr/sje/na/ntt/selectNttInfo.do?nttSn=3076848&amp;bbsId=1039263&amp;mi=52234" target="_blank" rel="noopener noreferrer">원문 보도자료</a>
+    </div>
+    
+  </div>
+  <section class="report-section summary">
+    <h3>내용 요약</h3>
+    <ul><li>2026년 적극행정 우수부서 3곳을 선정하여 포상금과 인증현판을 수여함</li><li>2021년부터 2026년까지의 우수사례 63건을 담은 적극행정 우수사례집을 발간함</li><li>사례집을 학교와 기관에 배포하여 적극행정 문화 확산 및 업무 참고자료로 활용함</li></ul>
+  </section>
+  <section class="report-section analysis"><h3>교육동향 분석</h3><ul><li>마일리지 적립 실적을 활용한 조직 단위 포상과 사례 공유를 통해 공직 내 적극행정 문화를 확산하려는 취지임</li><li>사례집에 면책 제도와 법령 정보를 함께 수록하여 실무 현장의 부담을 완화하려는 지원 방식으로 볼 수 있음</li></ul></section><section class="report-section application"><h3>전북교육 적용 검토</h3><ul><li>적극행정 문화 확산을 위한 포상 및 사례집 공유 방식을 참고 사례로 비교해 볼 수 있음</li><li>업무 수행 부담 완화를 위한 면책 제도 안내 및 우수사례 확산 방안을 확인해 볼 필요가 있음</li></ul></section>
+</article><article id="item-8">
+  <div class="article-number">08</div>
+  <div class="article-head">
+    <p class="eyebrow">전남광주통합특별시교육청 · 정책·행정</p>
+    <h2>전남광주특별시교육청, ‘교육통합 소통창구’ 개설</h2>
+    <div class="article-meta">
+      <span class="stars" aria-label="중요도 3점">★★★☆☆</span>
+      <span>2026-12-30</span>
+      <a class="source-link" href="https://www.jngjedu.kr/news/articleView.html?idxno=302455" target="_blank" rel="noopener noreferrer">원문 보도자료</a>
+    </div>
+    
+  </div>
+  <section class="report-section summary">
+    <h3>내용 요약</h3>
+    <ul><li>교육행정 통합 관련 의견 수렴을 위해 교육청 누리집에 교육통합 소통창구를 개설함</li><li>통합 정책 질의, 현장 불편 건의, 정책 개선 제안 등 3가지 유형으로 의견을 접수함</li><li>접수된 의견은 K-교육통합추진단이 검토하며 분기별 분석을 통해 제도 개선에 반영함</li></ul>
+  </section>
+  <section class="report-section analysis"><h3>교육동향 분석</h3><ul><li>대규모 정책 추진 시 전용 온라인 소통창구를 통해 교육공동체의 현장 의견을 체계적으로 수렴하려는 시도임</li><li>이견 조정 절차와 정기 점검 및 분기별 분석을 연계하여 환류의 실효성을 높이려는 구조로 분석됨</li></ul></section><section class="report-section application"><h3>전북교육 적용 검토</h3><ul><li>주요 정책 추진 과정에서 온라인 소통창구 개설 및 정기 점검·환류 체계 도입 방식을 비교해 볼 수 있음</li></ul></section>
+</article><article id="item-9">
+  <div class="article-number">09</div>
+  <div class="article-head">
+    <p class="eyebrow">경상북도교육청 · 디지털·AI</p>
+    <h2>[미래교육정보과]경북교육청, 인공지능(AI) 시대 지능형 사이버 위협에 선제 대응</h2>
+    <div class="article-meta">
+      <span class="stars" aria-label="중요도 2점">★★☆☆☆</span>
+      <span>2026-12-30</span>
+      <a class="source-link" href="https://www.gbe.kr/news/na/ntt/selectNttInfo.do?nttSn=1676239&amp;bbsId=4744&amp;mi=17643&amp;searchCate=761" target="_blank" rel="noopener noreferrer">원문 보도자료</a>
+    </div>
+    
+  </div>
+  <section class="report-section summary">
+    <h3>내용 요약</h3>
+    <ul><li>인공지능 기술을 악용한 사이버 위협 증가에 따라 정보시스템 보안 강화함</li><li>주요 정보시스템 및 네트워크에 대한 보안관제와 모니터링 체계 강화함</li><li>업무용 PC와 서버의 보안 취약점 점검 및 이상 행위 감시 강화함</li><li>침해 의심 정황 발생 시 단말 격리 및 원인 분석을 통한 추가 피해 방지함</li></ul>
+  </section>
+  <section class="report-section analysis"><h3>교육동향 분석</h3><ul><li>인공지능 기술을 악용한 지능형 사이버 위협에 대응하여 사전 모니터링 및 선제적 대응 체계의 필요성이 증대됨</li><li>비정상 트래픽 탐지와 의심 단말 즉시 격리 등 침해 확산 방지 프로세스의 체계화가 강조됨</li></ul></section><section class="report-section application"><h3>전북교육 적용 검토</h3><ul><li>지능형 사이버 공격 대비 네트워크 이상 징후 상시 모니터링 수준을 점검해 볼 수 있음</li><li>침해 의심 정황 발생 시 신속한 단말 격리 및 원인 분석 대응 절차를 확인할 필요가 있음</li></ul></section>
+</article><article id="item-10">
+  <div class="article-number">10</div>
+  <div class="article-head">
+    <p class="eyebrow">경기도교육청 · 교원·인사</p>
+    <h2>경기도교육청, 2027년 생활임금 12,990원 결정</h2>
+    <div class="article-meta">
+      <span class="stars" aria-label="중요도 2점">★★☆☆☆</span>
+      <span>2026-12-30</span>
+      <a class="source-link" href="https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?nttSn=2387249&amp;bbsId=1922&amp;mi=10102" target="_blank" rel="noopener noreferrer">원문 보도자료</a>
+    </div>
+    
+  </div>
+  <section class="report-section summary">
+    <h3>내용 요약</h3>
+    <ul><li>2027년 경기도교육청 생활임금을 시급 12,990원으로 결정함</li><li>2026년 대비 130원 인상된 금액이며 2027년 최저임금의 121.4% 수준임</li><li>2027년 회계연도부터 적용 예정임</li><li>적용 대상은 공무원 보수규정을 적용받지 않는 근로자 중 계약기간 1개월 미만 또는 주 소정근로시간 15시간 미만인 근로자임</li></ul>
+  </section>
+  <section class="report-section analysis"><h3>교육동향 분석</h3><ul><li>최저임금 이상 수준의 생활임금 책정을 통해 초단시간 및 단기 근로자의 처우 개선을 도모하는 경향을 나타냄</li><li>공무원 보수규정 미적용 근로자 중 사각지대에 놓이기 쉬운 단기 계약 근로자를 적용 대상으로 명시함</li></ul></section><section class="report-section application"><h3>전북교육 적용 검토</h3><ul><li>타 시도교육청의 생활임금 산정 수준과 적용 대상 기준을 비교해 볼 수 있음</li></ul></section>
+</article><article id="item-11">
+  <div class="article-number">11</div>
+  <div class="article-head">
+    <p class="eyebrow">제주특별자치도교육청 · 학생지원·복지</p>
+    <h2>난치병 학생 치료비·학습비 지원금 신청하세요</h2>
+    <div class="article-meta">
+      <span class="stars" aria-label="중요도 2점">★★☆☆☆</span>
+      <span>2026-12-30</span>
+      <a class="source-link" href="https://www.jje.go.kr/pro/board/view.jje?boardId=BBS_0000215&amp;menuCd=DOM_000000203000000000&amp;paging=ok&amp;startPage=1&amp;dataSid=1492581" target="_blank" rel="noopener noreferrer">원문 보도자료</a>
+    </div>
+    
+  </div>
+  <section class="report-section summary">
+    <h3>내용 요약</h3>
+    <ul><li>난치병 학생 치료비 및 학습비 지원을 위한 집중 신청 기간을 운영함</li><li>신청 기간은 2027년 1월 4일부터 1월 22일까지임</li><li>지원 대상은 도내 유·초·중·고·특수학교 재학 중인 난치병 학생임</li><li>학생 1인당 연간 최대 300만 원, 고교 졸업 시까지 총 1,500만 원 지원함</li></ul>
+  </section>
+  <section class="report-section analysis"><h3>교육동향 분석</h3><ul><li>난치병 학생을 대상으로 치료비뿐만 아니라 학습비까지 포괄하여 건강권과 학습권을 동시에 지원하는 경향을 보임</li><li>집중 신청 기간 운영을 통해 정기적이고 체계적인 지원금 심사 및 지급 체계를 구축함</li></ul></section><section class="report-section application"><h3>전북교육 적용 검토</h3><ul><li>도내 난치병 학생 지원 사업의 지원 항목 및 신청 절차 체계와 비교해 볼 수 있음</li></ul></section>
+</article><article id="item-12">
+  <div class="article-number">12</div>
+  <div class="article-head">
+    <p class="eyebrow">대전광역시교육청 · 정책·행정</p>
+    <h2>대전시교육청, 교육 보육을 잇는 유보통합 자료 2종 제작 보급(유아특수교육과)</h2>
+    <div class="article-meta">
+      <span class="stars" aria-label="중요도 2점">★★☆☆☆</span>
+      <span>2026-12-30</span>
+      <a class="source-link" href="https://www.dje.go.kr/boardCnts/view.do?boardSeq=3370886&amp;boardID=8&amp;m=040201&amp;s=dje&amp;lev=0&amp;searchType=null&amp;statusYN=W&amp;page=1&amp;opType=N&amp;prntBoardID=0&amp;prntBoardSeq=0&amp;prntLev=0" target="_blank" rel="noopener noreferrer">원문 보도자료</a>
+    </div>
+    
+  </div>
+  <section class="report-section summary">
+    <h3>내용 요약</h3>
+    <ul><li>유보통합 대비를 위해 어린이집 회계 및 유치원·어린이집 비교 자료 2종을 제작함</li><li>어린이집 회계 그림책은 사업비 집행 기준과 증빙서류 등을 안내함</li><li>유치원과 어린이집 비교 안내서는 운영 체계와 회계 등 9개 분야 차이점을 정리함</li><li>1월 중 어린이집 및 유치원에 배부할 예정임</li></ul>
+  </section>
+  <section class="report-section analysis"><h3>교육동향 분석</h3><ul><li>유보통합 추진 과정에서 유치원과 어린이집 간 체계 및 회계 차이로 인한 현장 혼선을 줄이기 위한 안내 자료의 필요성을 시사함</li><li>전자책 형태의 접근성을 높여 실무 담당자의 이해를 돕는 현장 밀착형 지원 방식임</li></ul></section><section class="report-section application"><h3>전북교육 적용 검토</h3><ul><li>유치원 및 어린이집 운영 체계 비교 및 회계 실무 안내를 돕는 맞춤형 자료 제작을 검토해 볼 수 있음</li></ul></section>
+</article><article id="item-13">
+  <div class="article-number">13</div>
+  <div class="article-head">
+    <p class="eyebrow">대전광역시교육청 · 안전·시설</p>
+    <h2>대전시교육청, 교육시설 화재 예방을 위한 선제적 안전관리 강화(재정과)</h2>
+    <div class="article-meta">
+      <span class="stars" aria-label="중요도 2점">★★☆☆☆</span>
+      <span>2026-12-30</span>
+      <a class="source-link" href="https://www.dje.go.kr/boardCnts/view.do?boardSeq=3370887&amp;boardID=8&amp;m=040201&amp;s=dje&amp;lev=0&amp;searchType=null&amp;statusYN=W&amp;page=1&amp;opType=N&amp;prntBoardID=0&amp;prntBoardSeq=0&amp;prntLev=0" target="_blank" rel="noopener noreferrer">원문 보도자료</a>
+    </div>
+    
+  </div>
+  <section class="report-section summary">
+    <h3>내용 요약</h3>
+    <ul><li>대전시교육청이 교육시설 화재 예방을 위한 안전관리 강화 회의를 개최함</li><li>최근 교육시설 화재의 주요 원인인 전기적 요인에 대한 대응책을 논의함</li><li>전기설비 안전관리 강화 및 노후 시설 개선 등 예방 중심 체계를 구축할 예정임</li></ul>
+  </section>
+  <section class="report-section analysis"><h3>교육동향 분석</h3><ul><li>교육시설 화재 원인 중 높은 비중을 차지하는 전기적 요인에 주목하여 외부 전문기관과 협력한 예방 체계를 모색한 사례임</li><li>사후 대응 중심에서 탈피하여 전기설비 안전관리 강화 및 노후 시설 개선 등 선제적 예방 중심으로 관리 체계를 전환하는 흐름을 보여줌</li></ul></section><section class="report-section application"><h3>전북교육 적용 검토</h3><ul><li>전북 관내 교육시설의 노후 전기설비 현황과 화재 취약 요소를 점검하고 전문기관 자문 체계를 연계하는 방안을 검토할 수 있음</li><li>전기적 요인으로 인한 화재 예방 가이드라인 마련 여부와 현장 관리 실태를 비교해 볼 수 있음</li></ul></section>
+</article><article id="item-14">
+  <div class="article-number">14</div>
+  <div class="article-head">
+    <p class="eyebrow">울산광역시교육청 · 정책·행정</p>
+    <h2>울산교육청-울산시, 안정적인 교육재정 확보에 힘 모아</h2>
+    <div class="article-meta">
+      <span class="stars" aria-label="중요도 2점">★★☆☆☆</span>
+      <span>2026-12-30</span>
+      <a class="source-link" href="https://use.go.kr/news/user/bbs/BD_selectBbs.do?q_bbsSn=1005&amp;q_bbsDocNo=20261230181457766" target="_blank" rel="noopener noreferrer">원문 보도자료</a>
+    </div>
+    
+  </div>
+  <section class="report-section summary">
+    <h3>내용 요약</h3>
+    <ul><li>울산교육청과 울산시가 안정적인 교육재정 확보와 효율적인 재정 운영을 위해 긴밀한 협력을 이어가고 있음</li><li>올해 울산시로부터 지방세 법정 전입금 2,593억 원을 전액 확보함</li><li>교육행정협의회 등을 통해 전입 규모와 시기를 사전에 협의하며 2027년 지방세 법정 전입금은 2,816억 9,000만 원 규모로 예상됨</li><li>올해 말 담배소비세분 지방교육세 일몰에 따라 내년도 추가경정예산에서 약 334억 원이 감액될 것으로 전망됨</li></ul>
+  </section>
+  <section class="report-section analysis"><h3>교육동향 분석</h3><ul><li>지방자치단체와의 사전 협의 체계를 바탕으로 법정 전입금을 안정적으로 확보하고 재정 여건 변화에 선제적으로 대응하려는 움직임으로 볼 수 있음</li><li>담배소비세분 지방교육세 일몰로 인한 세입 감소 위험에 직면하여 지자체 간 재정 공조 및 추가경정예산 편성 시 세입 결손 대응이 중요한 과제로 부각됨</li></ul></section><section class="report-section application"><h3>전북교육 적용 검토</h3><ul><li>전북교육청 차원에서도 담배소비세분 지방교육세 일몰에 따른 세입 변동 규모를 면밀히 점검하고 중기 재정 운용에 미칠 영향을 검토할 필요가 있음</li><li>지방자치단체와의 교육행정협의회를 통해 법정 전입금의 적기 전입 일정을 조율하고 재정 여건 변화에 따른 협력 방안을 지속해서 논의할 필요가 있음</li></ul></section>
+</article><article id="item-15">
+  <div class="article-number">15</div>
+  <div class="article-head">
+    <p class="eyebrow">인천광역시교육청 · 정책·행정</p>
+    <h2>인천광역시교육청, ‘인천교육종단연구’ 2차 연도 조사 완료 … 학생 성장 분석 본격화</h2>
+    <div class="article-meta">
+      <span class="stars" aria-label="중요도 2점">★★☆☆☆</span>
+      <span>2026-12-30</span>
+      <a class="source-link" href="https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?nttSn=3394488&amp;bbsId=1519&amp;mi=11620" target="_blank" rel="noopener noreferrer">원문 보도자료</a>
+    </div>
+    
+  </div>
+  <section class="report-section summary">
+    <h3>내용 요약</h3>
+    <ul><li>인천교육종단연구 2차 연도 조사를 완료하고 학생 역량 분석에 착수함</li><li>학생 역량 수준 기준을 마련하고 성장 요인을 종합적으로 분석할 예정임</li><li>2027년 2월 말 참여 학생에게 개별 학생성장보고서를 제공할 계획임</li></ul>
+  </section>
+  <section class="report-section analysis"><h3>교육동향 분석</h3><ul><li>10년 장기 종단연구를 통해 학생의 성장 궤적과 교육 효과성을 실증적으로 추적·분석하는 데이터 기반 정책 기획 사례임</li><li>단순 통계 수집에 그치지 않고 학생 개별 역량 분석 보고서를 환류하여 맞춤형 성장을 지원하는 평가 체계 구축 흐름을 나타냄</li></ul></section><section class="report-section application"><h3>전북교육 적용 검토</h3><ul><li>전북교육 현장의 중장기적 학생 성장 데이터를 체계적으로 축적·분석하는 연구 체계가 구축되어 있는지 확인할 필요가 있음</li><li>종단 연구 자료를 학생 개별 맞춤형 성장 피드백이나 교육과정 개선 자료로 연계·환류하는 방식을 비교해 볼 수 있음</li></ul></section>
+</article><article id="item-16">
+  <div class="article-number">16</div>
+  <div class="article-head">
+    <p class="eyebrow">충청남도교육청 · 학생지원·복지</p>
+    <h2>충남교육청, ‘2027 충남 온돌봄 운영 길라잡이’ 책자·인터넷 기반 응용 프로그램(Web-App) 동시 발간</h2>
+    <div class="article-meta">
+      <span class="stars" aria-label="중요도 2점">★★☆☆☆</span>
+      <span>2026-12-30</span>
+      <a class="source-link" href="https://news.cne.go.kr/news/view.do?bbs_id=S2N1&amp;bbs_seq=831490" target="_blank" rel="noopener noreferrer">원문 보도자료</a>
+    </div>
+    
+  </div>
+  <section class="report-section summary">
+    <h3>내용 요약</h3>
+    <ul><li>충남교육청이 2027 충남 온돌봄 운영 길라잡이를 발간하고 배부함</li><li>현장 실무 인력이 제작에 참여하여 실무 지식과 해결 방안을 반영함</li><li>인터넷 기반 응용 프로그램(Web-App)을 도입하여 접근성과 활용 편의성을 높임</li></ul>
+  </section>
+  <section class="report-section analysis"><h3>교육동향 분석</h3><ul><li>돌봄 실무진이 매뉴얼 기획에 직접 참여함으로써 현장 맞춤형 문제 해결책을 담아내고 실효성을 높인 사례임</li><li>책자 배부 방식 외에 웹 기반 응용 프로그램(Web-App)을 병행하여 현장 접근성과 정보 검색 편의성을 개선한 점이 돋보임</li></ul></section><section class="report-section application"><h3>전북교육 적용 검토</h3><ul><li>전북 늘봄 및 돌봄 업무 매뉴얼 제작 시 현장 실무 인력의 참여도와 반영 수준을 점검해 볼 필요가 있음</li><li>인쇄물 중심의 돌봄 가이드라인을 디지털 플랫폼이나 웹 앱 형태로 전환하여 현장 접근성을 높이는 방안을 검토할 수 있음</li></ul></section>
+</article><article id="item-17">
+  <div class="article-number">17</div>
+  <div class="article-head">
+    <p class="eyebrow">충청남도교육청 · 정책·행정</p>
+    <h2>충남교육청, 천안 지역 교육활동 보호의 실마리를 현장에서 찾다</h2>
+    <div class="article-meta">
+      <span class="stars" aria-label="중요도 2점">★★☆☆☆</span>
+      <span>2026-12-30</span>
+      <a class="source-link" href="https://news.cne.go.kr/news/view.do?bbs_id=S2N1&amp;bbs_seq=831488" target="_blank" rel="noopener noreferrer">원문 보도자료</a>
+    </div>
+    
+  </div>
+  <section class="report-section summary">
+    <h3>내용 요약</h3>
+    <ul><li>충남교육청이 천안 지역 중학교 교육활동 보호를 위한 주체 숙의 토론회를 개최함</li><li>현장 의견을 수렴하여 2027년 도교육청 주요 정책 사업에 반영할 예정임</li><li>토론회는 학교 구성원 간 소통과 숙의를 중심으로 진행되었으며 정책 답변관이 참여함</li><li>아산 지역 토론회 결과가 2027년 교권 보호 정책에 반영된 사례를 바탕으로 천안 지역 의견도 정책화할 계획임</li></ul>
+  </section>
+  <section class="report-section analysis"><h3>교육동향 분석</h3><ul><li>지역별 교육활동 보호를 위해 현장 교원과의 숙의 토론을 거쳐 실무 정책으로 연계하는 상향식 환류 구조를 마련한 점에 정책적 의미가 있음</li><li>교육청 관계자가 정책 답변관으로 직접 참여하여 현장 제안을 실질적인 지원 사업으로 구체화하는 방향성을 제시함</li><li>교권 보호 갈등조정관 운영 및 중등 단기 수업 지원 강사 배치 등 학교 현장의 즉각적인 고충을 완화하기 위한 맞춤형 지원책을 발굴한 사례임</li></ul></section><section class="report-section application"><h3>전북교육 적용 검토</h3><ul><li>교육활동 보호 및 교권 지원 정책 수립 시 권역별 현장 숙의 토론회와 정책 답변관 운영 방식을 비교해 볼 수 있음</li><li>수업 결손 방지를 위한 단기 수업 지원 강사 배치와 갈등조정관 운영 지원 체계의 현장 도입 가능성을 확인할 필요가 있음</li></ul></section>
+</article>
+<section class="own-office-section" id="own-office">
+  <div class="own-office-heading">
+    <p class="kicker">우리 교육청 주요 발표</p>
+    <h2>전북교육청 보도자료</h2>
+    <p>같은 기간 전북특별자치도교육청 본청에서 발표한 보도자료 전체입니다.</p>
+  </div>
+  
+  <div class="own-office-page"><article class="own-office-article" id="own-item-1">
+  <div class="article-number">01</div>
+  <div class="article-head">
+    <p class="eyebrow">전북특별자치도교육청</p>
+    <h2>천호성 교육감 청소년적십자(RCY) 명예회장 됐다</h2>
+    <div class="article-meta">
+      <span>2026-12-30</span>
+      <a class="source-link" href="https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&amp;menuCd=DOM_000001201001000000&amp;paging=ok&amp;startPage=1&amp;searchOperation=AND&amp;dataSid=1234359" target="_blank" rel="noopener noreferrer">원문 보도자료</a>
+    </div>
+  </div>
+  <section class="report-section summary">
+    <h3>내용 요약</h3>
+    <ul><li>천호성 교육감이 2027년도 적십자 특별회비 300만 원을 기탁하고 청소년적십자(RCY) 명예회장으로 위촉됨.</li><li>재난구호 및 취약계층 지원과 청소년의 나눔·봉사 정신 확산을 위해 양 기관의 협력을 강화할 예정임.</li></ul>
+  </section>
+</article><article class="own-office-article" id="own-item-2">
+  <div class="article-number">02</div>
+  <div class="article-head">
+    <p class="eyebrow">전북특별자치도교육청</p>
+    <h2>전북교육청, 학교 교육과정 속 인권교육 강화</h2>
+    <div class="article-meta">
+      <span>2026-12-30</span>
+      <a class="source-link" href="https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&amp;menuCd=DOM_000001201001000000&amp;paging=ok&amp;startPage=1&amp;searchOperation=AND&amp;dataSid=1234254" target="_blank" rel="noopener noreferrer">원문 보도자료</a>
+    </div>
+  </div>
+  <section class="report-section summary">
+    <h3>내용 요약</h3>
+    <ul><li>2027학년도 초등학교 76개교를 인권친화학교로 선정하여 교육과정 연계 인권교육을 강화할 예정임.</li><li>참여 희망 학교는 내년 1월 5일까지 신청 가능하며 선정 학교에는 운영비 100만 원을 지원함.</li></ul>
+  </section>
+</article></div><div class="own-office-page"><article class="own-office-article" id="own-item-3">
+  <div class="article-number">03</div>
+  <div class="article-head">
+    <p class="eyebrow">전북특별자치도교육청</p>
+    <h2>지역 체육시설 활용 동계스포츠 활성화 나선다</h2>
+    <div class="article-meta">
+      <span>2026-12-30</span>
+      <a class="source-link" href="https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&amp;menuCd=DOM_000001201001000000&amp;paging=ok&amp;startPage=1&amp;searchOperation=AND&amp;dataSid=1234252" target="_blank" rel="noopener noreferrer">원문 보도자료</a>
+    </div>
+  </div>
+  <section class="report-section summary">
+    <h3>내용 요약</h3>
+    <ul><li>지역 체육시설을 활용하여 완주·무주·진안·장수 지역 중학생 대상 스키캠프를 운영함.</li><li>학생들의 동계스포츠 참여 기회 확대와 안전한 체험 활동을 지원할 예정임.</li></ul>
+  </section>
+</article><article class="own-office-article" id="own-item-4">
+  <div class="article-number">04</div>
+  <div class="article-head">
+    <p class="eyebrow">전북특별자치도교육청</p>
+    <h2>지평선중·부안초, 전북 14·15호 IB 월드스쿨 인증</h2>
+    <div class="article-meta">
+      <span>2026-12-30</span>
+      <a class="source-link" href="https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&amp;menuCd=DOM_000001201001000000&amp;paging=ok&amp;startPage=1&amp;searchOperation=AND&amp;dataSid=1234244" target="_blank" rel="noopener noreferrer">원문 보도자료</a>
+    </div>
+  </div>
+  <section class="report-section summary">
+    <h3>내용 요약</h3>
+    <ul><li>김제 지평선중학교와 부안초등학교가 국제바칼로레아(IB) 월드스쿨 공식 인증을 획득함.</li><li>두 학교는 향후 전북형 수업 혁신을 이끄는 거점학교로서 탐구 중심 수업과 성장 중심 평가를 실천할 예정임.</li></ul>
+  </section>
+</article></div><div class="own-office-page"><article class="own-office-article" id="own-item-5">
+  <div class="article-number">05</div>
+  <div class="article-head">
+    <p class="eyebrow">전북특별자치도교육청</p>
+    <h2>전북교육청, 사립유치원 3~5세 전면 무상교육 실시</h2>
+    <div class="article-meta">
+      <span>2026-12-30</span>
+      <a class="source-link" href="https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000222&amp;menuCd=DOM_000001201001000000&amp;paging=ok&amp;startPage=1&amp;searchOperation=AND&amp;dataSid=1234255" target="_blank" rel="noopener noreferrer">원문 보도자료</a>
+    </div>
+  </div>
+  <section class="report-section summary">
+    <h3>내용 요약</h3>
+    <ul><li>2027년 3월부터 사립유치원 3세 유아까지 무상교육비 월 20만 5,000원 지원 확대함</li><li>도내 사립유치원 3~5세 유아 총 8,764명에게 교육비 지원 혜택 제공 예정임</li></ul>
+  </section>
+</article></div>
+</section>
+<footer>
+  <p>이 문서는 공개 보도자료를 AI로 요약·분석한 내부 검토 자료입니다.</p>
+  <p>전북교육청 보도자료는 내용 요약만 제공하며, 원문은 각 항목의 링크에서 확인할 수 있습니다.</p>
+  <p>적용 검토안은 확정된 정책이나 업무 지시가 아닙니다.</p>
+</footer>
+</main>
+<script>
+(() => {
+  const links = Array.from(document.querySelectorAll('.toc-controller [data-report-target]'));
+  const targets = links.map(link => document.getElementById(link.dataset.reportTarget)).filter(Boolean);
+  if (!links.length || !targets.length) return;
+  let ticking = false;
+  const updateActive = () => {
+    const threshold = window.innerHeight * 0.35;
+    let activeId = '';
+    for (const target of targets) {
+      if (target.getBoundingClientRect().top <= threshold) activeId = target.id;
+      else break;
+    }
+    for (const link of links) {
+      const active = link.dataset.reportTarget === activeId;
+      link.classList.toggle('active', active);
+      if (active) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    }
+    ticking = false;
+  };
+  window.addEventListener('scroll', () => {
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(updateActive);
+  }, { passive:true });
+  window.addEventListener('hashchange', updateActive);
+  updateActive();
+})();
+</script>
+</body>
+</html>
